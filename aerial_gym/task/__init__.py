@@ -57,6 +57,12 @@ task_registry.register_task(
 )
 
 task_registry.register_task(
+    "pattern_postitioning_task",
+    pattern_postitioning_task,
+    pattern_postitioning_task_config,
+)
+
+task_registry.register_task(
     "position_setpoint_task_sim2real_end_to_end",
     PositionSetpointTaskSim2RealEndToEnd,
     position_setpoint_task_sim2real_end_to_end_config,
@@ -105,7 +111,6 @@ task_registry.register_task(
     PositionSetpointTaskMorphy,
     position_setpoint_task_config_morphy,
 )
-
 
 ## Uncomment this to use custom tasks
 

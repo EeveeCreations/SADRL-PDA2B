@@ -1,0 +1,756 @@
+nohup: ignoring input
+bash: /vol/home/s4181794/miniconda3/envs/aerialgym/lib/libtinfo.so.6: no version information available (required by bash)
+Importing module 'gym_38' (/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 1.12.1
+Device count 1
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /vol/home/s4181794/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /vol/home/s4181794/.cache/torch_extensions/py38_cu116/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/tensorboard/__init__.py:4: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+  if not hasattr(tensorboard, "__version__") or LooseVersion(
+[37m[75911 ms][base_task] - INFO : Setting seed: 8 (base_task.py:38)[0m
+[37m[76072 ms][navigation_task] - INFO : Building environment for navigation task. (navigation_task.py:44)[0m
+[37m[76072 ms][navigation_task] - INFO : Sim Name: base_sim, Env Name: env_with_obstacles, Robot Name: lmf2, Controller Name: lmf2_velocity_control (navigation_task.py:45)[0m
+[37m[76072 ms][env_manager] - INFO : Populating environments. (env_manager.py:73)[0m
+[37m[76072 ms][env_manager] - INFO : Creating simulation instance. (env_manager.py:87)[0m
+[37m[76072 ms][env_manager] - INFO : Instantiating IGE object. (env_manager.py:88)[0m
+[37m[76072 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Environment (IGE_env_manager.py:41)[0m
+[37m[76072 ms][IsaacGymEnvManager] - INFO : Acquiring gym object (IGE_env_manager.py:73)[0m
+[37m[76072 ms][IsaacGymEnvManager] - INFO : Acquired gym object (IGE_env_manager.py:75)[0m
+[37m[76072 ms][IsaacGymEnvManager] - INFO : Fixing devices (IGE_env_manager.py:89)[0m
+[37m[76073 ms][IsaacGymEnvManager] - INFO : Using GPU pipeline for simulation. (IGE_env_manager.py:102)[0m
+[37m[76073 ms][IsaacGymEnvManager] - INFO : Sim Device type: cuda, Sim Device ID: 0 (IGE_env_manager.py:105)[0m
+[31;1m[76073 ms][IsaacGymEnvManager] - CRITICAL : 
+ Setting graphics device to -1.
+ This is done because the simulation is run in headless mode and no Isaac Gym cameras are used.
+ No need to worry. The simulation and warp rendering will work as expected. (IGE_env_manager.py:112)[0m
+[37m[76073 ms][IsaacGymEnvManager] - INFO : Graphics Device ID: -1 (IGE_env_manager.py:119)[0m
+[37m[76073 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Simulation Object (IGE_env_manager.py:120)[0m
+[33;20m[76073 ms][IsaacGymEnvManager] - WARNING : If you have set the CUDA_VISIBLE_DEVICES environment variable, please ensure that you set it
+to a particular one that works for your system to use the viewer or Isaac Gym cameras.
+If you want to run parallel simulations on multiple GPUs with camera sensors,
+please disable Isaac Gym and use warp (by setting use_warp=True), set the viewer to headless. (IGE_env_manager.py:127)[0m
+[33;20m[76073 ms][IsaacGymEnvManager] - WARNING : If you see a segfault in the next lines, it is because of the discrepancy between the CUDA device and the graphics device.
+Please ensure that the CUDA device and the graphics device are the same. (IGE_env_manager.py:132)[0m
+Not connected to PVD
++++ Using GPU PhysX
+Physics Engine: PhysX
+Physics Device: cuda:0
+GPU Pipeline: enabled
+[37m[78454 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Simulation Object (IGE_env_manager.py:136)[0m
+[37m[78454 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Environment (IGE_env_manager.py:43)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/IGE_env_manager.py:62: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.env_upper_bound = torch_rand_float_tensor(
+[37m[80577 ms][env_manager] - INFO : IGE object instantiated. (env_manager.py:109)[0m
+[37m[80577 ms][env_manager] - INFO : Creating warp environment. (env_manager.py:112)[0m
+[37m[80577 ms][env_manager] - INFO : Warp environment created. (env_manager.py:114)[0m
+[37m[80577 ms][env_manager] - INFO : Creating robot manager. (env_manager.py:118)[0m
+[37m[80578 ms][BaseRobot] - INFO : [DONE] Initializing controller (base_robot.py:26)[0m
+[37m[80578 ms][BaseRobot] - INFO : Initializing controller lmf2_velocity_control (base_robot.py:29)[0m
+[33;20m[80578 ms][base_multirotor] - WARNING : Creating 64 multirotors. (base_multirotor.py:32)[0m
+[37m[80583 ms][env_manager] - INFO : [DONE] Creating robot manager. (env_manager.py:123)[0m
+[37m[80583 ms][env_manager] - INFO : [DONE] Creating simulation instance. (env_manager.py:125)[0m
+[37m[80583 ms][asset_loader] - INFO : Loading asset: model.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[80719 ms][asset_loader] - INFO : Loading asset: panel.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[80844 ms][asset_loader] - INFO : Loading asset: cuboidal_rod.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[80861 ms][asset_loader] - INFO : Loading asset: 0_5_x_0_5_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[80896 ms][asset_loader] - INFO : Loading asset: small_cube.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[80917 ms][asset_loader] - INFO : Loading asset: 1_x_1_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[80929 ms][asset_loader] - INFO : Loading asset: left_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[80940 ms][asset_loader] - INFO : Loading asset: right_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[80961 ms][asset_loader] - INFO : Loading asset: back_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[80980 ms][asset_loader] - INFO : Loading asset: front_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[80998 ms][asset_loader] - INFO : Loading asset: bottom_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[81002 ms][asset_loader] - INFO : Loading asset: top_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[81063 ms][env_manager] - INFO : Populating environment 0 (env_manager.py:179)[0m
+[33;20m[105486 ms][robot_manager] - WARNING : 
+Robot mass: 1.2400000467896461,
+Inertia: tensor([[0.0134, 0.0000, 0.0000],
+        [0.0000, 0.0144, 0.0000],
+        [0.0000, 0.0000, 0.0138]], device='cuda:0'),
+Robot COM: tensor([[0., 0., 0., 1.]], device='cuda:0') (robot_manager.py:427)[0m
+[33;20m[105486 ms][robot_manager] - WARNING : Calculated robot mass and inertia for this robot. This code assumes that your robot is the same across environments. (robot_manager.py:430)[0m
+[31;1m[105486 ms][robot_manager] - CRITICAL : If your robot differs across environments you need to perform this computation for each different robot here. (robot_manager.py:433)[0m
+[37m[105729 ms][env_manager] - INFO : [DONE] Populating environments. (env_manager.py:75)[0m
+[33;20m[105753 ms][IsaacGymEnvManager] - WARNING : Headless: True (IGE_env_manager.py:424)[0m
+[37m[105753 ms][IsaacGymEnvManager] - INFO : Headless mode. Viewer not created. (IGE_env_manager.py:434)[0m
+[33;20m[106436 ms][asset_manager] - WARNING : Number of obstacles to be kept in the environment: 9 (asset_manager.py:32)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:45: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(self.min_thrust, device=self.device, dtype=torch.float32).expand(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:48: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(self.max_thrust, device=self.device, dtype=torch.float32).expand(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:55: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.motor_time_constants_decreasing = torch_rand_float_tensor(
+[33;20m[119045 ms][control_allocation] - WARNING : Control allocation does not account for actuator limits. This leads to suboptimal allocation (control_allocation.py:48)[0m
+[37m[119045 ms][WarpSensor] - INFO : Camera sensor initialized (warp_sensor.py:50)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:161: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  local_euler_rotation = torch_rand_float_tensor(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:164: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.sensor_local_orientation[env_ids] = quat_from_euler_xyz(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:184: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.sensor_orientation[:] = quat_mul(
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/gym/spaces/box.py:84: UserWarning: [33mWARN: Box bound precision lowered by casting to float32[0m
+  logger.warn(f"Box bound precision lowered by casting to {self.dtype}")
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:290: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_vehicle_linvel[:] = quat_rotate_inverse(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:293: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_body_linvel[:] = quat_rotate_inverse(self.robot_orientation, self.robot_linvel)
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/controllers/base_lee_controller.py:132: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  RT_Rd = quat_to_rotation_matrix(RT_Rd_quat)
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/controllers/base_lee_controller.py:134: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  angvel_error = self.robot_body_angvel - quat_rotate(RT_Rd_quat, setpoint_angvel)
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:288: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_euler_angles[:] = ssa(get_euler_xyz_tensor(self.robot_orientation))
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:289: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_vehicle_orientation[:] = vehicle_frame_quat_from_quat(self.robot_orientation)
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/controllers/velocity_control.py:43: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.desired_body_angvel[:] = euler_rates_to_body_rates(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:97: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  mixing_factor = self.mixing_factor_function(self.dt, motor_time_constants)
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:109: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.current_motor_thrust[:] = compute_thrust_with_rpm_time_constant_rk4(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/navigation_task/navigation_task.py:405: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.pos_error_vehicle_frame[:] = quat_rotate_inverse(
+[31;1m[122236 ms][navigation_task] - CRITICAL : Crash is happening too soon. (navigation_task.py:195)[0m
+[31;1m[122237 ms][navigation_task] - CRITICAL : Envs crashing too soon: tensor([ 0,  1,  2,  3,  4,  5,  6,  7,  8,  9, 10, 11, 12, 13, 14, 15, 16, 17,
+        18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35,
+        36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53,
+        54, 55, 56, 57, 58, 59, 60, 61, 62, 63], device='cuda:0') (navigation_task.py:196)[0m
+[31;1m[122237 ms][navigation_task] - CRITICAL : Time at crash: tensor([1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1], device='cuda:0',
+       dtype=torch.int32) (navigation_task.py:197)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/asset_manager.py:59: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  sampled_asset_state_ratio = torch_rand_float_tensor(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/asset_manager.py:62: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.env_asset_state_tensor[env_ids, :, 0:3] = torch_interpolate_ratio(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/asset_manager.py:67: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.env_asset_state_tensor[env_ids, :, 3:7] = quat_from_euler_xyz_tensor(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/warp_env_manager.py:44: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.vertex_maps_per_env_updated[:] = tf_apply(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/navigation_task/navigation_task.py:168: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.target_position[env_ids] = torch_interpolate_ratio(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/navigation_task/navigation_task.py:408: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  return compute_reward(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:184: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_state[env_ids, 0:3] = torch_interpolate_ratio(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/controllers/base_lee_controller.py:101: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.K_linvel_tensor_current[env_ids] = torch_rand_float_tensor(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:196: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_state[env_ids, 3:7] = quat_from_euler_xyz_tensor(random_state[env_ids, 3:6])
+[33;20m[336597 ms][navigation_task] - WARNING : Curriculum Level: 15, Curriculum progress fraction: 0.0 (navigation_task.py:262)[0m
+[33;20m[336597 ms][navigation_task] - WARNING : 
+Success Rate: 0.00048804294783622026
+Crash Rate: 0.8818936347961426
+Timeout Rate: 0.11761835217475891 (navigation_task.py:265)[0m
+[33;20m[336597 ms][navigation_task] - WARNING : 
+Successes: 1
+Crashes : 1807
+Timeouts: 241 (navigation_task.py:268)[0m
+[31;1m[566524 ms][navigation_task] - CRITICAL : Crash is happening too soon. (navigation_task.py:195)[0m
+[31;1m[566525 ms][navigation_task] - CRITICAL : Envs crashing too soon: tensor([33], device='cuda:0') (navigation_task.py:196)[0m
+[31;1m[566525 ms][navigation_task] - CRITICAL : Time at crash: tensor([4], device='cuda:0', dtype=torch.int32) (navigation_task.py:197)[0m
+[33;20m[571045 ms][navigation_task] - WARNING : Curriculum Level: 15, Curriculum progress fraction: 0.0 (navigation_task.py:262)[0m
+[33;20m[571045 ms][navigation_task] - WARNING : 
+Success Rate: 0.01171875
+Crash Rate: 0.72998046875
+Timeout Rate: 0.25830078125 (navigation_task.py:265)[0m
+[33;20m[571045 ms][navigation_task] - WARNING : 
+Successes: 24
+Crashes : 1495
+Timeouts: 529 (navigation_task.py:268)[0m
+[33;20m[736063 ms][navigation_task] - WARNING : Curriculum Level: 15, Curriculum progress fraction: 0.0 (navigation_task.py:262)[0m
+[33;20m[736063 ms][navigation_task] - WARNING : 
+Success Rate: 0.0
+Crash Rate: 0.9462890625
+Timeout Rate: 0.0537109375 (navigation_task.py:265)[0m
+[33;20m[736063 ms][navigation_task] - WARNING : 
+Successes: 0
+Crashes : 1938
+Timeouts: 110 (navigation_task.py:268)[0m
+[31;1m[760867 ms][navigation_task] - CRITICAL : Crash is happening too soon. (navigation_task.py:195)[0m
+[31;1m[760867 ms][navigation_task] - CRITICAL : Envs crashing too soon: tensor([42], device='cuda:0') (navigation_task.py:196)[0m
+[31;1m[760867 ms][navigation_task] - CRITICAL : Time at crash: tensor([4], device='cuda:0', dtype=torch.int32) (navigation_task.py:197)[0m
+[31;1m[890993 ms][navigation_task] - CRITICAL : Crash is happening too soon. (navigation_task.py:195)[0m
+[31;1m[890993 ms][navigation_task] - CRITICAL : Envs crashing too soon: tensor([45], device='cuda:0') (navigation_task.py:196)[0m
+[31;1m[890993 ms][navigation_task] - CRITICAL : Time at crash: tensor([4], device='cuda:0', dtype=torch.int32) (navigation_task.py:197)[0m
+[33;20m[895762 ms][navigation_task] - WARNING : Curriculum Level: 15, Curriculum progress fraction: 0.0 (navigation_task.py:262)[0m
+[33;20m[895762 ms][navigation_task] - WARNING : 
+Success Rate: 0.0
+Crash Rate: 0.9399999976158142
+Timeout Rate: 0.05999999865889549 (navigation_task.py:265)[0m
+[33;20m[895762 ms][navigation_task] - WARNING : 
+Successes: 0
+Crashes : 1927
+Timeouts: 123 (navigation_task.py:268)[0m
+[33;20m[1166307 ms][navigation_task] - WARNING : Curriculum Level: 15, Curriculum progress fraction: 0.0 (navigation_task.py:262)[0m
+[33;20m[1166307 ms][navigation_task] - WARNING : 
+Success Rate: 0.012201073579490185
+Crash Rate: 0.5978525876998901
+Timeout Rate: 0.389946311712265 (navigation_task.py:265)[0m
+[33;20m[1166307 ms][navigation_task] - WARNING : 
+Successes: 25
+Crashes : 1225
+Timeouts: 799 (navigation_task.py:268)[0m
+[33;20m[1459526 ms][navigation_task] - WARNING : Curriculum Level: 15, Curriculum progress fraction: 0.0 (navigation_task.py:262)[0m
+[33;20m[1459526 ms][navigation_task] - WARNING : 
+Success Rate: 0.0341796875
+Crash Rate: 0.5419921875
+Timeout Rate: 0.423828125 (navigation_task.py:265)[0m
+[33;20m[1459526 ms][navigation_task] - WARNING : 
+Successes: 70
+Crashes : 1110
+Timeouts: 868 (navigation_task.py:268)[0m
+Loading extension module gymtorch...
+Warp 1.0.0 initialized:
+   CUDA Toolkit 11.5, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 4060" (8 GiB, sm_89, mempool enabled)
+   Kernel cache:
+     /vol/home/s4181794/.cache/warp/1.0.0
+[isaacgym:gymutil.py] Unknown args:  []
+Loading config:  ppo_aerial_quad.yaml
+self.seed = 8
+Started to train
+[isaacgym:gymutil.py] Unknown args:  ['--experiment_name=RGB01']
+WARNING: allocation matrix is not full rank. Rank: 4
+creating render graph
+Module warp.utils load on device 'cuda:0' took 112.48 ms
+Module aerial_gym.sensors.warp.warp_kernels.warp_camera_kernels load on device 'cuda:0' took 171.85 ms
+Module aerial_gym.sensors.warp.warp_kernels.warp_stereo_camera_kernels load on device 'cuda:0' took 218.97 ms
+Module aerial_gym.sensors.warp.warp_kernels.warp_lidar_kernels load on device 'cuda:0' took 145.46 ms
+finishing capture of render graph
+Encoder network initialized.
+Defined encoder.
+[ImgDecoder] Starting create_model
+[ImgDecoder] Done with create_model
+Defined decoder.
+Loading weights from file:  /vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/utils/vae/weights/ICRA_test_set_more_sim_data_kld_beta_3_LD_64_epoch_49.pth
+Box(-1.0, 1.0, (4,), float32) Box(-inf, inf, (81,), float32)
+seq_length: 4
+current training device: cuda:0
+build mlp: 81
+RunningMeanStd:  (1,)
+fps step: 76 fps step and policy inference: 76 fps total: 72 epoch: 1/400 frames: 0
+fps step: 816 fps step and policy inference: 810 fps total: 530 epoch: 2/400 frames: 2048
+fps step: 825 fps step and policy inference: 819 fps total: 536 epoch: 3/400 frames: 4096
+fps step: 830 fps step and policy inference: 824 fps total: 538 epoch: 4/400 frames: 6144
+fps step: 843 fps step and policy inference: 836 fps total: 541 epoch: 5/400 frames: 8192
+fps step: 829 fps step and policy inference: 823 fps total: 536 epoch: 6/400 frames: 10240
+fps step: 839 fps step and policy inference: 833 fps total: 537 epoch: 7/400 frames: 12288
+fps step: 840 fps step and policy inference: 834 fps total: 540 epoch: 8/400 frames: 14336
+fps step: 856 fps step and policy inference: 850 fps total: 549 epoch: 9/400 frames: 16384
+fps step: 833 fps step and policy inference: 827 fps total: 536 epoch: 10/400 frames: 18432
+saving next best rewards:  [-88.71892]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 849 fps step and policy inference: 843 fps total: 536 epoch: 11/400 frames: 20480
+saving next best rewards:  [-88.63216]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 843 fps step and policy inference: 837 fps total: 543 epoch: 12/400 frames: 22528
+saving next best rewards:  [-88.02703]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 847 fps step and policy inference: 841 fps total: 540 epoch: 13/400 frames: 24576
+saving next best rewards:  [-86.09352]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 842 fps step and policy inference: 836 fps total: 543 epoch: 14/400 frames: 26624
+saving next best rewards:  [-85.78322]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 827 fps step and policy inference: 821 fps total: 522 epoch: 15/400 frames: 28672
+saving next best rewards:  [-84.403046]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 847 fps step and policy inference: 841 fps total: 545 epoch: 16/400 frames: 30720
+saving next best rewards:  [-81.33688]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 845 fps step and policy inference: 839 fps total: 540 epoch: 17/400 frames: 32768
+fps step: 849 fps step and policy inference: 843 fps total: 537 epoch: 18/400 frames: 34816
+fps step: 840 fps step and policy inference: 834 fps total: 536 epoch: 19/400 frames: 36864
+fps step: 841 fps step and policy inference: 835 fps total: 537 epoch: 20/400 frames: 38912
+fps step: 852 fps step and policy inference: 846 fps total: 537 epoch: 21/400 frames: 40960
+fps step: 835 fps step and policy inference: 829 fps total: 530 epoch: 22/400 frames: 43008
+fps step: 823 fps step and policy inference: 817 fps total: 519 epoch: 23/400 frames: 45056
+fps step: 812 fps step and policy inference: 805 fps total: 513 epoch: 24/400 frames: 47104
+fps step: 823 fps step and policy inference: 815 fps total: 516 epoch: 25/400 frames: 49152
+fps step: 804 fps step and policy inference: 796 fps total: 512 epoch: 26/400 frames: 51200
+fps step: 832 fps step and policy inference: 825 fps total: 522 epoch: 27/400 frames: 53248
+fps step: 839 fps step and policy inference: 831 fps total: 521 epoch: 28/400 frames: 55296
+fps step: 819 fps step and policy inference: 812 fps total: 516 epoch: 29/400 frames: 57344
+saving next best rewards:  [-76.367096]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 816 fps step and policy inference: 809 fps total: 514 epoch: 30/400 frames: 59392
+saving next best rewards:  [-73.679955]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 837 fps step and policy inference: 830 fps total: 528 epoch: 31/400 frames: 61440
+fps step: 855 fps step and policy inference: 849 fps total: 543 epoch: 32/400 frames: 63488
+saving next best rewards:  [-62.878567]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 843 fps step and policy inference: 837 fps total: 542 epoch: 33/400 frames: 65536
+fps step: 846 fps step and policy inference: 840 fps total: 540 epoch: 34/400 frames: 67584
+fps step: 854 fps step and policy inference: 848 fps total: 546 epoch: 35/400 frames: 69632
+fps step: 857 fps step and policy inference: 851 fps total: 546 epoch: 36/400 frames: 71680
+saving next best rewards:  [-60.18622]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 855 fps step and policy inference: 849 fps total: 547 epoch: 37/400 frames: 73728
+saving next best rewards:  [-56.641495]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 841 fps step and policy inference: 835 fps total: 541 epoch: 38/400 frames: 75776
+saving next best rewards:  [-48.698025]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 832 fps step and policy inference: 826 fps total: 538 epoch: 39/400 frames: 77824
+fps step: 823 fps step and policy inference: 817 fps total: 533 epoch: 40/400 frames: 79872
+saving next best rewards:  [-40.749733]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 838 fps step and policy inference: 833 fps total: 541 epoch: 41/400 frames: 81920
+saving next best rewards:  [-38.89073]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 838 fps step and policy inference: 833 fps total: 540 epoch: 42/400 frames: 83968
+saving next best rewards:  [-36.83297]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 844 fps step and policy inference: 838 fps total: 540 epoch: 43/400 frames: 86016
+fps step: 843 fps step and policy inference: 837 fps total: 538 epoch: 44/400 frames: 88064
+saving next best rewards:  [-31.386919]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 828 fps step and policy inference: 823 fps total: 534 epoch: 45/400 frames: 90112
+saving next best rewards:  [-28.948448]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 836 fps step and policy inference: 831 fps total: 540 epoch: 46/400 frames: 92160
+saving next best rewards:  [-28.285654]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 858 fps step and policy inference: 852 fps total: 549 epoch: 47/400 frames: 94208
+saving next best rewards:  [-24.757761]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 852 fps step and policy inference: 846 fps total: 538 epoch: 48/400 frames: 96256
+fps step: 860 fps step and policy inference: 854 fps total: 549 epoch: 49/400 frames: 98304
+fps step: 848 fps step and policy inference: 842 fps total: 543 epoch: 50/400 frames: 100352
+fps step: 834 fps step and policy inference: 828 fps total: 537 epoch: 51/400 frames: 102400
+fps step: 860 fps step and policy inference: 854 fps total: 541 epoch: 52/400 frames: 104448
+fps step: 846 fps step and policy inference: 841 fps total: 538 epoch: 53/400 frames: 106496
+saving next best rewards:  [-18.918222]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 839 fps step and policy inference: 833 fps total: 537 epoch: 54/400 frames: 108544
+saving next best rewards:  [-13.012827]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 837 fps step and policy inference: 831 fps total: 539 epoch: 55/400 frames: 110592
+saving next best rewards:  [-3.7041585]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 832 fps step and policy inference: 826 fps total: 537 epoch: 56/400 frames: 112640
+fps step: 849 fps step and policy inference: 843 fps total: 537 epoch: 57/400 frames: 114688
+fps step: 858 fps step and policy inference: 852 fps total: 540 epoch: 58/400 frames: 116736
+saving next best rewards:  [1.4828564]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 860 fps step and policy inference: 854 fps total: 550 epoch: 59/400 frames: 118784
+fps step: 857 fps step and policy inference: 851 fps total: 545 epoch: 60/400 frames: 120832
+saving next best rewards:  [5.2599354]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 838 fps step and policy inference: 832 fps total: 530 epoch: 61/400 frames: 122880
+fps step: 837 fps step and policy inference: 831 fps total: 540 epoch: 62/400 frames: 124928
+fps step: 834 fps step and policy inference: 829 fps total: 536 epoch: 63/400 frames: 126976
+fps step: 846 fps step and policy inference: 840 fps total: 531 epoch: 64/400 frames: 129024
+fps step: 854 fps step and policy inference: 848 fps total: 543 epoch: 65/400 frames: 131072
+fps step: 853 fps step and policy inference: 847 fps total: 540 epoch: 66/400 frames: 133120
+fps step: 858 fps step and policy inference: 852 fps total: 547 epoch: 67/400 frames: 135168
+fps step: 856 fps step and policy inference: 850 fps total: 540 epoch: 68/400 frames: 137216
+fps step: 848 fps step and policy inference: 842 fps total: 537 epoch: 69/400 frames: 139264
+fps step: 847 fps step and policy inference: 841 fps total: 544 epoch: 70/400 frames: 141312
+fps step: 851 fps step and policy inference: 845 fps total: 542 epoch: 71/400 frames: 143360
+fps step: 860 fps step and policy inference: 854 fps total: 550 epoch: 72/400 frames: 145408
+fps step: 839 fps step and policy inference: 833 fps total: 530 epoch: 73/400 frames: 147456
+fps step: 855 fps step and policy inference: 849 fps total: 539 epoch: 74/400 frames: 149504
+fps step: 832 fps step and policy inference: 826 fps total: 536 epoch: 75/400 frames: 151552
+fps step: 842 fps step and policy inference: 836 fps total: 541 epoch: 76/400 frames: 153600
+fps step: 842 fps step and policy inference: 836 fps total: 537 epoch: 77/400 frames: 155648
+fps step: 847 fps step and policy inference: 841 fps total: 544 epoch: 78/400 frames: 157696
+fps step: 852 fps step and policy inference: 846 fps total: 545 epoch: 79/400 frames: 159744
+fps step: 855 fps step and policy inference: 849 fps total: 546 epoch: 80/400 frames: 161792
+fps step: 854 fps step and policy inference: 848 fps total: 534 epoch: 81/400 frames: 163840
+fps step: 856 fps step and policy inference: 850 fps total: 544 epoch: 82/400 frames: 165888
+fps step: 844 fps step and policy inference: 839 fps total: 543 epoch: 83/400 frames: 167936
+fps step: 848 fps step and policy inference: 842 fps total: 545 epoch: 84/400 frames: 169984
+fps step: 846 fps step and policy inference: 840 fps total: 544 epoch: 85/400 frames: 172032
+fps step: 832 fps step and policy inference: 826 fps total: 537 epoch: 86/400 frames: 174080
+fps step: 852 fps step and policy inference: 846 fps total: 543 epoch: 87/400 frames: 176128
+fps step: 822 fps step and policy inference: 817 fps total: 529 epoch: 88/400 frames: 178176
+fps step: 827 fps step and policy inference: 821 fps total: 532 epoch: 89/400 frames: 180224
+fps step: 845 fps step and policy inference: 839 fps total: 541 epoch: 90/400 frames: 182272
+fps step: 848 fps step and policy inference: 842 fps total: 542 epoch: 91/400 frames: 184320
+fps step: 843 fps step and policy inference: 837 fps total: 542 epoch: 92/400 frames: 186368
+fps step: 840 fps step and policy inference: 834 fps total: 541 epoch: 93/400 frames: 188416
+fps step: 849 fps step and policy inference: 843 fps total: 544 epoch: 94/400 frames: 190464
+fps step: 850 fps step and policy inference: 844 fps total: 545 epoch: 95/400 frames: 192512
+fps step: 842 fps step and policy inference: 836 fps total: 540 epoch: 96/400 frames: 194560
+fps step: 824 fps step and policy inference: 818 fps total: 535 epoch: 97/400 frames: 196608
+fps step: 839 fps step and policy inference: 833 fps total: 528 epoch: 98/400 frames: 198656
+fps step: 828 fps step and policy inference: 822 fps total: 533 epoch: 99/400 frames: 200704
+fps step: 827 fps step and policy inference: 821 fps total: 528 epoch: 100/400 frames: 202752
+fps step: 830 fps step and policy inference: 824 fps total: 530 epoch: 101/400 frames: 204800
+fps step: 861 fps step and policy inference: 855 fps total: 547 epoch: 102/400 frames: 206848
+fps step: 842 fps step and policy inference: 836 fps total: 531 epoch: 103/400 frames: 208896
+fps step: 832 fps step and policy inference: 826 fps total: 537 epoch: 104/400 frames: 210944
+fps step: 839 fps step and policy inference: 833 fps total: 537 epoch: 105/400 frames: 212992
+fps step: 827 fps step and policy inference: 821 fps total: 531 epoch: 106/400 frames: 215040
+fps step: 839 fps step and policy inference: 833 fps total: 540 epoch: 107/400 frames: 217088
+fps step: 837 fps step and policy inference: 832 fps total: 539 epoch: 108/400 frames: 219136
+fps step: 829 fps step and policy inference: 824 fps total: 534 epoch: 109/400 frames: 221184
+fps step: 825 fps step and policy inference: 820 fps total: 531 epoch: 110/400 frames: 223232
+fps step: 831 fps step and policy inference: 825 fps total: 537 epoch: 111/400 frames: 225280
+fps step: 848 fps step and policy inference: 842 fps total: 537 epoch: 112/400 frames: 227328
+fps step: 838 fps step and policy inference: 832 fps total: 534 epoch: 113/400 frames: 229376
+fps step: 847 fps step and policy inference: 841 fps total: 535 epoch: 114/400 frames: 231424
+fps step: 820 fps step and policy inference: 814 fps total: 533 epoch: 115/400 frames: 233472
+fps step: 827 fps step and policy inference: 821 fps total: 532 epoch: 116/400 frames: 235520
+fps step: 834 fps step and policy inference: 828 fps total: 533 epoch: 117/400 frames: 237568
+fps step: 836 fps step and policy inference: 830 fps total: 539 epoch: 118/400 frames: 239616
+fps step: 836 fps step and policy inference: 830 fps total: 537 epoch: 119/400 frames: 241664
+fps step: 841 fps step and policy inference: 835 fps total: 541 epoch: 120/400 frames: 243712
+fps step: 853 fps step and policy inference: 847 fps total: 538 epoch: 121/400 frames: 245760
+fps step: 849 fps step and policy inference: 842 fps total: 543 epoch: 122/400 frames: 247808
+fps step: 834 fps step and policy inference: 828 fps total: 539 epoch: 123/400 frames: 249856
+fps step: 844 fps step and policy inference: 838 fps total: 541 epoch: 124/400 frames: 251904
+fps step: 843 fps step and policy inference: 837 fps total: 539 epoch: 125/400 frames: 253952
+fps step: 837 fps step and policy inference: 831 fps total: 533 epoch: 126/400 frames: 256000
+fps step: 828 fps step and policy inference: 822 fps total: 535 epoch: 127/400 frames: 258048
+fps step: 834 fps step and policy inference: 828 fps total: 533 epoch: 128/400 frames: 260096
+fps step: 838 fps step and policy inference: 832 fps total: 535 epoch: 129/400 frames: 262144
+fps step: 843 fps step and policy inference: 837 fps total: 537 epoch: 130/400 frames: 264192
+fps step: 850 fps step and policy inference: 844 fps total: 532 epoch: 131/400 frames: 266240
+fps step: 831 fps step and policy inference: 825 fps total: 535 epoch: 132/400 frames: 268288
+fps step: 843 fps step and policy inference: 837 fps total: 539 epoch: 133/400 frames: 270336
+fps step: 854 fps step and policy inference: 848 fps total: 538 epoch: 134/400 frames: 272384
+fps step: 848 fps step and policy inference: 842 fps total: 537 epoch: 135/400 frames: 274432
+fps step: 835 fps step and policy inference: 829 fps total: 538 epoch: 136/400 frames: 276480
+fps step: 829 fps step and policy inference: 823 fps total: 531 epoch: 137/400 frames: 278528
+fps step: 820 fps step and policy inference: 815 fps total: 531 epoch: 138/400 frames: 280576
+fps step: 816 fps step and policy inference: 810 fps total: 529 epoch: 139/400 frames: 282624
+fps step: 829 fps step and policy inference: 823 fps total: 533 epoch: 140/400 frames: 284672
+fps step: 832 fps step and policy inference: 826 fps total: 533 epoch: 141/400 frames: 286720
+fps step: 837 fps step and policy inference: 831 fps total: 536 epoch: 142/400 frames: 288768
+fps step: 847 fps step and policy inference: 841 fps total: 544 epoch: 143/400 frames: 290816
+fps step: 839 fps step and policy inference: 833 fps total: 536 epoch: 144/400 frames: 292864
+fps step: 841 fps step and policy inference: 835 fps total: 536 epoch: 145/400 frames: 294912
+fps step: 834 fps step and policy inference: 828 fps total: 537 epoch: 146/400 frames: 296960
+fps step: 830 fps step and policy inference: 824 fps total: 524 epoch: 147/400 frames: 299008
+fps step: 840 fps step and policy inference: 834 fps total: 534 epoch: 148/400 frames: 301056
+fps step: 848 fps step and policy inference: 841 fps total: 537 epoch: 149/400 frames: 303104
+fps step: 824 fps step and policy inference: 818 fps total: 534 epoch: 150/400 frames: 305152
+fps step: 828 fps step and policy inference: 823 fps total: 537 epoch: 151/400 frames: 307200
+fps step: 821 fps step and policy inference: 815 fps total: 533 epoch: 152/400 frames: 309248
+fps step: 823 fps step and policy inference: 817 fps total: 533 epoch: 153/400 frames: 311296
+fps step: 812 fps step and policy inference: 806 fps total: 529 epoch: 154/400 frames: 313344
+fps step: 818 fps step and policy inference: 812 fps total: 529 epoch: 155/400 frames: 315392
+fps step: 823 fps step and policy inference: 817 fps total: 531 epoch: 156/400 frames: 317440
+fps step: 814 fps step and policy inference: 808 fps total: 525 epoch: 157/400 frames: 319488
+fps step: 845 fps step and policy inference: 839 fps total: 542 epoch: 158/400 frames: 321536
+fps step: 828 fps step and policy inference: 822 fps total: 531 epoch: 159/400 frames: 323584
+fps step: 825 fps step and policy inference: 820 fps total: 530 epoch: 160/400 frames: 325632
+fps step: 816 fps step and policy inference: 810 fps total: 526 epoch: 161/400 frames: 327680
+fps step: 834 fps step and policy inference: 828 fps total: 538 epoch: 162/400 frames: 329728
+fps step: 827 fps step and policy inference: 822 fps total: 536 epoch: 163/400 frames: 331776
+fps step: 833 fps step and policy inference: 827 fps total: 527 epoch: 164/400 frames: 333824
+fps step: 839 fps step and policy inference: 833 fps total: 533 epoch: 165/400 frames: 335872
+fps step: 836 fps step and policy inference: 830 fps total: 532 epoch: 166/400 frames: 337920
+fps step: 845 fps step and policy inference: 839 fps total: 542 epoch: 167/400 frames: 339968
+fps step: 848 fps step and policy inference: 842 fps total: 545 epoch: 168/400 frames: 342016
+fps step: 834 fps step and policy inference: 829 fps total: 530 epoch: 169/400 frames: 344064
+fps step: 822 fps step and policy inference: 817 fps total: 532 epoch: 170/400 frames: 346112
+fps step: 839 fps step and policy inference: 833 fps total: 537 epoch: 171/400 frames: 348160
+fps step: 833 fps step and policy inference: 827 fps total: 534 epoch: 172/400 frames: 350208
+fps step: 847 fps step and policy inference: 841 fps total: 539 epoch: 173/400 frames: 352256
+fps step: 851 fps step and policy inference: 845 fps total: 539 epoch: 174/400 frames: 354304
+fps step: 841 fps step and policy inference: 835 fps total: 534 epoch: 175/400 frames: 356352
+fps step: 834 fps step and policy inference: 828 fps total: 539 epoch: 176/400 frames: 358400
+fps step: 844 fps step and policy inference: 838 fps total: 542 epoch: 177/400 frames: 360448
+fps step: 847 fps step and policy inference: 842 fps total: 541 epoch: 178/400 frames: 362496
+fps step: 844 fps step and policy inference: 838 fps total: 542 epoch: 179/400 frames: 364544
+fps step: 848 fps step and policy inference: 843 fps total: 542 epoch: 180/400 frames: 366592
+fps step: 828 fps step and policy inference: 822 fps total: 527 epoch: 181/400 frames: 368640
+fps step: 847 fps step and policy inference: 841 fps total: 544 epoch: 182/400 frames: 370688
+fps step: 845 fps step and policy inference: 839 fps total: 543 epoch: 183/400 frames: 372736
+fps step: 834 fps step and policy inference: 828 fps total: 538 epoch: 184/400 frames: 374784
+fps step: 841 fps step and policy inference: 835 fps total: 540 epoch: 185/400 frames: 376832
+fps step: 844 fps step and policy inference: 838 fps total: 540 epoch: 186/400 frames: 378880
+fps step: 845 fps step and policy inference: 839 fps total: 543 epoch: 187/400 frames: 380928
+fps step: 847 fps step and policy inference: 841 fps total: 545 epoch: 188/400 frames: 382976
+fps step: 846 fps step and policy inference: 840 fps total: 540 epoch: 189/400 frames: 385024
+fps step: 834 fps step and policy inference: 829 fps total: 539 epoch: 190/400 frames: 387072
+fps step: 824 fps step and policy inference: 818 fps total: 526 epoch: 191/400 frames: 389120
+fps step: 850 fps step and policy inference: 844 fps total: 543 epoch: 192/400 frames: 391168
+fps step: 836 fps step and policy inference: 830 fps total: 537 epoch: 193/400 frames: 393216
+fps step: 845 fps step and policy inference: 838 fps total: 542 epoch: 194/400 frames: 395264
+fps step: 827 fps step and policy inference: 822 fps total: 535 epoch: 195/400 frames: 397312
+fps step: 831 fps step and policy inference: 826 fps total: 530 epoch: 196/400 frames: 399360
+fps step: 823 fps step and policy inference: 817 fps total: 523 epoch: 197/400 frames: 401408
+fps step: 848 fps step and policy inference: 842 fps total: 540 epoch: 198/400 frames: 403456
+fps step: 843 fps step and policy inference: 837 fps total: 536 epoch: 199/400 frames: 405504
+fps step: 842 fps step and policy inference: 836 fps total: 534 epoch: 200/400 frames: 407552
+fps step: 836 fps step and policy inference: 830 fps total: 540 epoch: 201/400 frames: 409600
+fps step: 831 fps step and policy inference: 825 fps total: 537 epoch: 202/400 frames: 411648
+fps step: 835 fps step and policy inference: 830 fps total: 538 epoch: 203/400 frames: 413696
+fps step: 836 fps step and policy inference: 830 fps total: 538 epoch: 204/400 frames: 415744
+fps step: 826 fps step and policy inference: 820 fps total: 534 epoch: 205/400 frames: 417792
+fps step: 850 fps step and policy inference: 844 fps total: 544 epoch: 206/400 frames: 419840
+fps step: 830 fps step and policy inference: 824 fps total: 537 epoch: 207/400 frames: 421888
+fps step: 843 fps step and policy inference: 838 fps total: 540 epoch: 208/400 frames: 423936
+fps step: 850 fps step and policy inference: 844 fps total: 540 epoch: 209/400 frames: 425984
+fps step: 842 fps step and policy inference: 836 fps total: 543 epoch: 210/400 frames: 428032
+fps step: 828 fps step and policy inference: 822 fps total: 533 epoch: 211/400 frames: 430080
+fps step: 853 fps step and policy inference: 847 fps total: 535 epoch: 212/400 frames: 432128
+fps step: 854 fps step and policy inference: 848 fps total: 545 epoch: 213/400 frames: 434176
+fps step: 843 fps step and policy inference: 837 fps total: 532 epoch: 214/400 frames: 436224
+fps step: 822 fps step and policy inference: 816 fps total: 530 epoch: 215/400 frames: 438272
+fps step: 843 fps step and policy inference: 838 fps total: 539 epoch: 216/400 frames: 440320
+fps step: 852 fps step and policy inference: 846 fps total: 546 epoch: 217/400 frames: 442368
+fps step: 852 fps step and policy inference: 846 fps total: 540 epoch: 218/400 frames: 444416
+fps step: 833 fps step and policy inference: 827 fps total: 532 epoch: 219/400 frames: 446464
+fps step: 852 fps step and policy inference: 846 fps total: 545 epoch: 220/400 frames: 448512
+fps step: 846 fps step and policy inference: 841 fps total: 540 epoch: 221/400 frames: 450560
+fps step: 842 fps step and policy inference: 836 fps total: 541 epoch: 222/400 frames: 452608
+fps step: 857 fps step and policy inference: 851 fps total: 544 epoch: 223/400 frames: 454656
+fps step: 857 fps step and policy inference: 851 fps total: 541 epoch: 224/400 frames: 456704
+fps step: 858 fps step and policy inference: 852 fps total: 539 epoch: 225/400 frames: 458752
+fps step: 848 fps step and policy inference: 842 fps total: 542 epoch: 226/400 frames: 460800
+fps step: 857 fps step and policy inference: 851 fps total: 546 epoch: 227/400 frames: 462848
+fps step: 853 fps step and policy inference: 847 fps total: 545 epoch: 228/400 frames: 464896
+fps step: 849 fps step and policy inference: 843 fps total: 543 epoch: 229/400 frames: 466944
+fps step: 845 fps step and policy inference: 839 fps total: 543 epoch: 230/400 frames: 468992
+fps step: 847 fps step and policy inference: 841 fps total: 537 epoch: 231/400 frames: 471040
+fps step: 852 fps step and policy inference: 846 fps total: 544 epoch: 232/400 frames: 473088
+fps step: 826 fps step and policy inference: 821 fps total: 534 epoch: 233/400 frames: 475136
+fps step: 841 fps step and policy inference: 836 fps total: 534 epoch: 234/400 frames: 477184
+fps step: 855 fps step and policy inference: 848 fps total: 541 epoch: 235/400 frames: 479232
+fps step: 837 fps step and policy inference: 831 fps total: 540 epoch: 236/400 frames: 481280
+fps step: 832 fps step and policy inference: 826 fps total: 538 epoch: 237/400 frames: 483328
+fps step: 845 fps step and policy inference: 839 fps total: 540 epoch: 238/400 frames: 485376
+fps step: 851 fps step and policy inference: 845 fps total: 538 epoch: 239/400 frames: 487424
+fps step: 855 fps step and policy inference: 848 fps total: 539 epoch: 240/400 frames: 489472
+fps step: 852 fps step and policy inference: 845 fps total: 538 epoch: 241/400 frames: 491520
+fps step: 862 fps step and policy inference: 856 fps total: 543 epoch: 242/400 frames: 493568
+fps step: 857 fps step and policy inference: 851 fps total: 540 epoch: 243/400 frames: 495616
+fps step: 852 fps step and policy inference: 845 fps total: 538 epoch: 244/400 frames: 497664
+fps step: 851 fps step and policy inference: 844 fps total: 545 epoch: 245/400 frames: 499712
+fps step: 841 fps step and policy inference: 835 fps total: 536 epoch: 246/400 frames: 501760
+fps step: 844 fps step and policy inference: 838 fps total: 531 epoch: 247/400 frames: 503808
+fps step: 853 fps step and policy inference: 847 fps total: 543 epoch: 248/400 frames: 505856
+fps step: 858 fps step and policy inference: 852 fps total: 546 epoch: 249/400 frames: 507904
+fps step: 857 fps step and policy inference: 851 fps total: 546 epoch: 250/400 frames: 509952
+fps step: 856 fps step and policy inference: 850 fps total: 541 epoch: 251/400 frames: 512000
+fps step: 856 fps step and policy inference: 850 fps total: 539 epoch: 252/400 frames: 514048
+fps step: 849 fps step and policy inference: 843 fps total: 543 epoch: 253/400 frames: 516096
+fps step: 847 fps step and policy inference: 841 fps total: 543 epoch: 254/400 frames: 518144
+fps step: 824 fps step and policy inference: 819 fps total: 532 epoch: 255/400 frames: 520192
+fps step: 838 fps step and policy inference: 832 fps total: 540 epoch: 256/400 frames: 522240
+fps step: 839 fps step and policy inference: 833 fps total: 537 epoch: 257/400 frames: 524288
+fps step: 841 fps step and policy inference: 835 fps total: 538 epoch: 258/400 frames: 526336
+fps step: 860 fps step and policy inference: 854 fps total: 547 epoch: 259/400 frames: 528384
+fps step: 848 fps step and policy inference: 842 fps total: 544 epoch: 260/400 frames: 530432
+fps step: 823 fps step and policy inference: 818 fps total: 535 epoch: 261/400 frames: 532480
+fps step: 853 fps step and policy inference: 847 fps total: 547 epoch: 262/400 frames: 534528
+fps step: 841 fps step and policy inference: 835 fps total: 537 epoch: 263/400 frames: 536576
+fps step: 839 fps step and policy inference: 833 fps total: 532 epoch: 264/400 frames: 538624
+fps step: 838 fps step and policy inference: 832 fps total: 541 epoch: 265/400 frames: 540672
+fps step: 840 fps step and policy inference: 835 fps total: 540 epoch: 266/400 frames: 542720
+fps step: 822 fps step and policy inference: 817 fps total: 518 epoch: 267/400 frames: 544768
+fps step: 842 fps step and policy inference: 834 fps total: 523 epoch: 268/400 frames: 546816
+fps step: 816 fps step and policy inference: 808 fps total: 509 epoch: 269/400 frames: 548864
+fps step: 845 fps step and policy inference: 837 fps total: 526 epoch: 270/400 frames: 550912
+fps step: 837 fps step and policy inference: 829 fps total: 522 epoch: 271/400 frames: 552960
+fps step: 827 fps step and policy inference: 819 fps total: 518 epoch: 272/400 frames: 555008
+fps step: 832 fps step and policy inference: 825 fps total: 521 epoch: 273/400 frames: 557056
+fps step: 836 fps step and policy inference: 828 fps total: 523 epoch: 274/400 frames: 559104
+fps step: 839 fps step and policy inference: 832 fps total: 525 epoch: 275/400 frames: 561152
+fps step: 831 fps step and policy inference: 826 fps total: 529 epoch: 276/400 frames: 563200
+fps step: 842 fps step and policy inference: 836 fps total: 538 epoch: 277/400 frames: 565248
+fps step: 856 fps step and policy inference: 850 fps total: 544 epoch: 278/400 frames: 567296
+fps step: 852 fps step and policy inference: 846 fps total: 546 epoch: 279/400 frames: 569344
+fps step: 848 fps step and policy inference: 842 fps total: 532 epoch: 280/400 frames: 571392
+fps step: 854 fps step and policy inference: 848 fps total: 544 epoch: 281/400 frames: 573440
+fps step: 863 fps step and policy inference: 857 fps total: 550 epoch: 282/400 frames: 575488
+fps step: 857 fps step and policy inference: 851 fps total: 546 epoch: 283/400 frames: 577536
+fps step: 855 fps step and policy inference: 849 fps total: 547 epoch: 284/400 frames: 579584
+fps step: 842 fps step and policy inference: 836 fps total: 537 epoch: 285/400 frames: 581632
+fps step: 852 fps step and policy inference: 846 fps total: 542 epoch: 286/400 frames: 583680
+fps step: 852 fps step and policy inference: 846 fps total: 541 epoch: 287/400 frames: 585728
+fps step: 860 fps step and policy inference: 854 fps total: 544 epoch: 288/400 frames: 587776
+fps step: 834 fps step and policy inference: 829 fps total: 536 epoch: 289/400 frames: 589824
+fps step: 836 fps step and policy inference: 830 fps total: 539 epoch: 290/400 frames: 591872
+fps step: 857 fps step and policy inference: 851 fps total: 545 epoch: 291/400 frames: 593920
+fps step: 853 fps step and policy inference: 847 fps total: 546 epoch: 292/400 frames: 595968
+fps step: 854 fps step and policy inference: 848 fps total: 546 epoch: 293/400 frames: 598016
+fps step: 853 fps step and policy inference: 847 fps total: 544 epoch: 294/400 frames: 600064
+fps step: 838 fps step and policy inference: 832 fps total: 535 epoch: 295/400 frames: 602112
+fps step: 836 fps step and policy inference: 830 fps total: 537 epoch: 296/400 frames: 604160
+fps step: 826 fps step and policy inference: 821 fps total: 524 epoch: 297/400 frames: 606208
+fps step: 835 fps step and policy inference: 829 fps total: 535 epoch: 298/400 frames: 608256
+fps step: 832 fps step and policy inference: 826 fps total: 532 epoch: 299/400 frames: 610304
+fps step: 848 fps step and policy inference: 842 fps total: 538 epoch: 300/400 frames: 612352
+fps step: 843 fps step and policy inference: 837 fps total: 541 epoch: 301/400 frames: 614400
+fps step: 844 fps step and policy inference: 839 fps total: 542 epoch: 302/400 frames: 616448
+fps step: 829 fps step and policy inference: 823 fps total: 533 epoch: 303/400 frames: 618496
+fps step: 843 fps step and policy inference: 837 fps total: 541 epoch: 304/400 frames: 620544
+fps step: 856 fps step and policy inference: 849 fps total: 539 epoch: 305/400 frames: 622592
+fps step: 859 fps step and policy inference: 853 fps total: 542 epoch: 306/400 frames: 624640
+fps step: 848 fps step and policy inference: 842 fps total: 543 epoch: 307/400 frames: 626688
+fps step: 838 fps step and policy inference: 833 fps total: 534 epoch: 308/400 frames: 628736
+fps step: 824 fps step and policy inference: 819 fps total: 531 epoch: 309/400 frames: 630784
+fps step: 846 fps step and policy inference: 840 fps total: 543 epoch: 310/400 frames: 632832
+fps step: 847 fps step and policy inference: 841 fps total: 537 epoch: 311/400 frames: 634880
+fps step: 842 fps step and policy inference: 836 fps total: 539 epoch: 312/400 frames: 636928
+saving next best rewards:  [6.78954]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 841 fps step and policy inference: 836 fps total: 536 epoch: 313/400 frames: 638976
+saving next best rewards:  [17.560495]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 849 fps step and policy inference: 843 fps total: 532 epoch: 314/400 frames: 641024
+saving next best rewards:  [17.889341]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 856 fps step and policy inference: 850 fps total: 540 epoch: 315/400 frames: 643072
+fps step: 848 fps step and policy inference: 842 fps total: 541 epoch: 316/400 frames: 645120
+fps step: 844 fps step and policy inference: 838 fps total: 538 epoch: 317/400 frames: 647168
+fps step: 845 fps step and policy inference: 839 fps total: 543 epoch: 318/400 frames: 649216
+fps step: 822 fps step and policy inference: 816 fps total: 534 epoch: 319/400 frames: 651264
+fps step: 859 fps step and policy inference: 853 fps total: 543 epoch: 320/400 frames: 653312
+fps step: 848 fps step and policy inference: 843 fps total: 537 epoch: 321/400 frames: 655360
+fps step: 855 fps step and policy inference: 849 fps total: 540 epoch: 322/400 frames: 657408
+fps step: 855 fps step and policy inference: 849 fps total: 540 epoch: 323/400 frames: 659456
+fps step: 856 fps step and policy inference: 850 fps total: 544 epoch: 324/400 frames: 661504
+fps step: 847 fps step and policy inference: 841 fps total: 543 epoch: 325/400 frames: 663552
+fps step: 836 fps step and policy inference: 830 fps total: 535 epoch: 326/400 frames: 665600
+fps step: 851 fps step and policy inference: 845 fps total: 545 epoch: 327/400 frames: 667648
+fps step: 855 fps step and policy inference: 849 fps total: 546 epoch: 328/400 frames: 669696
+fps step: 839 fps step and policy inference: 833 fps total: 534 epoch: 329/400 frames: 671744
+fps step: 852 fps step and policy inference: 846 fps total: 541 epoch: 330/400 frames: 673792
+fps step: 845 fps step and policy inference: 840 fps total: 544 epoch: 331/400 frames: 675840
+fps step: 827 fps step and policy inference: 821 fps total: 534 epoch: 332/400 frames: 677888
+fps step: 851 fps step and policy inference: 846 fps total: 537 epoch: 333/400 frames: 679936
+fps step: 844 fps step and policy inference: 838 fps total: 544 epoch: 334/400 frames: 681984
+fps step: 836 fps step and policy inference: 831 fps total: 536 epoch: 335/400 frames: 684032
+saving next best rewards:  [24.390493]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 845 fps step and policy inference: 840 fps total: 538 epoch: 336/400 frames: 686080
+saving next best rewards:  [40.598232]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 855 fps step and policy inference: 849 fps total: 545 epoch: 337/400 frames: 688128
+fps step: 858 fps step and policy inference: 852 fps total: 543 epoch: 338/400 frames: 690176
+saving next best rewards:  [43.31084]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 836 fps step and policy inference: 830 fps total: 536 epoch: 339/400 frames: 692224
+fps step: 839 fps step and policy inference: 833 fps total: 540 epoch: 340/400 frames: 694272
+fps step: 849 fps step and policy inference: 843 fps total: 546 epoch: 341/400 frames: 696320
+fps step: 857 fps step and policy inference: 851 fps total: 547 epoch: 342/400 frames: 698368
+fps step: 852 fps step and policy inference: 845 fps total: 542 epoch: 343/400 frames: 700416
+fps step: 859 fps step and policy inference: 853 fps total: 549 epoch: 344/400 frames: 702464
+fps step: 849 fps step and policy inference: 843 fps total: 541 epoch: 345/400 frames: 704512
+fps step: 851 fps step and policy inference: 845 fps total: 545 epoch: 346/400 frames: 706560
+fps step: 840 fps step and policy inference: 835 fps total: 533 epoch: 347/400 frames: 708608
+fps step: 849 fps step and policy inference: 843 fps total: 541 epoch: 348/400 frames: 710656
+fps step: 856 fps step and policy inference: 850 fps total: 547 epoch: 349/400 frames: 712704
+fps step: 849 fps step and policy inference: 843 fps total: 540 epoch: 350/400 frames: 714752
+fps step: 856 fps step and policy inference: 850 fps total: 542 epoch: 351/400 frames: 716800
+saving next best rewards:  [45.34827]
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/RGB01.pth'
+fps step: 849 fps step and policy inference: 843 fps total: 545 epoch: 352/400 frames: 718848
+fps step: 827 fps step and policy inference: 821 fps total: 535 epoch: 353/400 frames: 720896
+fps step: 836 fps step and policy inference: 831 fps total: 532 epoch: 354/400 frames: 722944
+fps step: 832 fps step and policy inference: 826 fps total: 538 epoch: 355/400 frames: 724992
+fps step: 823 fps step and policy inference: 817 fps total: 532 epoch: 356/400 frames: 727040
+fps step: 831 fps step and policy inference: 826 fps total: 538 epoch: 357/400 frames: 729088
+fps step: 843 fps step and policy inference: 837 fps total: 539 epoch: 358/400 frames: 731136
+fps step: 841 fps step and policy inference: 835 fps total: 540 epoch: 359/400 frames: 733184
+fps step: 856 fps step and policy inference: 850 fps total: 540 epoch: 360/400 frames: 735232
+fps step: 854 fps step and policy inference: 848 fps total: 547 epoch: 361/400 frames: 737280
+fps step: 850 fps step and policy inference: 844 fps total: 545 epoch: 362/400 frames: 739328
+fps step: 844 fps step and policy inference: 838 fps total: 531 epoch: 363/400 frames: 741376
+fps step: 833 fps step and policy inference: 827 fps total: 537 epoch: 364/400 frames: 743424
+fps step: 849 fps step and policy inference: 843 fps total: 545 epoch: 365/400 frames: 745472
+fps step: 851 fps step and policy inference: 846 fps total: 542 epoch: 366/400 frames: 747520
+fps step: 839 fps step and policy inference: 833 fps total: 536 epoch: 367/400 frames: 749568
+fps step: 846 fps step and policy inference: 841 fps total: 541 epoch: 368/400 frames: 751616
+fps step: 843 fps step and policy inference: 837 fps total: 538 epoch: 369/400 frames: 753664
+fps step: 856 fps step and policy inference: 851 fps total: 545 epoch: 370/400 frames: 755712
+fps step: 854 fps step and policy inference: 848 fps total: 544 epoch: 371/400 frames: 757760
+fps step: 842 fps step and policy inference: 837 fps total: 540 epoch: 372/400 frames: 759808
+fps step: 849 fps step and policy inference: 843 fps total: 543 epoch: 373/400 frames: 761856
+fps step: 838 fps step and policy inference: 832 fps total: 539 epoch: 374/400 frames: 763904
+fps step: 846 fps step and policy inference: 840 fps total: 541 epoch: 375/400 frames: 765952
+fps step: 838 fps step and policy inference: 832 fps total: 537 epoch: 376/400 frames: 768000
+fps step: 816 fps step and policy inference: 810 fps total: 530 epoch: 377/400 frames: 770048
+fps step: 828 fps step and policy inference: 822 fps total: 532 epoch: 378/400 frames: 772096
+fps step: 845 fps step and policy inference: 839 fps total: 543 epoch: 379/400 frames: 774144
+fps step: 834 fps step and policy inference: 828 fps total: 527 epoch: 380/400 frames: 776192
+fps step: 862 fps step and policy inference: 856 fps total: 543 epoch: 381/400 frames: 778240
+fps step: 849 fps step and policy inference: 843 fps total: 543 epoch: 382/400 frames: 780288
+fps step: 838 fps step and policy inference: 832 fps total: 539 epoch: 383/400 frames: 782336
+fps step: 832 fps step and policy inference: 826 fps total: 537 epoch: 384/400 frames: 784384
+fps step: 849 fps step and policy inference: 843 fps total: 543 epoch: 385/400 frames: 786432
+fps step: 853 fps step and policy inference: 847 fps total: 546 epoch: 386/400 frames: 788480
+fps step: 858 fps step and policy inference: 852 fps total: 549 epoch: 387/400 frames: 790528
+fps step: 853 fps step and policy inference: 847 fps total: 545 epoch: 388/400 frames: 792576
+fps step: 835 fps step and policy inference: 829 fps total: 537 epoch: 389/400 frames: 794624
+fps step: 817 fps step and policy inference: 811 fps total: 530 epoch: 390/400 frames: 796672
+fps step: 853 fps step and policy inference: 847 fps total: 544 epoch: 391/400 frames: 798720
+fps step: 835 fps step and policy inference: 830 fps total: 536 epoch: 392/400 frames: 800768
+fps step: 843 fps step and policy inference: 837 fps total: 540 epoch: 393/400 frames: 802816
+fps step: 844 fps step and policy inference: 838 fps total: 540 epoch: 394/400 frames: 804864
+fps step: 860 fps step and policy inference: 854 fps total: 542 epoch: 395/400 frames: 806912
+fps step: 849 fps step and policy inference: 843 fps total: 541 epoch: 396/400 frames: 808960
+fps step: 850 fps step and policy inference: 844 fps total: 534 epoch: 397/400 frames: 811008
+fps step: 826 fps step and policy inference: 821 fps total: 533 epoch: 398/400 frames: 813056
+fps step: 840 fps step and policy inference: 834 fps total: 543 epoch: 399/400 frames: 815104
+fps step: 831 fps step and policy inference: 825 fps total: 537 epoch: 400/400 frames: 817152
+=> saving checkpoint 'runs/RGB01_17-17-06-55/nn/last_RGB01_ep_400_rew__-44.16804_.pth'
+MAX EPOCHS NUM!
+*** Can't create empty tensor

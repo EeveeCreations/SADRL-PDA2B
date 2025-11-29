@@ -29,9 +29,9 @@ params:
         name: default
         scale: 2
   config:
-    env_name: position_setpoint_task_sim2real
+    env_name: quad
     env_config:
-      num_envs: 8192
+      num_envs: 64
 
     name: gen_ppo
     reward_shaper:
@@ -39,7 +39,7 @@ params:
       scale_value: 0.1
 
     normalize_advantage: True
-    gamma: 0.99
+    gamma: 0.995
     tau: 0.95
     ppo: True
     learning_rate: 1e-4
@@ -54,12 +54,12 @@ params:
     clip_value: False
     num_actors: 4096
     horizon_length: 32
-    minibatch_size: 8192
+    minibatch_size: 8
     mini_epochs: 4
     critic_coef: 2
     normalize_input: False
     bounds_loss_coef: 0.0001
-    max_epochs: 400
+    max_epochs: 20000
     normalize_value: True
     use_diagnostics: True
     value_bootstrap: True

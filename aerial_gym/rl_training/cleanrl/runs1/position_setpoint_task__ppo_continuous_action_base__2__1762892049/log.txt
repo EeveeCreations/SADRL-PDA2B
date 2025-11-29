@@ -1,0 +1,28 @@
+
+=== Step 1048576 ===
+ratio                | mean: 1.00000e+00 | std: 1.40540e-07 | min: 9.99998e-01 | max: 1.00000e+00
+advantages           | mean: -3.61470e-08 | std: 1.00000e+00 | min: -2.02298e+01 | max: 4.02754e+01
+returns              | mean: 1.24720e+01 | std: 4.26026e+00 | min: -2.00000e+01 | max: 8.49401e+01
+values               | mean: 8.49259e+00 | std: 1.39970e+00 | min: 9.53063e-01 | max: 1.23670e+01
+logprobs             | mean: -5.68842e+00 | std: 1.41580e+00 | min: -1.97773e+01 | max: -3.68902e+00
+old_logprobs         | mean: -5.68842e+00 | std: 1.41580e+00 | min: -1.97773e+01 | max: -3.68902e+00
+entropy              | mean: 5.68719e+00 | std: 0.00000e+00 | min: 5.68719e+00 | max: 5.68719e+00
+pg_loss              | mean: 3.68454e-08 | std: nan | min: 3.68454e-08 | max: 3.68454e-08
+v_loss               | mean: 1.68387e+01 | std: nan | min: 1.68387e+01 | max: 1.68387e+01
+loss_total           | mean: 3.36773e+01 | std: nan | min: 3.36773e+01 | max: 3.36773e+01
+grad_norm            | total: 1.27430e+02
+--------------------------------------------------------------------------------
+
+=== Step 2097152 ===
+ratio                | mean: 1.00000e+00 | std: 1.70497e-07 | min: 9.99998e-01 | max: 1.00000e+00
+advantages           | mean: 3.02971e-08 | std: 1.00000e+00 | min: -3.91365e+00 | max: 2.15458e+01
+returns              | mean: 2.15924e+01 | std: 8.82784e+00 | min: -2.00000e+01 | max: 2.69229e+02
+values               | mean: 1.76165e+01 | std: 8.60010e-01 | min: 2.36028e-01 | max: 1.86113e+01
+logprobs             | mean: -5.67426e+00 | std: 1.41311e+00 | min: -1.80238e+01 | max: -3.67680e+00
+old_logprobs         | mean: -5.67426e+00 | std: 1.41311e+00 | min: -1.80238e+01 | max: -3.67680e+00
+entropy              | mean: 5.67347e+00 | std: 0.00000e+00 | min: 5.67347e+00 | max: 5.67347e+00
+pg_loss              | mean: -3.00934e-08 | std: nan | min: -3.00934e-08 | max: -3.00934e-08
+v_loss               | mean: 8.35102e+01 | std: nan | min: 8.35102e+01 | max: 8.35102e+01
+loss_total           | mean: 1.67020e+02 | std: nan | min: 1.67020e+02 | max: 1.67020e+02
+grad_norm            | total: 1.79288e+02
+--------------------------------------------------------------------------------

@@ -1,0 +1,12 @@
+nohup: ignoring input
+bash: /vol/home/s4181794/miniconda3/envs/aerialgym/lib/libtinfo.so.6: no version information available (required by bash)
+Importing module 'gym_38' (/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 1.12.1
+Device count 1
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /vol/home/s4181794/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /vol/home/s4181794/.cache/torch_extensions/py38_cu116/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.

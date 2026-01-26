@@ -1,0 +1,5 @@
+nohup: ignoring input
+Traceback (most recent call last):
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/rl_training/rl_games/runner-pattern.py", line 6, in <module>
+    import isaacgym
+ModuleNotFoundError: No module named 'isaacgym'

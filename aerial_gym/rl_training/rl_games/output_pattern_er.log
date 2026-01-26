@@ -1,0 +1,129 @@
+nohup: ignoring input
+bash: /vol/home/s4181794/miniconda3/envs/aerialgym/lib/libtinfo.so.6: no version information available (required by bash)
+Importing module 'gym_38' (/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 1.12.1
+Device count 1
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /vol/home/s4181794/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /vol/home/s4181794/.cache/torch_extensions/py38_cu116/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/tensorboard/__init__.py:4: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+  if not hasattr(tensorboard, "__version__") or LooseVersion(
+[37m[68274 ms][base_task] - INFO : Setting seed: 10 (base_task.py:38)[0m
+[37m[68346 ms][pattern_postition_task] - INFO : Building environment for Pattern postion. (pattern_postion_task.py:60)[0m
+[37m[68346 ms][pattern_postition_task] - INFO : Sim Name: base_sim, Env Name: env_with_obstacles, Robot Name: lmf2, Controller Name: lmf2_velocity_control (pattern_postion_task.py:61)[0m
+[37m[68346 ms][env_manager] - INFO : Populating environments. (env_manager.py:73)[0m
+[37m[68347 ms][env_manager] - INFO : Creating simulation instance. (env_manager.py:87)[0m
+[37m[68347 ms][env_manager] - INFO : Instantiating IGE object. (env_manager.py:88)[0m
+[37m[68347 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Environment (IGE_env_manager.py:41)[0m
+[37m[68347 ms][IsaacGymEnvManager] - INFO : Acquiring gym object (IGE_env_manager.py:73)[0m
+[37m[68347 ms][IsaacGymEnvManager] - INFO : Acquired gym object (IGE_env_manager.py:75)[0m
+[37m[68347 ms][IsaacGymEnvManager] - INFO : Fixing devices (IGE_env_manager.py:89)[0m
+[37m[68347 ms][IsaacGymEnvManager] - INFO : Using GPU pipeline for simulation. (IGE_env_manager.py:102)[0m
+[37m[68347 ms][IsaacGymEnvManager] - INFO : Sim Device type: cuda, Sim Device ID: 0 (IGE_env_manager.py:105)[0m
+[31;1m[68347 ms][IsaacGymEnvManager] - CRITICAL : 
+ Setting graphics device to -1.
+ This is done because the simulation is run in headless mode and no Isaac Gym cameras are used.
+ No need to worry. The simulation and warp rendering will work as expected. (IGE_env_manager.py:112)[0m
+[37m[68347 ms][IsaacGymEnvManager] - INFO : Graphics Device ID: -1 (IGE_env_manager.py:119)[0m
+[37m[68347 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Simulation Object (IGE_env_manager.py:120)[0m
+[33;20m[68347 ms][IsaacGymEnvManager] - WARNING : If you have set the CUDA_VISIBLE_DEVICES environment variable, please ensure that you set it
+to a particular one that works for your system to use the viewer or Isaac Gym cameras.
+If you want to run parallel simulations on multiple GPUs with camera sensors,
+please disable Isaac Gym and use warp (by setting use_warp=True), set the viewer to headless. (IGE_env_manager.py:127)[0m
+[33;20m[68347 ms][IsaacGymEnvManager] - WARNING : If you see a segfault in the next lines, it is because of the discrepancy between the CUDA device and the graphics device.
+Please ensure that the CUDA device and the graphics device are the same. (IGE_env_manager.py:132)[0m
+Not connected to PVD
++++ Using GPU PhysX
+PxgCudaDeviceMemoryAllocator fail to allocate memory 201326592 bytes!! Result = 2
+PxgCudaDeviceMemoryAllocator fail to allocate memory 67108864 bytes!! Result = 2
+PxgCudaDeviceMemoryAllocator fail to allocate memory 134217728 bytes!! Result = 2
+PxgCudaDeviceMemoryAllocator fail to allocate memory 134217728 bytes!! Result = 2
+Physics Engine: PhysX
+Physics Device: cuda:0
+GPU Pipeline: enabled
+[37m[70643 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Simulation Object (IGE_env_manager.py:136)[0m
+[37m[70643 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Environment (IGE_env_manager.py:43)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/IGE_env_manager.py:62: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.env_upper_bound = torch_rand_float_tensor(
+[37m[72763 ms][env_manager] - INFO : IGE object instantiated. (env_manager.py:109)[0m
+[37m[72764 ms][env_manager] - INFO : Creating warp environment. (env_manager.py:112)[0m
+[37m[72764 ms][env_manager] - INFO : Warp environment created. (env_manager.py:114)[0m
+[37m[72764 ms][env_manager] - INFO : Creating robot manager. (env_manager.py:118)[0m
+[37m[72764 ms][BaseRobot] - INFO : [DONE] Initializing controller (base_robot.py:26)[0m
+[37m[72764 ms][BaseRobot] - INFO : Initializing controller lmf2_velocity_control (base_robot.py:29)[0m
+[33;20m[72764 ms][base_multirotor] - WARNING : Creating 128 multirotors. (base_multirotor.py:32)[0m
+[37m[72790 ms][env_manager] - INFO : [DONE] Creating robot manager. (env_manager.py:123)[0m
+[37m[72790 ms][env_manager] - INFO : [DONE] Creating simulation instance. (env_manager.py:125)[0m
+[37m[72790 ms][asset_loader] - INFO : Loading asset: model.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[72872 ms][asset_loader] - INFO : Loading asset: panel.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[73027 ms][asset_loader] - INFO : Loading asset: 0_5_x_0_5_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[73040 ms][asset_loader] - INFO : Loading asset: small_cube.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[73063 ms][asset_loader] - INFO : Loading asset: cuboidal_rod.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[73076 ms][asset_loader] - INFO : Loading asset: 1_x_1_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[73080 ms][asset_loader] - INFO : Loading asset: left_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[73096 ms][asset_loader] - INFO : Loading asset: right_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[73105 ms][asset_loader] - INFO : Loading asset: back_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[73110 ms][asset_loader] - INFO : Loading asset: front_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[73128 ms][asset_loader] - INFO : Loading asset: bottom_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[73132 ms][asset_loader] - INFO : Loading asset: top_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[73250 ms][env_manager] - INFO : Populating environment 0 (env_manager.py:179)[0m
+Loading extension module gymtorch...
+Warp 1.0.0 initialized:
+   CUDA Toolkit 11.5, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 4060" (8 GiB, sm_89, mempool enabled)
+   Kernel cache:
+     /vol/home/s4181794/.cache/warp/1.0.0
+[isaacgym:gymutil.py] Unknown args:  []
+Loading config:  ppo_aerial_quad_pattern.yaml
+self.seed = 10
+Started to train
+[isaacgym:gymutil.py] Unknown args:  ['--task=pattern_postition_task', '--experiment_name=Er_run1']
+Traceback (most recent call last):
+  File "runner-pattern.py", line 347, in <module>
+    runner.run(args)
+  File "/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/rl_games/torch_runner.py", line 137, in run
+    self.run_train(args)
+  File "/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/rl_games/torch_runner.py", line 113, in run_train
+    agent = self.algo_factory.create(self.algo_name, base_name='run', params=self.params)
+  File "/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/rl_games/common/object_factory.py", line 15, in create
+    return builder(**kwargs)
+  File "/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/rl_games/torch_runner.py", line 37, in <lambda>
+    self.algo_factory.register_builder('a2c_continuous', lambda **kwargs : a2c_continuous.A2CAgent(**kwargs))
+  File "/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/rl_games/algos_torch/a2c_continuous.py", line 15, in __init__
+    a2c_common.ContinuousA2CBase.__init__(self, base_name, params)
+  File "/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/rl_games/common/a2c_common.py", line 1143, in __init__
+    A2CBase.__init__(self, base_name, params)
+  File "/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/rl_games/common/a2c_common.py", line 129, in __init__
+    self.vec_env = vecenv.create_vec_env(self.env_name, self.num_actors, **self.env_config)
+  File "/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/rl_games/common/vecenv.py", line 224, in create_vec_env
+    return vecenv_config[vec_env_name](config_name, num_actors, **kwargs)
+  File "runner-pattern.py", line 169, in <lambda>
+    lambda config_name, num_actors, **kwargs: AERIALRLGPUEnv(config_name, num_actors, **kwargs),
+  File "runner-pattern.py", line 53, in __init__
+    self.env = env_configurations.configurations[config_name]["env_creator"](**kwargs)
+  File "runner-pattern.py", line 93, in <lambda>
+    "env_creator": lambda **kwargs: task_registry.make_task("pattern_postition_task", **kwargs),
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/registry/task_registry.py", line 28, in make_task
+    return task_class(
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py", line 70, in __init__
+    self.sim_env = SimBuilder().build_env(
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sim/sim_builder.py", line 37, in build_env
+    self.env = EnvManager(
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/env_manager.py", line 74, in __init__
+    self.populate_env(env_cfg=self.cfg, sim_cfg=self.sim_config)
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/env_manager.py", line 186, in populate_env
+    self.robot_manager.add_robot_to_env(
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/robot_manager.py", line 338, in add_robot_to_env
+    obj_com_in_root_link_frame = torch.matmul(transformation_mat, obj_com.T).T
+RuntimeError: CUDA error: CUBLAS_STATUS_NOT_INITIALIZED when calling `cublasCreate(handle)`

@@ -1,9 +1,8 @@
 #!/usr/bin/env bash
 
-BASE="python ppo_continuous_action_pattern.py "
-seed=(30998 21207 25216) # same  random  seeds as used before
+BASE="python ppo_continuous_action_pattern.py"
+SEEDS=(30998 21207 25216) # same  random  seeds as used before
 TASK="pattern_postition_task"
-$BASE  tee "pattern/thistries.log"
 
 # # --- NWaypoints ---
 # for nway in 10 11 12 15 20; do
@@ -15,9 +14,9 @@ $BASE  tee "pattern/thistries.log"
 # done
 
 # --- Accuracy ---
-for acc in 0.0 0.3 0.5 0.7 1; do
+for acc in 1.5 2.0; do #0.0 0.3 0.5 0.7 
   for seed in "${SEEDS[@]}"; do
-    $BASE --task "$TASK" --mininum_distance "$acc" --seed "$seed" \
+    $BASE --task "$TASK" --minimum_distance "$acc" --seed "$seed" \
       --experiment_name "sur_acc_${acc}_s${seed}" \
       | tee "runs/logs/sur_acc_${acc}_s${seed}.log"
   done

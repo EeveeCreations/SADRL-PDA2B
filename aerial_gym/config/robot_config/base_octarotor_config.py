@@ -47,7 +47,7 @@ class BaseOctarotorCfg:
         ]
 
     class sensor_config:
-        enable_camera = False
+        enable_camera = True
         camera_config = BaseDepthCameraConfig
 
         enable_lidar = False

@@ -59,7 +59,7 @@ class BaseQuadCfg:
         ]
 
     class sensor_config:
-        enable_camera = False
+        enable_camera = True
         camera_config = BaseDepthCameraConfig  # BaseNormalFaceIDCameraConfig
 
         enable_lidar = False

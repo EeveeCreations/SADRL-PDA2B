@@ -1,0 +1,14 @@
+
+=== Step 1015808 ===
+ratio                | mean: 1.00000e+00 | std: 3.41609e-07 | min: 9.99998e-01 | max: 1.00000e+00
+advantages           | mean: 1.02445e-08 | std: 1.00000e+00 | min: -7.63976e+00 | max: 3.04949e+00
+returns              | mean: 4.06352e+01 | std: 3.60516e+01 | min: -2.04489e+02 | max: 1.09503e+02
+values               | mean: 2.99733e+01 | std: 1.04704e+01 | min: -3.27843e+01 | max: 3.63973e+01
+logprobs             | mean: -5.69556e+00 | std: 1.37434e+00 | min: -1.43494e+01 | max: -3.73969e+00
+old_logprobs         | mean: -5.69556e+00 | std: 1.37434e+00 | min: -1.43494e+01 | max: -3.73969e+00
+entropy              | mean: 5.71952e+00 | std: 0.00000e+00 | min: 5.71952e+00 | max: 5.71952e+00
+pg_loss              | mean: -1.44355e-08 | std: nan | min: -1.44355e-08 | max: -1.44355e-08
+v_loss               | mean: 6.02170e+02 | std: nan | min: 6.02170e+02 | max: 6.02170e+02
+loss_total           | mean: 1.20428e+03 | std: nan | min: 1.20428e+03 | max: 1.20428e+03
+grad_norm            | total: 3.62439e+02
+--------------------------------------------------------------------------------

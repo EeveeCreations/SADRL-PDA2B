@@ -2,6 +2,7 @@ from aerial_gym.task.base_task import BaseTask
 from aerial_gym.sim.sim_builder import SimBuilder
 import torch
 import numpy as np
+import math
 
 from aerial_gym.utils.math import *
 
@@ -12,7 +13,7 @@ from aerial_gym.utils.vae.vae_image_encoder import VAEImageEncoder
 import gymnasium as gym
 from gym.spaces import Dict, Box
 
-logger = CustomLogger("pattern_task")
+logger = CustomLogger("pattern_postition_task")
 
 
 def dict_to_class(dict):
@@ -21,7 +22,7 @@ def dict_to_class(dict):
 
 class PatternPostionTask(BaseTask):
     def __init__(
-        self, task_config, seed=None, num_envs=None, headless=None, device=None, use_warp=None, pattern=None,k_scaler= None, sigma=None
+        self, task_config, seed=None, num_envs=None, headless=None, device=None, use_warp=None, pattern=None,k_scaler= None, sigma=None, pattern_amplitude=None, pattern_frequency=None, n_waypoints=None,minimum_distance=None
     ):
         # overwrite the params if user has provided them
         if seed is not None:
@@ -34,12 +35,23 @@ class PatternPostionTask(BaseTask):
             task_config.device = device
         if use_warp is not None:
             task_config.use_warp = use_warp
+
+        #Add  pattern specifics
         if pattern is not None:
             task_config.pattern = pattern
         if k_scaler is not None:
             task_config.k_scaler = k_scaler
         if sigma is not None:
             task_config.sigma = sigma
+        if pattern_amplitude is not None:
+            task_config.pattern_amplitude = pattern_amplitude        # how far left/right
+        if pattern_frequency is not None:
+            task_config.pattern_frequency = pattern_frequency        # how fast it oscillates
+        if n_waypoints is not None:
+            task_config.n_waypoints = n_waypoints
+        if minimum_distance is not None:
+            task_config.minimum_distance = minimum_distance
+
         super().__init__(task_config)
         self.device = self.task_config.device
         # set the each of the elements of reward parameter to a torch tensor
@@ -47,7 +59,7 @@ class PatternPostionTask(BaseTask):
             self.task_config.reward_parameters[key] = torch.tensor(
                 self.task_config.reward_parameters[key], device=self.device
             )
-        logger.info("Building environment for navigation task.")
+        logger.info("Building environment for Pattern postion.")
         logger.info(
             "Sim Name: {}, Env Name: {}, Robot Name: {}, Controller Name: {}".format(
                 self.task_config.sim_name,
@@ -84,14 +96,10 @@ class PatternPostionTask(BaseTask):
         self.crashes_aggregate = 0
         self.timeouts_aggregate = 0
 
-        #Patterns parameters
-        self.pattern_amplitude = 1.0        # how far left/right
-        self.pattern_frequency = 1.0        # how fast it oscillates
-        n_waypoints = 10 # to be made dynamic
         #Set diffrent points to go to  to complete teh pattern
-        self.waypoints = torch.zeros((self.sim_env.num_envs, n_waypoints, 3), device=self.device) 
+        self.waypoints = torch.zeros((self.sim_env.num_envs, self.task_config.n_waypoints, 3), device=self.device)
         self.current_waypoint = torch.zeros((self.sim_env.num_envs,), dtype=torch.long, device=self.device)
-        self.pattern_index = torch.zeros(self.sim_env.num_envs, dtype=torch.long, device=self.device)
+        self.waypoint_index = torch.zeros(self.sim_env.num_envs, dtype=torch.long, device=self.device)
 
         
         self.pos_error_vehicle_frame_prev = torch.zeros_like(self.target_position)
@@ -106,7 +114,8 @@ class PatternPostionTask(BaseTask):
             )
         else:
             self.vae_model = lambda x: x
-
+        # self.vae_model.to("cpu") # TO BE REMOVED IF IT DOENST WORK
+        
         # Get the dictionary once from the environment and use it to get the observations later.
         # This is to avoid constant retuning of data back anf forth across functions as the tensors update and can be read in-place.
         self.obs_dict = self.sim_env.get_obs()
@@ -147,6 +156,8 @@ class PatternPostionTask(BaseTask):
 
         # Currently only the "observations" are sent to the actor and critic.
         # The "priviliged_obs" are not handled so far in sample-factory
+        self.episode_rewards = torch.zeros(self.num_envs, device=self.device) #ensure we get episodic reqrads
+
 
         self.task_obs = {
             "observations": torch.zeros(
@@ -180,6 +191,7 @@ class PatternPostionTask(BaseTask):
         return self.get_return_tuple()
 
     def reset_idx(self, env_ids):
+        # self.waypoints= generate_pattern_offsets(env_ids)
         target_ratio = torch_rand_float_tensor(self.target_min_ratio, self.target_max_ratio)
         self.target_position[env_ids] = torch_interpolate_ratio(
             min=self.obs_dict["env_bounds_min"][env_ids],
@@ -187,13 +199,63 @@ class PatternPostionTask(BaseTask):
             ratio=target_ratio[env_ids],
         )
         # logger.warning(f"reset envs: {env_ids}")
+    #     target_ratio = torch_rand_float_tensor(self.target_min_ratio[env_ids], self.target_max_ratio[env_ids])
+    #     self.target_position[env_ids] = torch_interpolate_ratio(
+    #         min=self.obs_dict["env_bounds_min"][env_ids],
+    #         max=self.obs_dict["env_bounds_max"][env_ids],
+    #         ratio=target_ratio,
+    #     )
+    
+        env_min = self.obs_dict["env_bounds_min"][env_ids]
+        env_max = self.obs_dict["env_bounds_max"][env_ids]
+    
+        # choose random start and goal inside bounds for each envirn
+        start_ratio = torch_rand_float_tensor(self.target_min_ratio[env_ids], self.target_max_ratio[env_ids])
+        goal_ratio  = torch_rand_float_tensor(self.target_min_ratio[env_ids], self.target_max_ratio[env_ids])
+        starts = torch_interpolate_ratio(min=env_min, max=env_max, ratio=start_ratio)
+        goals  = torch_interpolate_ratio(min=env_min, max=env_max, ratio=goal_ratio)
+    
+        n_wp = int(self.task_config.n_waypoints)
+        t_vals = torch.linspace(0.0, 1.0, n_wp, device=self.device).unsqueeze(1)  
+    
+        for i, env in enumerate(env_ids.tolist()):
+            A = starts[i] 
+            B = goals[i]  
+            line = A.unsqueeze(0) + t_vals * (B - A).unsqueeze(0) 
+            # compute offsets
+            offsets = self.generate_pattern_offsets(n_wp)
+            # print(line.shape,offsets.shape, self.waypoints)
+            self.waypoints[env] = line + offsets
+        self.waypoint_index[env_ids] = 0
+    
         self.infos = {}
         return
-    def next_waypoint(wp_idx):
-        if wp_idx != n_waypoints -1:
-            next_wp = self.waypoints[wp_idx +1]
-        self.target_postion = next_wp
 
+
+    
+    #### waypoint generation
+    
+    def generate_pattern_offsets(self,n_wp):
+        pattern_name = self.task_config.pattern
+        offsets = torch.zeros((self.task_config.n_waypoints), 3 ,device=self.device )# device=self.device
+        t = torch.linspace(0.0, 1.0, n_wp, device=self.device)
+        if pattern_name == "zigzag":
+            offsets[:, 0] = self.task_config.pattern_amplitude * torch.sin(2 * math.pi * t * 3)  # zigzag in x
+        elif pattern_name == "circulair_h":  # horizontal circle
+            offsets[:, 0] = self.task_config.pattern_radius * torch.cos(2 * math.pi * t)
+            offsets[:, 1] = self.task_config.pattern_radius * torch.sin(2 * math.pi * t)
+        elif pattern_name == "circulair_v":  # vertical circle
+            offsets[:, 1] = self.task_config.pattern_radius * torch.cos(2 * math.pi * t)
+            offsets[:, 2] = self.task_config.pattern_radius * torch.sin(2 * math.pi * t)
+        elif pattern_name == "s_form":
+            offsets[:, 0] = self.task_config.pattern_amplitude * torch.sin(2 * math.pi * t)
+            offsets[:, 1] = t  
+        else:
+            offsets[:] = 0 
+        
+        return offsets
+
+    
     def render(self):
         return self.sim_env.render()
 
@@ -330,8 +392,8 @@ class PatternPostionTask(BaseTask):
         pattern_rewards = self.compute_pattern_reward(torch.arange(self.num_envs))
         self.rewards += pattern_rewards
 
-        
-        robot_position = self.obs_dict["robot_position"]
+                
+        # robot_position = self.obs_dict["robot_position"]
    
         #  ======================================================================== 
         # logger.info(f"Curricluum Level: {self.curriculum_level}")
@@ -360,6 +422,7 @@ class PatternPostionTask(BaseTask):
         self.infos["successes"] = successes
         self.infos["timeouts"] = timeouts
         self.infos["crashes"] = self.terminations
+        
 
         self.logging_sanity_check(self.infos)
         self.check_and_update_curriculum_level(
@@ -371,6 +434,11 @@ class PatternPostionTask(BaseTask):
         if len(reset_envs) > 0:
             self.reset_idx(reset_envs)
         self.num_task_steps += 1
+
+        # self.episode_rewards += self.rewards
+        # self.infos["episodic_reward"][reset_envs] = self.episode_rewards[reset_envs]
+        # self.episode_rewards[reset_envs] = 0
+        
         # do stuff with the image observations here
         self.process_image_observation()
         self.post_image_reward_addition()
@@ -454,20 +522,20 @@ class PatternPostionTask(BaseTask):
             self.task_config.reward_parameters,
         )
 #  COMPUTE NEW REWRAD FUNCTION ====================================
-    def cmpute_pattern_reward(self, envs_id):
+    def compute_pattern_reward(self, env_ids):
             robot_position = self.obs_dict["robot_position"][env_ids]
-            idx = self.waypoints_index
-            target_position = self.waypoint_points[torch.arange(self.num_envs), idx]
+            idx = self.waypoint_index[env_ids]
+            target_position = self.waypoints[torch.arange(self.num_envs), idx]
 
             dist = torch.norm(target_position - robot_position, dim=1)
 
         #reward fucntion
-            k = self.
-            sigma = 1.0  # tune as needed
+            k = self.task_config.k_scaler
+            sigma =  self.task_config.sigma  
             rewards = k * torch.exp(-(dist ** 2) / sigma**2)
     
-            reached = dist < 0.3 ## might gotta increase distancxe  if the objexts  ar egona be applied ?
-            self.waypoints_index[envs_ids][reached] += 1 # selects the oen aypoont whre the drone is within 0.3 meters
+            reached = dist < self.task_config.minimum_distance ## might gotta increase distancxe  if the objexts  ar egona be applied ?
+            self.waypoint_index[env_ids][reached] += 1 # selects the oen aypoont whre the drone is within accuracy/ meters
             return  rewards
         # rewards = torch.zeros_like(env_ids, dtype=torch.float32, device=self.device)
         # current_idx = self.pattern_index[env_ids]

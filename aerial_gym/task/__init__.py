@@ -18,6 +18,14 @@ from aerial_gym.task.position_setpoint_task_acceleration_sim2real.position_setpo
     PositionSetpointTaskAccelerationSim2Real,
 )
 
+#### aaddd  the pattern  task and config
+from aerial_gym.task.pattern_postion_task.pattern_postion_task import PatternPostionTask
+
+from aerial_gym.config.task_config.pattern_postion_task_config import (
+    task_config as PatternPostion_task_config,
+)
+
+ #####
 from aerial_gym.task.navigation_task.navigation_task import NavigationTask
 
 from aerial_gym.config.task_config.position_setpoint_task_config import (
@@ -57,12 +65,6 @@ task_registry.register_task(
 )
 
 task_registry.register_task(
-    "pattern_postitioning_task",
-    pattern_postitioning_task,
-    pattern_postitioning_task_config,
-)
-
-task_registry.register_task(
     "position_setpoint_task_sim2real_end_to_end",
     PositionSetpointTaskSim2RealEndToEnd,
     position_setpoint_task_sim2real_end_to_end_config,
@@ -80,6 +82,11 @@ task_registry.register_task(
     position_setpoint_task_acceleration_sim2real_config,
 )
 
+task_registry.register_task(
+    "pattern_postition_task",
+    PatternPostionTask,
+    PatternPostion_task_config,
+)
 task_registry.register_task("navigation_task", NavigationTask, navigation_task_config)
 
 

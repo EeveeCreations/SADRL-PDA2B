@@ -1,9 +1,8 @@
 #!/usr/bin/env bash
 
-BASE="python ppo_continuous_action_pattern.py "
-seed=(30998 21207 25216) # same  random  seeds as used before
+BASE="python ppo_continuous_action_pattern.py"
+SEEDS=(30998 21207 25216) # same  random  seeds as used before
 TASK="pattern_postition_task"
-$BASE  tee "pattern/thistries.log"
 
 # --- NWaypoints ---
 # for nway in 10 11 12 15 20; do
@@ -24,7 +23,7 @@ $BASE  tee "pattern/thistries.log"
 # done
 
 # --- Patterns---
-for pattern in "zigzag" "circle-h" "circle-v" "s-form"; do
+for pattern in "circulair_v" "s_form"; do #"zigzag" "circulair_h" 
   for seed in "${SEEDS[@]}"; do
     $BASE --task "$TASK" --pattern "$pattern" --seed "$seed" \
       --experiment_name "sur_pattern_${pattern}_s${seed}" \

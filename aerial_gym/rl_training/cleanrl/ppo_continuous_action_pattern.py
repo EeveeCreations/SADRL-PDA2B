@@ -132,7 +132,7 @@ def get_args():
         {
             "name": "--total-timesteps",
             "type": int,
-            "default": 1000000000,
+            "default": 10000000,
             "help": "total timesteps of the experiments",
         },
         {
@@ -226,16 +226,16 @@ def get_args():
             "help": "the target KL divergence threshold",
         },
         {
-            "name": "--mininum_distance",
+            "name": "--minimum_distance",
             "type": float,
             "default": 0.3,
-            "help": "mininum Distance to N-waypoint",
+            "help": "minimum Distance to N-waypoint",
         },
           {
             "name": "--pattern",
             "type": str,
             "default":"zigzag",
-            "help": "mininum Distance to N-waypoint",
+            "help": "minimum Distance to N-waypoint",
         },
     ]
 
@@ -341,8 +341,14 @@ class Agent(nn.Module):
 
 if __name__ == "__main__":
     args = get_args()
+    
     folder_name = "pattern_run"
     run_name = f"{args.task}__{args.experiment_name}__{args.seed}__{int(time.time())}"
+
+    
+    log_path = f"pattern_run/{run_name}"
+    os.makedirs(log_path, exist_ok=True)
+    
     if args.track:
         import wandb
 
@@ -355,7 +361,7 @@ if __name__ == "__main__":
             monitor_gym=True,
             save_code=True,
         )
-    writer = SummaryWriter(f"pattern_run/{run_name}")
+    writer = SummaryWriter(log_path)
     writer.add_text(
         "hyperparameters",
         "|param|value|\n|-|-|\n%s"
@@ -372,7 +378,7 @@ if __name__ == "__main__":
     print("using device:", device)
 
     # env setup
-    envs = task_registry.make_task(task_name=args.task, pattern=args.pattern, n_waypoints=args.n_waypoints, mininum_distance=args.mininum_distance) # Add algotihem specifics here , headless=args.headless
+    envs = task_registry.make_task(task_name=args.task, pattern=args.pattern, n_waypoints=args.n_waypoints, minimum_distance=args.minimum_distance) # Add algotihem specifics here , headless=args.headless
     envs = RecordEpisodeStatisticsTorch(envs, device)
 
     print("num actions: ", envs.task_config.action_space_dim)
@@ -540,7 +546,8 @@ if __name__ == "__main__":
                     loss.backward()
                     if check_step > 1000000:
                         check_step = 0
-                        log_path = f"pattern/{run_name}/log.txt"
+                        log_path = f"pattern_run/{run_name}/log.txt"
+                        
                        
                         def log_stats(f, name, tensor):
                             if isinstance(tensor, torch.Tensor):

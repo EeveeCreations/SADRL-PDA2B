@@ -1,0 +1,37 @@
+nohup: ignoring input
+bash: /vol/home/s4181794/miniconda3/envs/aerialgym/lib/libtinfo.so.6: no version information available (required by bash)
+Importing module 'gym_38' (/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 1.12.1
+Device count 1
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /vol/home/s4181794/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /vol/home/s4181794/.cache/torch_extensions/py38_cu116/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Loading extension module gymtorch...
+Warp 1.0.0 initialized:
+   CUDA Toolkit 11.5, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 4060" (8 GiB, sm_89, mempool enabled)
+   Kernel cache:
+     /vol/home/s4181794/.cache/warp/1.0.0
+Traceback (most recent call last):
+  File "runner-pattern.py", line 9, in <module>
+    from aerial_gym.registry.task_registry import task_registry
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/__init__.py", line 6, in <module>
+    from .task import *
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/__init__.py", line 39, in <module>
+    from aerial_gym.config.task_config.position_setpoint_task_sim2real_end_to_end_config import (
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/config/task_config/position_setpoint_task_sim2real_end_to_end_config.py", line 6, in <module>
+    class task_config:
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/config/task_config/position_setpoint_task_sim2real_end_to_end_config.py", line 25, in task_config
+    action_limit_max = torch.ones(action_space_dim,device=device) * 1.2
+RuntimeError: CUDA error: out of memory
+CUDA kernel errors might be asynchronously reported at some other API call,so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1.

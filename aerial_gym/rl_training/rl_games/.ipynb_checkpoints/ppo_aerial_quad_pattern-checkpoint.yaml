@@ -19,8 +19,8 @@ params:
           name: default
         sigma_init:
           name: const_initializer
-          val: 0
-        fixed_sigma: True
+          val: -1.0
+        fixed_sigma: False #Chanegd from  TRue
     mlp:
       units: [256,128,64]
       d2rl: False
@@ -42,7 +42,7 @@ params:
     name: gen_ppo
     reward_shaper:
       # min_val: -1
-      scale_value: 0.1
+      scale_value: 0.1 # Increase Scale  value  for beter  rewarding
 
     normalize_advantage: True
     gamma: 0.99
@@ -54,7 +54,7 @@ params:
     save_best_after: 10
     score_to_win: 100000
     grad_norm: 1.0
-    entropy_coef: 0
+    entropy_coef: 0.0001 # forgot to add ;-;
     truncate_grads: True
     e_clip: 0.2
     clip_value: False
@@ -65,7 +65,7 @@ params:
     critic_coef: 2
     normalize_input: True
     bounds_loss_coef: 0.0001
-    max_epochs: 5000
+    max_epochs: 50000
     normalize_value: True
     use_diagnostics: True
     value_bootstrap: True

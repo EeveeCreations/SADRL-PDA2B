@@ -228,7 +228,7 @@ def get_args():
         {
             "name": "--minimum_distance",
             "type": float,
-            "default": 0.3,
+            "default": 1.5,
             "help": "minimum Distance to N-waypoint",
         },
           {

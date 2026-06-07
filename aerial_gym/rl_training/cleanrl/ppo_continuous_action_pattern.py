@@ -40,13 +40,43 @@ import torch.nn as nn
 import torch.optim as optim
 from torch.distributions.normal import Normal
 from torch.utils.tensorboard import SummaryWriter
-
+import matplotlib.pyplot as plt
 
 from aerial_gym.registry.task_registry import task_registry
 from aerial_gym.utils.helpers import parse_arguments
 
 torch.cuda.empty_cache()
 
+def save_heatmap(position_buffer, save_path,envs, bins=100):
+    data = np.concatenate(position_buffer, axis=0)
+
+    x = data[:, 0]
+    y = data[:, 1]
+
+    wps = envs.waypoints[0].detach().cpu().numpy()
+
+    # Fixed plotting limits
+    xmin = min(np.min(x), np.min(wps[:, 0])) - 1
+    xmax = max(np.max(x), np.max(wps[:, 0])) + 1
+    ymin = min(np.min(y), np.min(wps[:, 1])) - 1
+    ymax = max(np.max(y), np.max(wps[:, 1])) + 1
+
+    
+    plt.figure(figsize=(6, 5))
+    plt.hist2d(x, y, bins=bins, cmap="hot", range=[[xmin, xmax], [ymin, ymax]])
+    plt.xlim(xmin, xmax)
+    plt.ylim(ymin, ymax)
+    plt.colorbar(label="Density")
+    plt.xlabel("X")
+    plt.ylabel("Y")
+    plt.title("Drone Position Heatmap")
+    wps = envs.waypoints[0].detach().cpu().numpy()
+    plt.plot(wps[:,0], wps[:,1], 'blue', label='Waypoints')
+    # plt.plot(wps[:,0], wps[:,1], 'cyan', linewidth=2)
+    # plt.scatter(wps[:,0], wps[:,1], c='blue', s=50, edgecolors='white')
+    plt.legend()
+    plt.savefig(save_path)
+    plt.close()
 
 def get_args():
     custom_parameters = [
@@ -344,7 +374,7 @@ if __name__ == "__main__":
     
     folder_name = "pattern_run"
     run_name = f"{args.task}__{args.experiment_name}__{args.seed}__{int(time.time())}"
-
+    position_buffer = []
     
     log_path = f"pattern_run/{run_name}"
     os.makedirs(log_path, exist_ok=True)
@@ -378,7 +408,7 @@ if __name__ == "__main__":
     print("using device:", device)
 
     # env setup
-    envs = task_registry.make_task(task_name=args.task, pattern=args.pattern, n_waypoints=args.n_waypoints, minimum_distance=args.minimum_distance) # Add algotihem specifics here , headless=args.headless
+    envs = task_registry.make_task(task_name=args.task, pattern=args.pattern, n_waypoints=args.n_waypoints, minimum_distance=args.minimum_distance, pattern_scale =5) # Add algotihem specifics here , headless=args.headless
     envs = RecordEpisodeStatisticsTorch(envs, device)
 
     print("num actions: ", envs.task_config.action_space_dim)
@@ -445,6 +475,8 @@ if __name__ == "__main__":
 
                 # TRY NOT TO MODIFY: execute the game and log data.
                 next_obs, rewards[step], next_done, info = envs.step(action)
+                pos = envs.obs_dict["robot_position"][:, :2].detach().cpu().numpy()
+                position_buffer.append(pos)
                 next_obs = next_obs["observations"]
                 if 0 <= step <= 2:
                     for idx, d in enumerate(next_done):
@@ -604,6 +636,8 @@ if __name__ == "__main__":
             if update % 50 == 0:
                 print("Saving model.")
                 torch.save(agent.state_dict(), f"pattern_run/{run_name}/latest_model_sur_{args.experiment_name}.pth")
+                save_heatmap(position_buffer, f"pattern_run/{run_name}/heatmap_{update}.png",envs) # Save a heatmap
+                position_buffer = []
 
     else:
         pass

@@ -1,0 +1,242 @@
+nohup: ignoring input
+bash: /vol/home/s4181794/miniconda3/envs/aerialgym/lib/libtinfo.so.6: no version information available (required by bash)
+tee: runs/logs/sur_pattern_zigzag_s30998.log: No such file or directory
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/tensorboard/__init__.py:4: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+  if not hasattr(tensorboard, "__version__") or LooseVersion(
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/cpp_extension.py:25: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+  from pkg_resources import packaging  # type: ignore[attr-defined]
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/pkg_resources/__init__.py:3154: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('mpl_toolkits')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/pkg_resources/__init__.py:3154: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('google')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+Importing module 'gym_38' (/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 1.12.1
+Device count 1
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /vol/home/s4181794/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /vol/home/s4181794/.cache/torch_extensions/py38_cu116/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+2026-06-03 22:51:59.805209: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-06-03 22:52:07.609586: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-06-03 22:52:26.635213: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/classes/graph.py:23: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  from collections import Mapping
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/classes/reportviews.py:95: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  from collections import Mapping, Set, Iterable
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/readwrite/graphml.py:346: DeprecationWarning: `np.int` is a deprecated alias for the builtin `int`. To silence this warning, use `int` by itself. Doing this will not modify any behavior and is safe. When replacing `np.int`, you may wish to use e.g. `np.int64` or `np.int32` to specify the precision. If you wish to review your current use, check the release note link for additional information.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  (np.int, "int"), (np.int8, "int"),
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/torch_utils.py:135: DeprecationWarning: `np.float` is a deprecated alias for the builtin `float`. To silence this warning, use `float` by itself. Doing this will not modify any behavior and is safe. If you specifically wanted the numpy scalar type, use `np.float64` here.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  def get_axis_params(value, axis_idx, x_value=0., dtype=np.float, n_dims=3):
+[37m[151482 ms][base_task] - INFO : Setting seed: 3456422161 (base_task.py:38)[0m
+[37m[151587 ms][pattern_postition_task] - INFO : Building environment for Pattern postion. (pattern_postion_task.py:64)[0m
+[37m[151587 ms][pattern_postition_task] - INFO : Sim Name: base_sim, Env Name: env_with_obstacles, Robot Name: lmf2, Controller Name: lmf2_velocity_control (pattern_postion_task.py:65)[0m
+[37m[151587 ms][env_manager] - INFO : Populating environments. (env_manager.py:73)[0m
+[37m[151587 ms][env_manager] - INFO : Creating simulation instance. (env_manager.py:87)[0m
+[37m[151587 ms][env_manager] - INFO : Instantiating IGE object. (env_manager.py:88)[0m
+[37m[151587 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Environment (IGE_env_manager.py:41)[0m
+[37m[151587 ms][IsaacGymEnvManager] - INFO : Acquiring gym object (IGE_env_manager.py:73)[0m
+[37m[151587 ms][IsaacGymEnvManager] - INFO : Acquired gym object (IGE_env_manager.py:75)[0m
+[37m[151590 ms][IsaacGymEnvManager] - INFO : Fixing devices (IGE_env_manager.py:89)[0m
+[37m[151590 ms][IsaacGymEnvManager] - INFO : Using GPU pipeline for simulation. (IGE_env_manager.py:102)[0m
+[37m[151590 ms][IsaacGymEnvManager] - INFO : Sim Device type: cuda, Sim Device ID: 0 (IGE_env_manager.py:105)[0m
+[31;1m[151590 ms][IsaacGymEnvManager] - CRITICAL : 
+ Setting graphics device to -1.
+ This is done because the simulation is run in headless mode and no Isaac Gym cameras are used.
+ No need to worry. The simulation and warp rendering will work as expected. (IGE_env_manager.py:112)[0m
+[37m[151590 ms][IsaacGymEnvManager] - INFO : Graphics Device ID: -1 (IGE_env_manager.py:119)[0m
+[37m[151590 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Simulation Object (IGE_env_manager.py:120)[0m
+[33;20m[151590 ms][IsaacGymEnvManager] - WARNING : If you have set the CUDA_VISIBLE_DEVICES environment variable, please ensure that you set it
+to a particular one that works for your system to use the viewer or Isaac Gym cameras.
+If you want to run parallel simulations on multiple GPUs with camera sensors,
+please disable Isaac Gym and use warp (by setting use_warp=True), set the viewer to headless. (IGE_env_manager.py:127)[0m
+[33;20m[151590 ms][IsaacGymEnvManager] - WARNING : If you see a segfault in the next lines, it is because of the discrepancy between the CUDA device and the graphics device.
+Please ensure that the CUDA device and the graphics device are the same. (IGE_env_manager.py:132)[0m
+Not connected to PVD
++++ Using GPU PhysX
+Physics Engine: PhysX
+Physics Device: cuda:0
+GPU Pipeline: enabled
+[37m[153937 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Simulation Object (IGE_env_manager.py:136)[0m
+[37m[153937 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Environment (IGE_env_manager.py:43)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/IGE_env_manager.py:62: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.env_upper_bound = torch_rand_float_tensor(
+[37m[156300 ms][env_manager] - INFO : IGE object instantiated. (env_manager.py:109)[0m
+[37m[156300 ms][env_manager] - INFO : Creating warp environment. (env_manager.py:112)[0m
+[37m[156300 ms][env_manager] - INFO : Warp environment created. (env_manager.py:114)[0m
+[37m[156300 ms][env_manager] - INFO : Creating robot manager. (env_manager.py:118)[0m
+[37m[156300 ms][BaseRobot] - INFO : [DONE] Initializing controller (base_robot.py:26)[0m
+[37m[156300 ms][BaseRobot] - INFO : Initializing controller lmf2_velocity_control (base_robot.py:29)[0m
+[33;20m[156300 ms][base_multirotor] - WARNING : Creating 128 multirotors. (base_multirotor.py:32)[0m
+[37m[156321 ms][env_manager] - INFO : [DONE] Creating robot manager. (env_manager.py:123)[0m
+[37m[156321 ms][env_manager] - INFO : [DONE] Creating simulation instance. (env_manager.py:125)[0m
+[37m[156321 ms][asset_loader] - INFO : Loading asset: model.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[156405 ms][asset_loader] - INFO : Loading asset: panel.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[156525 ms][asset_loader] - INFO : Loading asset: 0_5_x_0_5_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[156543 ms][asset_loader] - INFO : Loading asset: small_cube.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[156557 ms][asset_loader] - INFO : Loading asset: 1_x_1_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[156567 ms][asset_loader] - INFO : Loading asset: cuboidal_rod.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[156573 ms][asset_loader] - INFO : Loading asset: left_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[156588 ms][asset_loader] - INFO : Loading asset: right_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[156609 ms][asset_loader] - INFO : Loading asset: back_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[156634 ms][asset_loader] - INFO : Loading asset: front_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[156651 ms][asset_loader] - INFO : Loading asset: bottom_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[156672 ms][asset_loader] - INFO : Loading asset: top_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[156778 ms][env_manager] - INFO : Populating environment 0 (env_manager.py:179)[0m
+[33;20m[171600 ms][robot_manager] - WARNING : 
+Robot mass: 1.2400000467896461,
+Inertia: tensor([[0.0134, 0.0000, 0.0000],
+        [0.0000, 0.0144, 0.0000],
+        [0.0000, 0.0000, 0.0138]], device='cuda:0'),
+Robot COM: tensor([[0., 0., 0., 1.]], device='cuda:0') (robot_manager.py:427)[0m
+[33;20m[171601 ms][robot_manager] - WARNING : Calculated robot mass and inertia for this robot. This code assumes that your robot is the same across environments. (robot_manager.py:430)[0m
+[31;1m[171601 ms][robot_manager] - CRITICAL : If your robot differs across environments you need to perform this computation for each different robot here. (robot_manager.py:433)[0m
+[37m[172155 ms][env_manager] - INFO : [DONE] Populating environments. (env_manager.py:75)[0m
+[33;20m[172191 ms][IsaacGymEnvManager] - WARNING : Headless: True (IGE_env_manager.py:424)[0m
+[37m[172191 ms][IsaacGymEnvManager] - INFO : Headless mode. Viewer not created. (IGE_env_manager.py:434)[0m
+[33;20m[172875 ms][asset_manager] - WARNING : Number of obstacles to be kept in the environment: 9 (asset_manager.py:32)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:45: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(self.min_thrust, device=self.device, dtype=torch.float32).expand(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:48: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(self.max_thrust, device=self.device, dtype=torch.float32).expand(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:55: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.motor_time_constants_decreasing = torch_rand_float_tensor(
+[33;20m[182026 ms][control_allocation] - WARNING : Control allocation does not account for actuator limits. This leads to suboptimal allocation (control_allocation.py:48)[0m
+[37m[182026 ms][WarpSensor] - INFO : Camera sensor initialized (warp_sensor.py:50)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:161: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  local_euler_rotation = torch_rand_float_tensor(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:164: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.sensor_local_orientation[env_ids] = quat_from_euler_xyz(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:184: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.sensor_orientation[:] = quat_mul(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py:217: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  starts = torch_interpolate_ratio(min=env_min, max=env_max, ratio=start_ratio)
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:290: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_vehicle_linvel[:] = quat_rotate_inverse(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:293: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_body_linvel[:] = quat_rotate_inverse(self.robot_orientation, self.robot_linvel)
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/controllers/base_lee_controller.py:132: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  RT_Rd = quat_to_rotation_matrix(RT_Rd_quat)
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/controllers/base_lee_controller.py:134: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  angvel_error = self.robot_body_angvel - quat_rotate(RT_Rd_quat, setpoint_angvel)
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:288: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_euler_angles[:] = ssa(get_euler_xyz_tensor(self.robot_orientation))
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:289: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_vehicle_orientation[:] = vehicle_frame_quat_from_quat(self.robot_orientation)
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/controllers/velocity_control.py:43: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.desired_body_angvel[:] = euler_rates_to_body_rates(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:97: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  mixing_factor = self.mixing_factor_function(self.dt, motor_time_constants)
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:109: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.current_motor_thrust[:] = compute_thrust_with_rpm_time_constant_rk4(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py:517: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.pos_error_vehicle_frame[:] = quat_rotate_inverse(
+[31;1m[185812 ms][pattern_postition_task] - CRITICAL : Crash is happening too soon. (pattern_postion_task.py:279)[0m
+[31;1m[185813 ms][pattern_postition_task] - CRITICAL : Envs crashing too soon: tensor([  0,   1,   2,   3,   4,   5,   6,   7,   8,   9,  10,  11,  12,  13,
+         14,  15,  16,  17,  18,  19,  20,  21,  22,  23,  24,  25,  26,  27,
+         28,  29,  30,  31,  32,  33,  34,  35,  36,  37,  38,  39,  40,  41,
+         42,  43,  44,  45,  46,  47,  48,  49,  50,  51,  52,  53,  54,  55,
+         56,  57,  58,  59,  60,  61,  62,  63,  64,  65,  66,  67,  68,  69,
+         70,  71,  72,  73,  74,  75,  76,  77,  78,  79,  80,  81,  82,  83,
+         84,  85,  86,  87,  88,  89,  90,  91,  92,  93,  94,  95,  96,  97,
+         98,  99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111,
+        112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125,
+        126, 127], device='cuda:0') (pattern_postion_task.py:280)[0m
+[31;1m[185813 ms][pattern_postition_task] - CRITICAL : Time at crash: tensor([1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1], device='cuda:0', dtype=torch.int32) (pattern_postion_task.py:281)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/asset_manager.py:59: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  sampled_asset_state_ratio = torch_rand_float_tensor(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/asset_manager.py:62: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.env_asset_state_tensor[env_ids, :, 0:3] = torch_interpolate_ratio(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/asset_manager.py:67: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.env_asset_state_tensor[env_ids, :, 3:7] = quat_from_euler_xyz_tensor(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/warp_env_manager.py:44: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.vertex_maps_per_env_updated[:] = tf_apply(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py:520: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  return compute_reward(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:184: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_state[env_ids, 0:3] = torch_interpolate_ratio(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/controllers/base_lee_controller.py:101: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.K_linvel_tensor_current[env_ids] = torch_rand_float_tensor(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:196: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_state[env_ids, 3:7] = quat_from_euler_xyz_tensor(random_state[env_ids, 3:6])
+[33;20m[247706 ms][pattern_postition_task] - WARNING : Curriculum Level: 15, Curriculum progress fraction: 0.0 (pattern_postion_task.py:346)[0m
+[33;20m[247706 ms][pattern_postition_task] - WARNING : 
+Success Rate: 0.0
+Crash Rate: 1.0
+Timeout Rate: 0.0 (pattern_postion_task.py:349)[0m
+[33;20m[247706 ms][pattern_postition_task] - WARNING : 
+Successes: 0
+Crashes : 1024
+Timeouts: 0 (pattern_postion_task.py:352)[0m
+[33;20m[299253 ms][pattern_postition_task] - WARNING : Curriculum Level: 15, Curriculum progress fraction: 0.0 (pattern_postion_task.py:346)[0m
+[33;20m[299253 ms][pattern_postition_task] - WARNING : 
+Success Rate: 0.0
+Crash Rate: 1.0
+Timeout Rate: 0.0 (pattern_postion_task.py:349)[0m
+[33;20m[299253 ms][pattern_postition_task] - WARNING : 
+Successes: 0
+Crashes : 1026
+Timeouts: 0 (pattern_postion_task.py:352)[0m

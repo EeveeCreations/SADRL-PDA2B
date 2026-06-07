@@ -1,0 +1,1208 @@
+nohup: ignoring input
+bash: /vol/home/s4181794/miniconda3/envs/aerialgym/lib/libtinfo.so.6: no version information available (required by bash)
+tee: runs/logs/sur_pattern_zigzag_s30998.log: No such file or directory
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/tensorboard/__init__.py:4: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+  if not hasattr(tensorboard, "__version__") or LooseVersion(
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/cpp_extension.py:25: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+  from pkg_resources import packaging  # type: ignore[attr-defined]
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/pkg_resources/__init__.py:3154: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('mpl_toolkits')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/pkg_resources/__init__.py:3154: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('google')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+Importing module 'gym_38' (/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 1.12.1
+Device count 1
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /vol/home/s4181794/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /vol/home/s4181794/.cache/torch_extensions/py38_cu116/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+2026-05-05 20:57:40.252365: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-05-05 20:57:48.062920: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-05-05 20:58:05.734031: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/classes/graph.py:23: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  from collections import Mapping
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/classes/reportviews.py:95: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  from collections import Mapping, Set, Iterable
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/readwrite/graphml.py:346: DeprecationWarning: `np.int` is a deprecated alias for the builtin `int`. To silence this warning, use `int` by itself. Doing this will not modify any behavior and is safe. When replacing `np.int`, you may wish to use e.g. `np.int64` or `np.int32` to specify the precision. If you wish to review your current use, check the release note link for additional information.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  (np.int, "int"), (np.int8, "int"),
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/torch_utils.py:135: DeprecationWarning: `np.float` is a deprecated alias for the builtin `float`. To silence this warning, use `float` by itself. Doing this will not modify any behavior and is safe. If you specifically wanted the numpy scalar type, use `np.float64` here.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  def get_axis_params(value, axis_idx, x_value=0., dtype=np.float, n_dims=3):
+[37m[143537 ms][base_task] - INFO : Setting seed: 3302481356 (base_task.py:38)[0m
+[37m[143727 ms][pattern_postition_task] - INFO : Building environment for Pattern postion. (pattern_postion_task.py:63)[0m
+[37m[143728 ms][pattern_postition_task] - INFO : Sim Name: base_sim, Env Name: env_with_obstacles, Robot Name: lmf2, Controller Name: lmf2_velocity_control (pattern_postion_task.py:64)[0m
+[37m[143728 ms][env_manager] - INFO : Populating environments. (env_manager.py:73)[0m
+[37m[143728 ms][env_manager] - INFO : Creating simulation instance. (env_manager.py:87)[0m
+[37m[143728 ms][env_manager] - INFO : Instantiating IGE object. (env_manager.py:88)[0m
+[37m[143728 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Environment (IGE_env_manager.py:41)[0m
+[37m[143728 ms][IsaacGymEnvManager] - INFO : Acquiring gym object (IGE_env_manager.py:73)[0m
+[37m[143728 ms][IsaacGymEnvManager] - INFO : Acquired gym object (IGE_env_manager.py:75)[0m
+[37m[143729 ms][IsaacGymEnvManager] - INFO : Fixing devices (IGE_env_manager.py:89)[0m
+[37m[143729 ms][IsaacGymEnvManager] - INFO : Using GPU pipeline for simulation. (IGE_env_manager.py:102)[0m
+[37m[143729 ms][IsaacGymEnvManager] - INFO : Sim Device type: cuda, Sim Device ID: 0 (IGE_env_manager.py:105)[0m
+[31;1m[143729 ms][IsaacGymEnvManager] - CRITICAL : 
+ Setting graphics device to -1.
+ This is done because the simulation is run in headless mode and no Isaac Gym cameras are used.
+ No need to worry. The simulation and warp rendering will work as expected. (IGE_env_manager.py:112)[0m
+[37m[143729 ms][IsaacGymEnvManager] - INFO : Graphics Device ID: -1 (IGE_env_manager.py:119)[0m
+[37m[143729 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Simulation Object (IGE_env_manager.py:120)[0m
+[33;20m[143729 ms][IsaacGymEnvManager] - WARNING : If you have set the CUDA_VISIBLE_DEVICES environment variable, please ensure that you set it
+to a particular one that works for your system to use the viewer or Isaac Gym cameras.
+If you want to run parallel simulations on multiple GPUs with camera sensors,
+please disable Isaac Gym and use warp (by setting use_warp=True), set the viewer to headless. (IGE_env_manager.py:127)[0m
+[33;20m[143729 ms][IsaacGymEnvManager] - WARNING : If you see a segfault in the next lines, it is because of the discrepancy between the CUDA device and the graphics device.
+Please ensure that the CUDA device and the graphics device are the same. (IGE_env_manager.py:132)[0m
+Not connected to PVD
++++ Using GPU PhysX
+PxgCudaDeviceMemoryAllocator fail to allocate memory 268435456 bytes!! Result = 2
+PxgCudaDeviceMemoryAllocator fail to allocate memory 1073741824 bytes!! Result = 2
+PxgCudaDeviceMemoryAllocator fail to allocate memory 134217728 bytes!! Result = 2
+PxgCudaDeviceMemoryAllocator fail to allocate memory 201326592 bytes!! Result = 2
+PxgCudaDeviceMemoryAllocator fail to allocate memory 67108864 bytes!! Result = 2
+PxgCudaDeviceMemoryAllocator fail to allocate memory 67108864 bytes!! Result = 2
+PxgCudaDeviceMemoryAllocator fail to allocate memory 134217728 bytes!! Result = 2
+PxgCudaDeviceMemoryAllocator fail to allocate memory 134217728 bytes!! Result = 2
+Physics Engine: PhysX
+Physics Device: cuda:0
+GPU Pipeline: enabled
+[37m[146212 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Simulation Object (IGE_env_manager.py:136)[0m
+[37m[146212 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Environment (IGE_env_manager.py:43)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/IGE_env_manager.py:62: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.env_upper_bound = torch_rand_float_tensor(
+[37m[148316 ms][env_manager] - INFO : IGE object instantiated. (env_manager.py:109)[0m
+[37m[148316 ms][env_manager] - INFO : Creating warp environment. (env_manager.py:112)[0m
+[37m[148316 ms][env_manager] - INFO : Warp environment created. (env_manager.py:114)[0m
+[37m[148316 ms][env_manager] - INFO : Creating robot manager. (env_manager.py:118)[0m
+[37m[148316 ms][BaseRobot] - INFO : [DONE] Initializing controller (base_robot.py:26)[0m
+[37m[148316 ms][BaseRobot] - INFO : Initializing controller lmf2_velocity_control (base_robot.py:29)[0m
+[33;20m[148316 ms][base_multirotor] - WARNING : Creating 128 multirotors. (base_multirotor.py:32)[0m
+[37m[148320 ms][env_manager] - INFO : [DONE] Creating robot manager. (env_manager.py:123)[0m
+[37m[148320 ms][env_manager] - INFO : [DONE] Creating simulation instance. (env_manager.py:125)[0m
+[37m[148320 ms][asset_loader] - INFO : Loading asset: model.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[148383 ms][asset_loader] - INFO : Loading asset: panel.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[148483 ms][asset_loader] - INFO : Loading asset: cuboidal_rod.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[148494 ms][asset_loader] - INFO : Loading asset: 1_x_1_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[148516 ms][asset_loader] - INFO : Loading asset: small_cube.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[148540 ms][asset_loader] - INFO : Loading asset: 0_5_x_0_5_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[148558 ms][asset_loader] - INFO : Loading asset: left_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[148578 ms][asset_loader] - INFO : Loading asset: right_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[148610 ms][asset_loader] - INFO : Loading asset: back_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[148614 ms][asset_loader] - INFO : Loading asset: front_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[148631 ms][asset_loader] - INFO : Loading asset: bottom_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[148662 ms][asset_loader] - INFO : Loading asset: top_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[148779 ms][env_manager] - INFO : Populating environment 0 (env_manager.py:179)[0m
+Loading extension module gymtorch...
+Warp 1.0.0 initialized:
+   CUDA Toolkit 11.5, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 4060" (8 GiB, sm_89, mempool enabled)
+   Kernel cache:
+     /vol/home/s4181794/.cache/warp/1.0.0
+[isaacgym:gymutil.py] Unknown args:  []
+using device: cuda:0
+[isaacgym:gymutil.py] Unknown args:  ['--task', 'pattern_postition_task', '--pattern', 'zigzag', '--seed', '30998', '--experiment_name', 'sur_pattern_zigzag_s30998']
+Traceback (most recent call last):
+  File "ppo_continuous_action_pattern.py", line 400, in <module>
+    envs = task_registry.make_task(task_name=args.task, pattern=args.pattern, n_waypoints=args.n_waypoints, minimum_distance=args.minimum_distance) # Add algotihem specifics here , headless=args.headless
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/registry/task_registry.py", line 28, in make_task
+    return task_class(
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py", line 73, in __init__
+    self.sim_env = SimBuilder().build_env(
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sim/sim_builder.py", line 37, in build_env
+    self.env = EnvManager(
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/env_manager.py", line 74, in __init__
+    self.populate_env(env_cfg=self.cfg, sim_cfg=self.sim_config)
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/env_manager.py", line 186, in populate_env
+    self.robot_manager.add_robot_to_env(
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/robot_manager.py", line 338, in add_robot_to_env
+    obj_com_in_root_link_frame = torch.matmul(transformation_mat, obj_com.T).T
+RuntimeError: CUDA error: CUBLAS_STATUS_NOT_INITIALIZED when calling `cublasCreate(handle)`
+tee: runs/logs/sur_pattern_zigzag_s21207.log: No such file or directory
+Importing module 'gym_38' (/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 1.12.1
+Device count 1
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /vol/home/s4181794/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /vol/home/s4181794/.cache/torch_extensions/py38_cu116/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/tensorboard/__init__.py:4: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+  if not hasattr(tensorboard, "__version__") or LooseVersion(
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/cpp_extension.py:25: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+  from pkg_resources import packaging  # type: ignore[attr-defined]
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/pkg_resources/__init__.py:3154: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('mpl_toolkits')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/pkg_resources/__init__.py:3154: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('google')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+ninja: no work to do.
+2026-05-05 20:59:02.232937: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-05-05 20:59:02.257312: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-05-05 20:59:03.853579: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/classes/graph.py:23: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  from collections import Mapping
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/classes/reportviews.py:95: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  from collections import Mapping, Set, Iterable
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/readwrite/graphml.py:346: DeprecationWarning: `np.int` is a deprecated alias for the builtin `int`. To silence this warning, use `int` by itself. Doing this will not modify any behavior and is safe. When replacing `np.int`, you may wish to use e.g. `np.int64` or `np.int32` to specify the precision. If you wish to review your current use, check the release note link for additional information.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  (np.int, "int"), (np.int8, "int"),
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/torch_utils.py:135: DeprecationWarning: `np.float` is a deprecated alias for the builtin `float`. To silence this warning, use `float` by itself. Doing this will not modify any behavior and is safe. If you specifically wanted the numpy scalar type, use `np.float64` here.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  def get_axis_params(value, axis_idx, x_value=0., dtype=np.float, n_dims=3):
+[37m[10067 ms][base_task] - INFO : Setting seed: 3155156155 (base_task.py:38)[0m
+[37m[10068 ms][pattern_postition_task] - INFO : Building environment for Pattern postion. (pattern_postion_task.py:63)[0m
+[37m[10068 ms][pattern_postition_task] - INFO : Sim Name: base_sim, Env Name: env_with_obstacles, Robot Name: lmf2, Controller Name: lmf2_velocity_control (pattern_postion_task.py:64)[0m
+[37m[10068 ms][env_manager] - INFO : Populating environments. (env_manager.py:73)[0m
+[37m[10068 ms][env_manager] - INFO : Creating simulation instance. (env_manager.py:87)[0m
+[37m[10068 ms][env_manager] - INFO : Instantiating IGE object. (env_manager.py:88)[0m
+[37m[10068 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Environment (IGE_env_manager.py:41)[0m
+[37m[10068 ms][IsaacGymEnvManager] - INFO : Acquiring gym object (IGE_env_manager.py:73)[0m
+[37m[10068 ms][IsaacGymEnvManager] - INFO : Acquired gym object (IGE_env_manager.py:75)[0m
+[37m[10068 ms][IsaacGymEnvManager] - INFO : Fixing devices (IGE_env_manager.py:89)[0m
+[37m[10068 ms][IsaacGymEnvManager] - INFO : Using GPU pipeline for simulation. (IGE_env_manager.py:102)[0m
+[37m[10068 ms][IsaacGymEnvManager] - INFO : Sim Device type: cuda, Sim Device ID: 0 (IGE_env_manager.py:105)[0m
+[31;1m[10068 ms][IsaacGymEnvManager] - CRITICAL : 
+ Setting graphics device to -1.
+ This is done because the simulation is run in headless mode and no Isaac Gym cameras are used.
+ No need to worry. The simulation and warp rendering will work as expected. (IGE_env_manager.py:112)[0m
+[37m[10068 ms][IsaacGymEnvManager] - INFO : Graphics Device ID: -1 (IGE_env_manager.py:119)[0m
+[37m[10068 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Simulation Object (IGE_env_manager.py:120)[0m
+[33;20m[10068 ms][IsaacGymEnvManager] - WARNING : If you have set the CUDA_VISIBLE_DEVICES environment variable, please ensure that you set it
+to a particular one that works for your system to use the viewer or Isaac Gym cameras.
+If you want to run parallel simulations on multiple GPUs with camera sensors,
+please disable Isaac Gym and use warp (by setting use_warp=True), set the viewer to headless. (IGE_env_manager.py:127)[0m
+[33;20m[10068 ms][IsaacGymEnvManager] - WARNING : If you see a segfault in the next lines, it is because of the discrepancy between the CUDA device and the graphics device.
+Please ensure that the CUDA device and the graphics device are the same. (IGE_env_manager.py:132)[0m
+Not connected to PVD
++++ Using GPU PhysX
+Physics Engine: PhysX
+Physics Device: cuda:0
+GPU Pipeline: enabled
+[37m[10758 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Simulation Object (IGE_env_manager.py:136)[0m
+[37m[10758 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Environment (IGE_env_manager.py:43)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/IGE_env_manager.py:62: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.env_upper_bound = torch_rand_float_tensor(
+[37m[10877 ms][env_manager] - INFO : IGE object instantiated. (env_manager.py:109)[0m
+[37m[10877 ms][env_manager] - INFO : Creating warp environment. (env_manager.py:112)[0m
+[37m[10877 ms][env_manager] - INFO : Warp environment created. (env_manager.py:114)[0m
+[37m[10877 ms][env_manager] - INFO : Creating robot manager. (env_manager.py:118)[0m
+[37m[10877 ms][BaseRobot] - INFO : [DONE] Initializing controller (base_robot.py:26)[0m
+[37m[10877 ms][BaseRobot] - INFO : Initializing controller lmf2_velocity_control (base_robot.py:29)[0m
+[33;20m[10878 ms][base_multirotor] - WARNING : Creating 128 multirotors. (base_multirotor.py:32)[0m
+[37m[10878 ms][env_manager] - INFO : [DONE] Creating robot manager. (env_manager.py:123)[0m
+[37m[10878 ms][env_manager] - INFO : [DONE] Creating simulation instance. (env_manager.py:125)[0m
+[37m[10878 ms][asset_loader] - INFO : Loading asset: model.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10880 ms][asset_loader] - INFO : Loading asset: panel.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10884 ms][asset_loader] - INFO : Loading asset: 1_x_1_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10887 ms][asset_loader] - INFO : Loading asset: small_cube.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10890 ms][asset_loader] - INFO : Loading asset: cuboidal_rod.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10893 ms][asset_loader] - INFO : Loading asset: 0_5_x_0_5_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10896 ms][asset_loader] - INFO : Loading asset: left_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10900 ms][asset_loader] - INFO : Loading asset: right_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10903 ms][asset_loader] - INFO : Loading asset: back_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10906 ms][asset_loader] - INFO : Loading asset: front_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10909 ms][asset_loader] - INFO : Loading asset: bottom_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10912 ms][asset_loader] - INFO : Loading asset: top_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[11024 ms][env_manager] - INFO : Populating environment 0 (env_manager.py:179)[0m
+Loading extension module gymtorch...
+Warp 1.0.0 initialized:
+   CUDA Toolkit 11.5, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 4060" (8 GiB, sm_89, mempool enabled)
+   Kernel cache:
+     /vol/home/s4181794/.cache/warp/1.0.0
+[isaacgym:gymutil.py] Unknown args:  []
+using device: cuda:0
+[isaacgym:gymutil.py] Unknown args:  ['--task', 'pattern_postition_task', '--pattern', 'zigzag', '--seed', '21207', '--experiment_name', 'sur_pattern_zigzag_s21207']
+Traceback (most recent call last):
+  File "ppo_continuous_action_pattern.py", line 400, in <module>
+    envs = task_registry.make_task(task_name=args.task, pattern=args.pattern, n_waypoints=args.n_waypoints, minimum_distance=args.minimum_distance) # Add algotihem specifics here , headless=args.headless
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/registry/task_registry.py", line 28, in make_task
+    return task_class(
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py", line 73, in __init__
+    self.sim_env = SimBuilder().build_env(
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sim/sim_builder.py", line 37, in build_env
+    self.env = EnvManager(
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/env_manager.py", line 74, in __init__
+    self.populate_env(env_cfg=self.cfg, sim_cfg=self.sim_config)
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/env_manager.py", line 186, in populate_env
+    self.robot_manager.add_robot_to_env(
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/robot_manager.py", line 338, in add_robot_to_env
+    obj_com_in_root_link_frame = torch.matmul(transformation_mat, obj_com.T).T
+RuntimeError: CUDA error: CUBLAS_STATUS_ALLOC_FAILED when calling `cublasCreate(handle)`
+tee: runs/logs/sur_pattern_zigzag_s25216.log: No such file or directory
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/tensorboard/__init__.py:4: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+  if not hasattr(tensorboard, "__version__") or LooseVersion(
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/cpp_extension.py:25: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+  from pkg_resources import packaging  # type: ignore[attr-defined]
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/pkg_resources/__init__.py:3154: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('mpl_toolkits')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/pkg_resources/__init__.py:3154: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('google')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+Importing module 'gym_38' (/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 1.12.1
+Device count 1
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /vol/home/s4181794/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /vol/home/s4181794/.cache/torch_extensions/py38_cu116/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+2026-05-05 20:59:25.531914: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-05-05 20:59:25.557177: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-05-05 20:59:27.046545: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/classes/graph.py:23: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  from collections import Mapping
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/classes/reportviews.py:95: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  from collections import Mapping, Set, Iterable
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/readwrite/graphml.py:346: DeprecationWarning: `np.int` is a deprecated alias for the builtin `int`. To silence this warning, use `int` by itself. Doing this will not modify any behavior and is safe. When replacing `np.int`, you may wish to use e.g. `np.int64` or `np.int32` to specify the precision. If you wish to review your current use, check the release note link for additional information.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  (np.int, "int"), (np.int8, "int"),
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/torch_utils.py:135: DeprecationWarning: `np.float` is a deprecated alias for the builtin `float`. To silence this warning, use `float` by itself. Doing this will not modify any behavior and is safe. If you specifically wanted the numpy scalar type, use `np.float64` here.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  def get_axis_params(value, axis_idx, x_value=0., dtype=np.float, n_dims=3):
+[37m[9453 ms][base_task] - INFO : Setting seed: 277410255 (base_task.py:38)[0m
+[37m[9453 ms][pattern_postition_task] - INFO : Building environment for Pattern postion. (pattern_postion_task.py:63)[0m
+[37m[9453 ms][pattern_postition_task] - INFO : Sim Name: base_sim, Env Name: env_with_obstacles, Robot Name: lmf2, Controller Name: lmf2_velocity_control (pattern_postion_task.py:64)[0m
+[37m[9453 ms][env_manager] - INFO : Populating environments. (env_manager.py:73)[0m
+[37m[9453 ms][env_manager] - INFO : Creating simulation instance. (env_manager.py:87)[0m
+[37m[9453 ms][env_manager] - INFO : Instantiating IGE object. (env_manager.py:88)[0m
+[37m[9453 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Environment (IGE_env_manager.py:41)[0m
+[37m[9454 ms][IsaacGymEnvManager] - INFO : Acquiring gym object (IGE_env_manager.py:73)[0m
+[37m[9454 ms][IsaacGymEnvManager] - INFO : Acquired gym object (IGE_env_manager.py:75)[0m
+[37m[9454 ms][IsaacGymEnvManager] - INFO : Fixing devices (IGE_env_manager.py:89)[0m
+[37m[9454 ms][IsaacGymEnvManager] - INFO : Using GPU pipeline for simulation. (IGE_env_manager.py:102)[0m
+[37m[9454 ms][IsaacGymEnvManager] - INFO : Sim Device type: cuda, Sim Device ID: 0 (IGE_env_manager.py:105)[0m
+[31;1m[9454 ms][IsaacGymEnvManager] - CRITICAL : 
+ Setting graphics device to -1.
+ This is done because the simulation is run in headless mode and no Isaac Gym cameras are used.
+ No need to worry. The simulation and warp rendering will work as expected. (IGE_env_manager.py:112)[0m
+[37m[9454 ms][IsaacGymEnvManager] - INFO : Graphics Device ID: -1 (IGE_env_manager.py:119)[0m
+[37m[9454 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Simulation Object (IGE_env_manager.py:120)[0m
+[33;20m[9454 ms][IsaacGymEnvManager] - WARNING : If you have set the CUDA_VISIBLE_DEVICES environment variable, please ensure that you set it
+to a particular one that works for your system to use the viewer or Isaac Gym cameras.
+If you want to run parallel simulations on multiple GPUs with camera sensors,
+please disable Isaac Gym and use warp (by setting use_warp=True), set the viewer to headless. (IGE_env_manager.py:127)[0m
+[33;20m[9454 ms][IsaacGymEnvManager] - WARNING : If you see a segfault in the next lines, it is because of the discrepancy between the CUDA device and the graphics device.
+Please ensure that the CUDA device and the graphics device are the same. (IGE_env_manager.py:132)[0m
+Not connected to PVD
++++ Using GPU PhysX
+Physics Engine: PhysX
+Physics Device: cuda:0
+GPU Pipeline: enabled
+[37m[10112 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Simulation Object (IGE_env_manager.py:136)[0m
+[37m[10112 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Environment (IGE_env_manager.py:43)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/IGE_env_manager.py:62: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.env_upper_bound = torch_rand_float_tensor(
+[37m[10188 ms][env_manager] - INFO : IGE object instantiated. (env_manager.py:109)[0m
+[37m[10188 ms][env_manager] - INFO : Creating warp environment. (env_manager.py:112)[0m
+[37m[10188 ms][env_manager] - INFO : Warp environment created. (env_manager.py:114)[0m
+[37m[10188 ms][env_manager] - INFO : Creating robot manager. (env_manager.py:118)[0m
+[37m[10188 ms][BaseRobot] - INFO : [DONE] Initializing controller (base_robot.py:26)[0m
+[37m[10188 ms][BaseRobot] - INFO : Initializing controller lmf2_velocity_control (base_robot.py:29)[0m
+[33;20m[10188 ms][base_multirotor] - WARNING : Creating 128 multirotors. (base_multirotor.py:32)[0m
+[37m[10188 ms][env_manager] - INFO : [DONE] Creating robot manager. (env_manager.py:123)[0m
+[37m[10188 ms][env_manager] - INFO : [DONE] Creating simulation instance. (env_manager.py:125)[0m
+[37m[10188 ms][asset_loader] - INFO : Loading asset: model.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10192 ms][asset_loader] - INFO : Loading asset: panel.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10196 ms][asset_loader] - INFO : Loading asset: 1_x_1_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10199 ms][asset_loader] - INFO : Loading asset: small_cube.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10201 ms][asset_loader] - INFO : Loading asset: cuboidal_rod.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10204 ms][asset_loader] - INFO : Loading asset: 0_5_x_0_5_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10207 ms][asset_loader] - INFO : Loading asset: left_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10210 ms][asset_loader] - INFO : Loading asset: right_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10212 ms][asset_loader] - INFO : Loading asset: back_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10215 ms][asset_loader] - INFO : Loading asset: front_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10218 ms][asset_loader] - INFO : Loading asset: bottom_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10220 ms][asset_loader] - INFO : Loading asset: top_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10328 ms][env_manager] - INFO : Populating environment 0 (env_manager.py:179)[0m
+[33;20m[10926 ms][robot_manager] - WARNING : 
+Robot mass: 1.2400000467896461,
+Inertia: tensor([[0.0134, 0.0000, 0.0000],
+        [0.0000, 0.0144, 0.0000],
+        [0.0000, 0.0000, 0.0138]], device='cuda:0'),
+Robot COM: tensor([[0., 0., 0., 1.]], device='cuda:0') (robot_manager.py:427)[0m
+[33;20m[10926 ms][robot_manager] - WARNING : Calculated robot mass and inertia for this robot. This code assumes that your robot is the same across environments. (robot_manager.py:430)[0m
+[31;1m[10926 ms][robot_manager] - CRITICAL : If your robot differs across environments you need to perform this computation for each different robot here. (robot_manager.py:433)[0m
+[37m[11472 ms][env_manager] - INFO : [DONE] Populating environments. (env_manager.py:75)[0m
+[33;20m[11510 ms][IsaacGymEnvManager] - WARNING : Headless: True (IGE_env_manager.py:424)[0m
+[37m[11510 ms][IsaacGymEnvManager] - INFO : Headless mode. Viewer not created. (IGE_env_manager.py:434)[0m
+[33;20m[12203 ms][asset_manager] - WARNING : Number of obstacles to be kept in the environment: 9 (asset_manager.py:32)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:45: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(self.min_thrust, device=self.device, dtype=torch.float32).expand(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:48: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(self.max_thrust, device=self.device, dtype=torch.float32).expand(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:55: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.motor_time_constants_decreasing = torch_rand_float_tensor(
+[33;20m[21745 ms][control_allocation] - WARNING : Control allocation does not account for actuator limits. This leads to suboptimal allocation (control_allocation.py:48)[0m
+[37m[21746 ms][WarpSensor] - INFO : Camera sensor initialized (warp_sensor.py:50)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:161: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  local_euler_rotation = torch_rand_float_tensor(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:164: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.sensor_local_orientation[env_ids] = quat_from_euler_xyz(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:184: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.sensor_orientation[:] = quat_mul(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py:216: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  starts = torch_interpolate_ratio(min=env_min, max=env_max, ratio=start_ratio)
+Loading extension module gymtorch...
+Warp 1.0.0 initialized:
+   CUDA Toolkit 11.5, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 4060" (8 GiB, sm_89, mempool enabled)
+   Kernel cache:
+     /vol/home/s4181794/.cache/warp/1.0.0
+[isaacgym:gymutil.py] Unknown args:  []
+using device: cuda:0
+[isaacgym:gymutil.py] Unknown args:  ['--task', 'pattern_postition_task', '--pattern', 'zigzag', '--seed', '25216', '--experiment_name', 'sur_pattern_zigzag_s25216']
+WARNING: allocation matrix is not full rank. Rank: 4
+creating render graph
+Module warp.utils load on device 'cuda:0' took 104.27 ms
+Module aerial_gym.sensors.warp.warp_kernels.warp_camera_kernels load on device 'cuda:0' took 170.80 ms
+Module aerial_gym.sensors.warp.warp_kernels.warp_stereo_camera_kernels load on device 'cuda:0' took 212.05 ms
+Module aerial_gym.sensors.warp.warp_kernels.warp_lidar_kernels load on device 'cuda:0' took 142.75 ms
+finishing capture of render graph
+Encoder network initialized.
+Defined encoder.
+[ImgDecoder] Starting create_model
+[ImgDecoder] Done with create_model
+Defined decoder.
+Loading weights from file:  /vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/utils/vae/weights/ICRA_test_set_more_sim_data_kld_beta_3_LD_64_epoch_49.pth
+num actions:  4
+num obs:  81
+*** Can't create empty tensor
+Traceback (most recent call last):
+  File "ppo_continuous_action_pattern.py", line 438, in <module>
+    next_obs, _, _, _, _info = envs.reset()
+  File "ppo_continuous_action_pattern.py", line 287, in reset
+    observations = super().reset(**kwargs) 
+  File "/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/gym/core.py", line 283, in reset
+    return self.env.reset(**kwargs)
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py", line 191, in reset
+    self.reset_idx(torch.arange(self.sim_env.num_envs))
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py", line 227, in reset_idx
+    offsets = self.generate_pattern_offsets(n_wp)
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py", line 244, in generate_pattern_offsets
+    offsets[:, 0] = self.pattern_scale * self.task_config.pattern_amplitude * torch.sin(2 * math.pi * t * 3)  # zigzag in x
+AttributeError: 'PatternPostionTask' object has no attribute 'pattern_scale'
+tee: runs/logs/sur_pattern_circulair_h_s30998.log: No such file or directory
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/tensorboard/__init__.py:4: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+  if not hasattr(tensorboard, "__version__") or LooseVersion(
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/cpp_extension.py:25: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+  from pkg_resources import packaging  # type: ignore[attr-defined]
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/pkg_resources/__init__.py:3154: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('mpl_toolkits')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/pkg_resources/__init__.py:3154: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('google')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+Importing module 'gym_38' (/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 1.12.1
+Device count 1
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /vol/home/s4181794/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /vol/home/s4181794/.cache/torch_extensions/py38_cu116/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+2026-05-05 20:59:52.258209: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-05-05 20:59:52.283281: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-05-05 20:59:53.789315: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/classes/graph.py:23: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  from collections import Mapping
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/classes/reportviews.py:95: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  from collections import Mapping, Set, Iterable
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/readwrite/graphml.py:346: DeprecationWarning: `np.int` is a deprecated alias for the builtin `int`. To silence this warning, use `int` by itself. Doing this will not modify any behavior and is safe. When replacing `np.int`, you may wish to use e.g. `np.int64` or `np.int32` to specify the precision. If you wish to review your current use, check the release note link for additional information.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  (np.int, "int"), (np.int8, "int"),
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/torch_utils.py:135: DeprecationWarning: `np.float` is a deprecated alias for the builtin `float`. To silence this warning, use `float` by itself. Doing this will not modify any behavior and is safe. If you specifically wanted the numpy scalar type, use `np.float64` here.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  def get_axis_params(value, axis_idx, x_value=0., dtype=np.float, n_dims=3):
+[37m[9781 ms][base_task] - INFO : Setting seed: 1167410059 (base_task.py:38)[0m
+[37m[9781 ms][pattern_postition_task] - INFO : Building environment for Pattern postion. (pattern_postion_task.py:63)[0m
+[37m[9781 ms][pattern_postition_task] - INFO : Sim Name: base_sim, Env Name: env_with_obstacles, Robot Name: lmf2, Controller Name: lmf2_velocity_control (pattern_postion_task.py:64)[0m
+[37m[9781 ms][env_manager] - INFO : Populating environments. (env_manager.py:73)[0m
+[37m[9781 ms][env_manager] - INFO : Creating simulation instance. (env_manager.py:87)[0m
+[37m[9781 ms][env_manager] - INFO : Instantiating IGE object. (env_manager.py:88)[0m
+[37m[9781 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Environment (IGE_env_manager.py:41)[0m
+[37m[9781 ms][IsaacGymEnvManager] - INFO : Acquiring gym object (IGE_env_manager.py:73)[0m
+[37m[9781 ms][IsaacGymEnvManager] - INFO : Acquired gym object (IGE_env_manager.py:75)[0m
+[37m[9782 ms][IsaacGymEnvManager] - INFO : Fixing devices (IGE_env_manager.py:89)[0m
+[37m[9782 ms][IsaacGymEnvManager] - INFO : Using GPU pipeline for simulation. (IGE_env_manager.py:102)[0m
+[37m[9782 ms][IsaacGymEnvManager] - INFO : Sim Device type: cuda, Sim Device ID: 0 (IGE_env_manager.py:105)[0m
+[31;1m[9782 ms][IsaacGymEnvManager] - CRITICAL : 
+ Setting graphics device to -1.
+ This is done because the simulation is run in headless mode and no Isaac Gym cameras are used.
+ No need to worry. The simulation and warp rendering will work as expected. (IGE_env_manager.py:112)[0m
+[37m[9782 ms][IsaacGymEnvManager] - INFO : Graphics Device ID: -1 (IGE_env_manager.py:119)[0m
+[37m[9782 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Simulation Object (IGE_env_manager.py:120)[0m
+[33;20m[9782 ms][IsaacGymEnvManager] - WARNING : If you have set the CUDA_VISIBLE_DEVICES environment variable, please ensure that you set it
+to a particular one that works for your system to use the viewer or Isaac Gym cameras.
+If you want to run parallel simulations on multiple GPUs with camera sensors,
+please disable Isaac Gym and use warp (by setting use_warp=True), set the viewer to headless. (IGE_env_manager.py:127)[0m
+[33;20m[9782 ms][IsaacGymEnvManager] - WARNING : If you see a segfault in the next lines, it is because of the discrepancy between the CUDA device and the graphics device.
+Please ensure that the CUDA device and the graphics device are the same. (IGE_env_manager.py:132)[0m
+Not connected to PVD
++++ Using GPU PhysX
+Physics Engine: PhysX
+Physics Device: cuda:0
+GPU Pipeline: enabled
+[37m[10428 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Simulation Object (IGE_env_manager.py:136)[0m
+[37m[10428 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Environment (IGE_env_manager.py:43)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/IGE_env_manager.py:62: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.env_upper_bound = torch_rand_float_tensor(
+[37m[10504 ms][env_manager] - INFO : IGE object instantiated. (env_manager.py:109)[0m
+[37m[10504 ms][env_manager] - INFO : Creating warp environment. (env_manager.py:112)[0m
+[37m[10505 ms][env_manager] - INFO : Warp environment created. (env_manager.py:114)[0m
+[37m[10505 ms][env_manager] - INFO : Creating robot manager. (env_manager.py:118)[0m
+[37m[10505 ms][BaseRobot] - INFO : [DONE] Initializing controller (base_robot.py:26)[0m
+[37m[10505 ms][BaseRobot] - INFO : Initializing controller lmf2_velocity_control (base_robot.py:29)[0m
+[33;20m[10505 ms][base_multirotor] - WARNING : Creating 128 multirotors. (base_multirotor.py:32)[0m
+[37m[10505 ms][env_manager] - INFO : [DONE] Creating robot manager. (env_manager.py:123)[0m
+[37m[10505 ms][env_manager] - INFO : [DONE] Creating simulation instance. (env_manager.py:125)[0m
+[37m[10505 ms][asset_loader] - INFO : Loading asset: model.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10507 ms][asset_loader] - INFO : Loading asset: panel.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10510 ms][asset_loader] - INFO : Loading asset: 0_5_x_0_5_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10513 ms][asset_loader] - INFO : Loading asset: small_cube.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10516 ms][asset_loader] - INFO : Loading asset: cuboidal_rod.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10519 ms][asset_loader] - INFO : Loading asset: 1_x_1_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10522 ms][asset_loader] - INFO : Loading asset: left_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10525 ms][asset_loader] - INFO : Loading asset: right_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10528 ms][asset_loader] - INFO : Loading asset: back_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10530 ms][asset_loader] - INFO : Loading asset: front_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10533 ms][asset_loader] - INFO : Loading asset: bottom_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10536 ms][asset_loader] - INFO : Loading asset: top_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10650 ms][env_manager] - INFO : Populating environment 0 (env_manager.py:179)[0m
+[33;20m[11063 ms][robot_manager] - WARNING : 
+Robot mass: 1.2400000467896461,
+Inertia: tensor([[0.0134, 0.0000, 0.0000],
+        [0.0000, 0.0144, 0.0000],
+        [0.0000, 0.0000, 0.0138]], device='cuda:0'),
+Robot COM: tensor([[0., 0., 0., 1.]], device='cuda:0') (robot_manager.py:427)[0m
+[33;20m[11064 ms][robot_manager] - WARNING : Calculated robot mass and inertia for this robot. This code assumes that your robot is the same across environments. (robot_manager.py:430)[0m
+[31;1m[11064 ms][robot_manager] - CRITICAL : If your robot differs across environments you need to perform this computation for each different robot here. (robot_manager.py:433)[0m
+[37m[11553 ms][env_manager] - INFO : [DONE] Populating environments. (env_manager.py:75)[0m
+[33;20m[11584 ms][IsaacGymEnvManager] - WARNING : Headless: True (IGE_env_manager.py:424)[0m
+[37m[11584 ms][IsaacGymEnvManager] - INFO : Headless mode. Viewer not created. (IGE_env_manager.py:434)[0m
+[33;20m[11837 ms][asset_manager] - WARNING : Number of obstacles to be kept in the environment: 9 (asset_manager.py:32)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:45: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(self.min_thrust, device=self.device, dtype=torch.float32).expand(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:48: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(self.max_thrust, device=self.device, dtype=torch.float32).expand(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:55: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.motor_time_constants_decreasing = torch_rand_float_tensor(
+[33;20m[11959 ms][control_allocation] - WARNING : Control allocation does not account for actuator limits. This leads to suboptimal allocation (control_allocation.py:48)[0m
+[37m[11959 ms][WarpSensor] - INFO : Camera sensor initialized (warp_sensor.py:50)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:161: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  local_euler_rotation = torch_rand_float_tensor(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:164: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.sensor_local_orientation[env_ids] = quat_from_euler_xyz(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:184: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.sensor_orientation[:] = quat_mul(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py:216: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  starts = torch_interpolate_ratio(min=env_min, max=env_max, ratio=start_ratio)
+Loading extension module gymtorch...
+Warp 1.0.0 initialized:
+   CUDA Toolkit 11.5, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 4060" (8 GiB, sm_89, mempool enabled)
+   Kernel cache:
+     /vol/home/s4181794/.cache/warp/1.0.0
+[isaacgym:gymutil.py] Unknown args:  []
+using device: cuda:0
+[isaacgym:gymutil.py] Unknown args:  ['--task', 'pattern_postition_task', '--pattern', 'circulair_h', '--seed', '30998', '--experiment_name', 'sur_pattern_circulair_h_s30998']
+WARNING: allocation matrix is not full rank. Rank: 4
+creating render graph
+Module warp.utils load on device 'cuda:0' took 8.68 ms
+Module aerial_gym.sensors.warp.warp_kernels.warp_camera_kernels load on device 'cuda:0' took 11.42 ms
+Module aerial_gym.sensors.warp.warp_kernels.warp_stereo_camera_kernels load on device 'cuda:0' took 14.34 ms
+Module aerial_gym.sensors.warp.warp_kernels.warp_lidar_kernels load on device 'cuda:0' took 9.40 ms
+finishing capture of render graph
+Encoder network initialized.
+Defined encoder.
+[ImgDecoder] Starting create_model
+[ImgDecoder] Done with create_model
+Defined decoder.
+Loading weights from file:  /vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/utils/vae/weights/ICRA_test_set_more_sim_data_kld_beta_3_LD_64_epoch_49.pth
+num actions:  4
+num obs:  81
+*** Can't create empty tensor
+Traceback (most recent call last):
+  File "ppo_continuous_action_pattern.py", line 438, in <module>
+    next_obs, _, _, _, _info = envs.reset()
+  File "ppo_continuous_action_pattern.py", line 287, in reset
+    observations = super().reset(**kwargs) 
+  File "/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/gym/core.py", line 283, in reset
+    return self.env.reset(**kwargs)
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py", line 191, in reset
+    self.reset_idx(torch.arange(self.sim_env.num_envs))
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py", line 227, in reset_idx
+    offsets = self.generate_pattern_offsets(n_wp)
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py", line 246, in generate_pattern_offsets
+    offsets[:, 0] = self.pattern_scale * self.task_config.pattern_radius * torch.cos(2 * math.pi * t)
+AttributeError: 'PatternPostionTask' object has no attribute 'pattern_scale'
+tee: runs/logs/sur_pattern_circulair_h_s21207.log: No such file or directory
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/tensorboard/__init__.py:4: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+  if not hasattr(tensorboard, "__version__") or LooseVersion(
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/cpp_extension.py:25: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+  from pkg_resources import packaging  # type: ignore[attr-defined]
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/pkg_resources/__init__.py:3154: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('mpl_toolkits')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/pkg_resources/__init__.py:3154: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('google')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+Importing module 'gym_38' (/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 1.12.1
+Device count 1
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /vol/home/s4181794/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /vol/home/s4181794/.cache/torch_extensions/py38_cu116/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+2026-05-05 21:00:05.544592: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-05-05 21:00:05.570543: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-05-05 21:00:06.801430: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/classes/graph.py:23: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  from collections import Mapping
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/classes/reportviews.py:95: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  from collections import Mapping, Set, Iterable
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/readwrite/graphml.py:346: DeprecationWarning: `np.int` is a deprecated alias for the builtin `int`. To silence this warning, use `int` by itself. Doing this will not modify any behavior and is safe. When replacing `np.int`, you may wish to use e.g. `np.int64` or `np.int32` to specify the precision. If you wish to review your current use, check the release note link for additional information.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  (np.int, "int"), (np.int8, "int"),
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/torch_utils.py:135: DeprecationWarning: `np.float` is a deprecated alias for the builtin `float`. To silence this warning, use `float` by itself. Doing this will not modify any behavior and is safe. If you specifically wanted the numpy scalar type, use `np.float64` here.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  def get_axis_params(value, axis_idx, x_value=0., dtype=np.float, n_dims=3):
+[37m[8783 ms][base_task] - INFO : Setting seed: 997151898 (base_task.py:38)[0m
+[37m[8783 ms][pattern_postition_task] - INFO : Building environment for Pattern postion. (pattern_postion_task.py:63)[0m
+[37m[8783 ms][pattern_postition_task] - INFO : Sim Name: base_sim, Env Name: env_with_obstacles, Robot Name: lmf2, Controller Name: lmf2_velocity_control (pattern_postion_task.py:64)[0m
+[37m[8783 ms][env_manager] - INFO : Populating environments. (env_manager.py:73)[0m
+[37m[8783 ms][env_manager] - INFO : Creating simulation instance. (env_manager.py:87)[0m
+[37m[8783 ms][env_manager] - INFO : Instantiating IGE object. (env_manager.py:88)[0m
+[37m[8783 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Environment (IGE_env_manager.py:41)[0m
+[37m[8783 ms][IsaacGymEnvManager] - INFO : Acquiring gym object (IGE_env_manager.py:73)[0m
+[37m[8783 ms][IsaacGymEnvManager] - INFO : Acquired gym object (IGE_env_manager.py:75)[0m
+[37m[8784 ms][IsaacGymEnvManager] - INFO : Fixing devices (IGE_env_manager.py:89)[0m
+[37m[8784 ms][IsaacGymEnvManager] - INFO : Using GPU pipeline for simulation. (IGE_env_manager.py:102)[0m
+[37m[8784 ms][IsaacGymEnvManager] - INFO : Sim Device type: cuda, Sim Device ID: 0 (IGE_env_manager.py:105)[0m
+[31;1m[8784 ms][IsaacGymEnvManager] - CRITICAL : 
+ Setting graphics device to -1.
+ This is done because the simulation is run in headless mode and no Isaac Gym cameras are used.
+ No need to worry. The simulation and warp rendering will work as expected. (IGE_env_manager.py:112)[0m
+[37m[8784 ms][IsaacGymEnvManager] - INFO : Graphics Device ID: -1 (IGE_env_manager.py:119)[0m
+[37m[8784 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Simulation Object (IGE_env_manager.py:120)[0m
+[33;20m[8784 ms][IsaacGymEnvManager] - WARNING : If you have set the CUDA_VISIBLE_DEVICES environment variable, please ensure that you set it
+to a particular one that works for your system to use the viewer or Isaac Gym cameras.
+If you want to run parallel simulations on multiple GPUs with camera sensors,
+please disable Isaac Gym and use warp (by setting use_warp=True), set the viewer to headless. (IGE_env_manager.py:127)[0m
+[33;20m[8784 ms][IsaacGymEnvManager] - WARNING : If you see a segfault in the next lines, it is because of the discrepancy between the CUDA device and the graphics device.
+Please ensure that the CUDA device and the graphics device are the same. (IGE_env_manager.py:132)[0m
+Not connected to PVD
++++ Using GPU PhysX
+Physics Engine: PhysX
+Physics Device: cuda:0
+GPU Pipeline: enabled
+[37m[9430 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Simulation Object (IGE_env_manager.py:136)[0m
+[37m[9431 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Environment (IGE_env_manager.py:43)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/IGE_env_manager.py:62: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.env_upper_bound = torch_rand_float_tensor(
+[37m[9505 ms][env_manager] - INFO : IGE object instantiated. (env_manager.py:109)[0m
+[37m[9505 ms][env_manager] - INFO : Creating warp environment. (env_manager.py:112)[0m
+[37m[9505 ms][env_manager] - INFO : Warp environment created. (env_manager.py:114)[0m
+[37m[9505 ms][env_manager] - INFO : Creating robot manager. (env_manager.py:118)[0m
+[37m[9505 ms][BaseRobot] - INFO : [DONE] Initializing controller (base_robot.py:26)[0m
+[37m[9505 ms][BaseRobot] - INFO : Initializing controller lmf2_velocity_control (base_robot.py:29)[0m
+[33;20m[9505 ms][base_multirotor] - WARNING : Creating 128 multirotors. (base_multirotor.py:32)[0m
+[37m[9505 ms][env_manager] - INFO : [DONE] Creating robot manager. (env_manager.py:123)[0m
+[37m[9505 ms][env_manager] - INFO : [DONE] Creating simulation instance. (env_manager.py:125)[0m
+[37m[9505 ms][asset_loader] - INFO : Loading asset: model.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[9507 ms][asset_loader] - INFO : Loading asset: panel.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[9512 ms][asset_loader] - INFO : Loading asset: 0_5_x_0_5_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[9514 ms][asset_loader] - INFO : Loading asset: cuboidal_rod.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[9516 ms][asset_loader] - INFO : Loading asset: small_cube.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[9519 ms][asset_loader] - INFO : Loading asset: 1_x_1_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[9521 ms][asset_loader] - INFO : Loading asset: left_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[9523 ms][asset_loader] - INFO : Loading asset: right_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[9525 ms][asset_loader] - INFO : Loading asset: back_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[9528 ms][asset_loader] - INFO : Loading asset: front_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[9530 ms][asset_loader] - INFO : Loading asset: bottom_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[9532 ms][asset_loader] - INFO : Loading asset: top_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[9638 ms][env_manager] - INFO : Populating environment 0 (env_manager.py:179)[0m
+[33;20m[10056 ms][robot_manager] - WARNING : 
+Robot mass: 1.2400000467896461,
+Inertia: tensor([[0.0134, 0.0000, 0.0000],
+        [0.0000, 0.0144, 0.0000],
+        [0.0000, 0.0000, 0.0138]], device='cuda:0'),
+Robot COM: tensor([[0., 0., 0., 1.]], device='cuda:0') (robot_manager.py:427)[0m
+[33;20m[10056 ms][robot_manager] - WARNING : Calculated robot mass and inertia for this robot. This code assumes that your robot is the same across environments. (robot_manager.py:430)[0m
+[31;1m[10056 ms][robot_manager] - CRITICAL : If your robot differs across environments you need to perform this computation for each different robot here. (robot_manager.py:433)[0m
+[37m[10547 ms][env_manager] - INFO : [DONE] Populating environments. (env_manager.py:75)[0m
+[33;20m[10580 ms][IsaacGymEnvManager] - WARNING : Headless: True (IGE_env_manager.py:424)[0m
+[37m[10580 ms][IsaacGymEnvManager] - INFO : Headless mode. Viewer not created. (IGE_env_manager.py:434)[0m
+[33;20m[10829 ms][asset_manager] - WARNING : Number of obstacles to be kept in the environment: 9 (asset_manager.py:32)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:45: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(self.min_thrust, device=self.device, dtype=torch.float32).expand(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:48: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(self.max_thrust, device=self.device, dtype=torch.float32).expand(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:55: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.motor_time_constants_decreasing = torch_rand_float_tensor(
+[33;20m[10951 ms][control_allocation] - WARNING : Control allocation does not account for actuator limits. This leads to suboptimal allocation (control_allocation.py:48)[0m
+[37m[10951 ms][WarpSensor] - INFO : Camera sensor initialized (warp_sensor.py:50)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:161: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  local_euler_rotation = torch_rand_float_tensor(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:164: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.sensor_local_orientation[env_ids] = quat_from_euler_xyz(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:184: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.sensor_orientation[:] = quat_mul(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py:216: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  starts = torch_interpolate_ratio(min=env_min, max=env_max, ratio=start_ratio)
+Loading extension module gymtorch...
+Warp 1.0.0 initialized:
+   CUDA Toolkit 11.5, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 4060" (8 GiB, sm_89, mempool enabled)
+   Kernel cache:
+     /vol/home/s4181794/.cache/warp/1.0.0
+[isaacgym:gymutil.py] Unknown args:  []
+using device: cuda:0
+[isaacgym:gymutil.py] Unknown args:  ['--task', 'pattern_postition_task', '--pattern', 'circulair_h', '--seed', '21207', '--experiment_name', 'sur_pattern_circulair_h_s21207']
+WARNING: allocation matrix is not full rank. Rank: 4
+creating render graph
+Module warp.utils load on device 'cuda:0' took 7.96 ms
+Module aerial_gym.sensors.warp.warp_kernels.warp_camera_kernels load on device 'cuda:0' took 12.62 ms
+Module aerial_gym.sensors.warp.warp_kernels.warp_stereo_camera_kernels load on device 'cuda:0' took 14.18 ms
+Module aerial_gym.sensors.warp.warp_kernels.warp_lidar_kernels load on device 'cuda:0' took 9.31 ms
+finishing capture of render graph
+Encoder network initialized.
+Defined encoder.
+[ImgDecoder] Starting create_model
+[ImgDecoder] Done with create_model
+Defined decoder.
+Loading weights from file:  /vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/utils/vae/weights/ICRA_test_set_more_sim_data_kld_beta_3_LD_64_epoch_49.pth
+num actions:  4
+num obs:  81
+*** Can't create empty tensor
+Traceback (most recent call last):
+  File "ppo_continuous_action_pattern.py", line 438, in <module>
+    next_obs, _, _, _, _info = envs.reset()
+  File "ppo_continuous_action_pattern.py", line 287, in reset
+    observations = super().reset(**kwargs) 
+  File "/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/gym/core.py", line 283, in reset
+    return self.env.reset(**kwargs)
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py", line 191, in reset
+    self.reset_idx(torch.arange(self.sim_env.num_envs))
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py", line 227, in reset_idx
+    offsets = self.generate_pattern_offsets(n_wp)
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py", line 246, in generate_pattern_offsets
+    offsets[:, 0] = self.pattern_scale * self.task_config.pattern_radius * torch.cos(2 * math.pi * t)
+AttributeError: 'PatternPostionTask' object has no attribute 'pattern_scale'
+tee: runs/logs/sur_pattern_circulair_h_s25216.log: No such file or directory
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/tensorboard/__init__.py:4: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+  if not hasattr(tensorboard, "__version__") or LooseVersion(
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/cpp_extension.py:25: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+  from pkg_resources import packaging  # type: ignore[attr-defined]
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/pkg_resources/__init__.py:3154: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('mpl_toolkits')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/pkg_resources/__init__.py:3154: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('google')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+Importing module 'gym_38' (/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 1.12.1
+Device count 1
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /vol/home/s4181794/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /vol/home/s4181794/.cache/torch_extensions/py38_cu116/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+2026-05-05 21:00:18.882712: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-05-05 21:00:18.907842: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-05-05 21:00:20.355047: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/classes/graph.py:23: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  from collections import Mapping
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/classes/reportviews.py:95: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  from collections import Mapping, Set, Iterable
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/readwrite/graphml.py:346: DeprecationWarning: `np.int` is a deprecated alias for the builtin `int`. To silence this warning, use `int` by itself. Doing this will not modify any behavior and is safe. When replacing `np.int`, you may wish to use e.g. `np.int64` or `np.int32` to specify the precision. If you wish to review your current use, check the release note link for additional information.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  (np.int, "int"), (np.int8, "int"),
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/torch_utils.py:135: DeprecationWarning: `np.float` is a deprecated alias for the builtin `float`. To silence this warning, use `float` by itself. Doing this will not modify any behavior and is safe. If you specifically wanted the numpy scalar type, use `np.float64` here.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  def get_axis_params(value, axis_idx, x_value=0., dtype=np.float, n_dims=3):
+[37m[9703 ms][base_task] - INFO : Setting seed: 1722816220 (base_task.py:38)[0m
+[37m[9703 ms][pattern_postition_task] - INFO : Building environment for Pattern postion. (pattern_postion_task.py:63)[0m
+[37m[9704 ms][pattern_postition_task] - INFO : Sim Name: base_sim, Env Name: env_with_obstacles, Robot Name: lmf2, Controller Name: lmf2_velocity_control (pattern_postion_task.py:64)[0m
+[37m[9704 ms][env_manager] - INFO : Populating environments. (env_manager.py:73)[0m
+[37m[9704 ms][env_manager] - INFO : Creating simulation instance. (env_manager.py:87)[0m
+[37m[9704 ms][env_manager] - INFO : Instantiating IGE object. (env_manager.py:88)[0m
+[37m[9704 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Environment (IGE_env_manager.py:41)[0m
+[37m[9704 ms][IsaacGymEnvManager] - INFO : Acquiring gym object (IGE_env_manager.py:73)[0m
+[37m[9704 ms][IsaacGymEnvManager] - INFO : Acquired gym object (IGE_env_manager.py:75)[0m
+[37m[9704 ms][IsaacGymEnvManager] - INFO : Fixing devices (IGE_env_manager.py:89)[0m
+[37m[9704 ms][IsaacGymEnvManager] - INFO : Using GPU pipeline for simulation. (IGE_env_manager.py:102)[0m
+[37m[9704 ms][IsaacGymEnvManager] - INFO : Sim Device type: cuda, Sim Device ID: 0 (IGE_env_manager.py:105)[0m
+[31;1m[9704 ms][IsaacGymEnvManager] - CRITICAL : 
+ Setting graphics device to -1.
+ This is done because the simulation is run in headless mode and no Isaac Gym cameras are used.
+ No need to worry. The simulation and warp rendering will work as expected. (IGE_env_manager.py:112)[0m
+[37m[9704 ms][IsaacGymEnvManager] - INFO : Graphics Device ID: -1 (IGE_env_manager.py:119)[0m
+[37m[9704 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Simulation Object (IGE_env_manager.py:120)[0m
+[33;20m[9704 ms][IsaacGymEnvManager] - WARNING : If you have set the CUDA_VISIBLE_DEVICES environment variable, please ensure that you set it
+to a particular one that works for your system to use the viewer or Isaac Gym cameras.
+If you want to run parallel simulations on multiple GPUs with camera sensors,
+please disable Isaac Gym and use warp (by setting use_warp=True), set the viewer to headless. (IGE_env_manager.py:127)[0m
+[33;20m[9704 ms][IsaacGymEnvManager] - WARNING : If you see a segfault in the next lines, it is because of the discrepancy between the CUDA device and the graphics device.
+Please ensure that the CUDA device and the graphics device are the same. (IGE_env_manager.py:132)[0m
+[37m[10354 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Simulation Object (IGE_env_manager.py:136)[0m
+Not connected to PVD
++++ Using GPU PhysX
+Physics Engine: PhysX
+Physics Device: cuda:0
+GPU Pipeline: enabled
+[37m[10354 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Environment (IGE_env_manager.py:43)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/IGE_env_manager.py:62: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.env_upper_bound = torch_rand_float_tensor(
+[37m[10429 ms][env_manager] - INFO : IGE object instantiated. (env_manager.py:109)[0m
+[37m[10429 ms][env_manager] - INFO : Creating warp environment. (env_manager.py:112)[0m
+[37m[10429 ms][env_manager] - INFO : Warp environment created. (env_manager.py:114)[0m
+[37m[10429 ms][env_manager] - INFO : Creating robot manager. (env_manager.py:118)[0m
+[37m[10429 ms][BaseRobot] - INFO : [DONE] Initializing controller (base_robot.py:26)[0m
+[37m[10429 ms][BaseRobot] - INFO : Initializing controller lmf2_velocity_control (base_robot.py:29)[0m
+[33;20m[10429 ms][base_multirotor] - WARNING : Creating 128 multirotors. (base_multirotor.py:32)[0m
+[37m[10430 ms][env_manager] - INFO : [DONE] Creating robot manager. (env_manager.py:123)[0m
+[37m[10430 ms][env_manager] - INFO : [DONE] Creating simulation instance. (env_manager.py:125)[0m
+[37m[10430 ms][asset_loader] - INFO : Loading asset: model.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10431 ms][asset_loader] - INFO : Loading asset: panel.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10436 ms][asset_loader] - INFO : Loading asset: 0_5_x_0_5_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10439 ms][asset_loader] - INFO : Loading asset: cuboidal_rod.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10441 ms][asset_loader] - INFO : Loading asset: small_cube.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10444 ms][asset_loader] - INFO : Loading asset: 1_x_1_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10446 ms][asset_loader] - INFO : Loading asset: left_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10448 ms][asset_loader] - INFO : Loading asset: right_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10451 ms][asset_loader] - INFO : Loading asset: back_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10453 ms][asset_loader] - INFO : Loading asset: front_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10455 ms][asset_loader] - INFO : Loading asset: bottom_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10458 ms][asset_loader] - INFO : Loading asset: top_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[10565 ms][env_manager] - INFO : Populating environment 0 (env_manager.py:179)[0m
+[33;20m[10985 ms][robot_manager] - WARNING : 
+Robot mass: 1.2400000467896461,
+Inertia: tensor([[0.0134, 0.0000, 0.0000],
+        [0.0000, 0.0144, 0.0000],
+        [0.0000, 0.0000, 0.0138]], device='cuda:0'),
+Robot COM: tensor([[0., 0., 0., 1.]], device='cuda:0') (robot_manager.py:427)[0m
+[33;20m[10985 ms][robot_manager] - WARNING : Calculated robot mass and inertia for this robot. This code assumes that your robot is the same across environments. (robot_manager.py:430)[0m
+[31;1m[10985 ms][robot_manager] - CRITICAL : If your robot differs across environments you need to perform this computation for each different robot here. (robot_manager.py:433)[0m
+[37m[11456 ms][env_manager] - INFO : [DONE] Populating environments. (env_manager.py:75)[0m
+[33;20m[11488 ms][IsaacGymEnvManager] - WARNING : Headless: True (IGE_env_manager.py:424)[0m
+[37m[11488 ms][IsaacGymEnvManager] - INFO : Headless mode. Viewer not created. (IGE_env_manager.py:434)[0m
+[33;20m[11738 ms][asset_manager] - WARNING : Number of obstacles to be kept in the environment: 9 (asset_manager.py:32)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:45: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(self.min_thrust, device=self.device, dtype=torch.float32).expand(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:48: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(self.max_thrust, device=self.device, dtype=torch.float32).expand(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:55: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.motor_time_constants_decreasing = torch_rand_float_tensor(
+[33;20m[11862 ms][control_allocation] - WARNING : Control allocation does not account for actuator limits. This leads to suboptimal allocation (control_allocation.py:48)[0m
+[37m[11863 ms][WarpSensor] - INFO : Camera sensor initialized (warp_sensor.py:50)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:161: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  local_euler_rotation = torch_rand_float_tensor(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:164: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.sensor_local_orientation[env_ids] = quat_from_euler_xyz(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:184: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.sensor_orientation[:] = quat_mul(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py:216: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  starts = torch_interpolate_ratio(min=env_min, max=env_max, ratio=start_ratio)
+Loading extension module gymtorch...
+Warp 1.0.0 initialized:
+   CUDA Toolkit 11.5, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 4060" (8 GiB, sm_89, mempool enabled)
+   Kernel cache:
+     /vol/home/s4181794/.cache/warp/1.0.0
+[isaacgym:gymutil.py] Unknown args:  []
+using device: cuda:0
+[isaacgym:gymutil.py] Unknown args:  ['--task', 'pattern_postition_task', '--pattern', 'circulair_h', '--seed', '25216', '--experiment_name', 'sur_pattern_circulair_h_s25216']
+WARNING: allocation matrix is not full rank. Rank: 4
+creating render graph
+Module warp.utils load on device 'cuda:0' took 9.23 ms
+Module aerial_gym.sensors.warp.warp_kernels.warp_camera_kernels load on device 'cuda:0' took 11.85 ms
+Module aerial_gym.sensors.warp.warp_kernels.warp_stereo_camera_kernels load on device 'cuda:0' took 14.52 ms
+Module aerial_gym.sensors.warp.warp_kernels.warp_lidar_kernels load on device 'cuda:0' took 9.52 ms
+finishing capture of render graph
+Encoder network initialized.
+Defined encoder.
+[ImgDecoder] Starting create_model
+[ImgDecoder] Done with create_model
+Defined decoder.
+Loading weights from file:  /vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/utils/vae/weights/ICRA_test_set_more_sim_data_kld_beta_3_LD_64_epoch_49.pth
+num actions:  4
+num obs:  81
+*** Can't create empty tensor
+Traceback (most recent call last):
+  File "ppo_continuous_action_pattern.py", line 438, in <module>
+    next_obs, _, _, _, _info = envs.reset()
+  File "ppo_continuous_action_pattern.py", line 287, in reset
+    observations = super().reset(**kwargs) 
+  File "/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/gym/core.py", line 283, in reset
+    return self.env.reset(**kwargs)
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py", line 191, in reset
+    self.reset_idx(torch.arange(self.sim_env.num_envs))
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py", line 227, in reset_idx
+    offsets = self.generate_pattern_offsets(n_wp)
+  File "/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py", line 246, in generate_pattern_offsets
+    offsets[:, 0] = self.pattern_scale * self.task_config.pattern_radius * torch.cos(2 * math.pi * t)
+AttributeError: 'PatternPostionTask' object has no attribute 'pattern_scale'
+tee: runs/logs/sur_pattern_line_s30998.log: No such file or directory
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/tensorboard/__init__.py:4: DeprecationWarning: distutils Version classes are deprecated. Use packaging.version instead.
+  if not hasattr(tensorboard, "__version__") or LooseVersion(
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/torch/utils/cpp_extension.py:25: DeprecationWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html
+  from pkg_resources import packaging  # type: ignore[attr-defined]
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/pkg_resources/__init__.py:3154: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('mpl_toolkits')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/pkg_resources/__init__.py:3154: DeprecationWarning: Deprecated call to `pkg_resources.declare_namespace('google')`.
+Implementing implicit namespace packages (as specified in PEP 420) is preferred to `pkg_resources.declare_namespace`. See https://setuptools.pypa.io/en/latest/references/keywords.html#keyword-namespace-packages
+  declare_namespace(pkg)
+Importing module 'gym_38' (/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 1.12.1
+Device count 1
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /vol/home/s4181794/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /vol/home/s4181794/.cache/torch_extensions/py38_cu116/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+2026-05-05 21:00:31.506584: I tensorflow/core/util/port.cc:110] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+2026-05-05 21:00:31.531250: I tensorflow/core/platform/cpu_feature_guard.cc:182] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX_VNNI FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+2026-05-05 21:00:32.747738: W tensorflow/compiler/tf2tensorrt/utils/py_utils.cc:38] TF-TRT Warning: Could not find TensorRT
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/classes/graph.py:23: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  from collections import Mapping
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/classes/reportviews.py:95: DeprecationWarning: Using or importing the ABCs from 'collections' instead of from 'collections.abc' is deprecated since Python 3.3, and in 3.10 it will stop working
+  from collections import Mapping, Set, Iterable
+/vol/home/s4181794/miniconda3/envs/aerialgym/lib/python3.8/site-packages/networkx/readwrite/graphml.py:346: DeprecationWarning: `np.int` is a deprecated alias for the builtin `int`. To silence this warning, use `int` by itself. Doing this will not modify any behavior and is safe. When replacing `np.int`, you may wish to use e.g. `np.int64` or `np.int32` to specify the precision. If you wish to review your current use, check the release note link for additional information.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  (np.int, "int"), (np.int8, "int"),
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/torch_utils.py:135: DeprecationWarning: `np.float` is a deprecated alias for the builtin `float`. To silence this warning, use `float` by itself. Doing this will not modify any behavior and is safe. If you specifically wanted the numpy scalar type, use `np.float64` here.
+Deprecated in NumPy 1.20; for more details and guidance: https://numpy.org/devdocs/release/1.20.0-notes.html#deprecations
+  def get_axis_params(value, axis_idx, x_value=0., dtype=np.float, n_dims=3):
+[37m[8141 ms][base_task] - INFO : Setting seed: 851601771 (base_task.py:38)[0m
+[37m[8141 ms][pattern_postition_task] - INFO : Building environment for Pattern postion. (pattern_postion_task.py:63)[0m
+[37m[8142 ms][pattern_postition_task] - INFO : Sim Name: base_sim, Env Name: env_with_obstacles, Robot Name: lmf2, Controller Name: lmf2_velocity_control (pattern_postion_task.py:64)[0m
+[37m[8142 ms][env_manager] - INFO : Populating environments. (env_manager.py:73)[0m
+[37m[8142 ms][env_manager] - INFO : Creating simulation instance. (env_manager.py:87)[0m
+[37m[8142 ms][env_manager] - INFO : Instantiating IGE object. (env_manager.py:88)[0m
+[37m[8142 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Environment (IGE_env_manager.py:41)[0m
+[37m[8142 ms][IsaacGymEnvManager] - INFO : Acquiring gym object (IGE_env_manager.py:73)[0m
+[37m[8142 ms][IsaacGymEnvManager] - INFO : Acquired gym object (IGE_env_manager.py:75)[0m
+[37m[8142 ms][IsaacGymEnvManager] - INFO : Fixing devices (IGE_env_manager.py:89)[0m
+[37m[8142 ms][IsaacGymEnvManager] - INFO : Using GPU pipeline for simulation. (IGE_env_manager.py:102)[0m
+[37m[8142 ms][IsaacGymEnvManager] - INFO : Sim Device type: cuda, Sim Device ID: 0 (IGE_env_manager.py:105)[0m
+[31;1m[8142 ms][IsaacGymEnvManager] - CRITICAL : 
+ Setting graphics device to -1.
+ This is done because the simulation is run in headless mode and no Isaac Gym cameras are used.
+ No need to worry. The simulation and warp rendering will work as expected. (IGE_env_manager.py:112)[0m
+[37m[8142 ms][IsaacGymEnvManager] - INFO : Graphics Device ID: -1 (IGE_env_manager.py:119)[0m
+[37m[8142 ms][IsaacGymEnvManager] - INFO : Creating Isaac Gym Simulation Object (IGE_env_manager.py:120)[0m
+[33;20m[8142 ms][IsaacGymEnvManager] - WARNING : If you have set the CUDA_VISIBLE_DEVICES environment variable, please ensure that you set it
+to a particular one that works for your system to use the viewer or Isaac Gym cameras.
+If you want to run parallel simulations on multiple GPUs with camera sensors,
+please disable Isaac Gym and use warp (by setting use_warp=True), set the viewer to headless. (IGE_env_manager.py:127)[0m
+[33;20m[8142 ms][IsaacGymEnvManager] - WARNING : If you see a segfault in the next lines, it is because of the discrepancy between the CUDA device and the graphics device.
+Please ensure that the CUDA device and the graphics device are the same. (IGE_env_manager.py:132)[0m
+Not connected to PVD
++++ Using GPU PhysX
+Physics Engine: PhysX
+Physics Device: cuda:0
+GPU Pipeline: enabled
+[37m[8803 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Simulation Object (IGE_env_manager.py:136)[0m
+[37m[8803 ms][IsaacGymEnvManager] - INFO : Created Isaac Gym Environment (IGE_env_manager.py:43)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/IGE_env_manager.py:62: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.env_upper_bound = torch_rand_float_tensor(
+[37m[8879 ms][env_manager] - INFO : IGE object instantiated. (env_manager.py:109)[0m
+[37m[8879 ms][env_manager] - INFO : Creating warp environment. (env_manager.py:112)[0m
+[37m[8879 ms][env_manager] - INFO : Warp environment created. (env_manager.py:114)[0m
+[37m[8880 ms][env_manager] - INFO : Creating robot manager. (env_manager.py:118)[0m
+[37m[8880 ms][BaseRobot] - INFO : [DONE] Initializing controller (base_robot.py:26)[0m
+[37m[8880 ms][BaseRobot] - INFO : Initializing controller lmf2_velocity_control (base_robot.py:29)[0m
+[33;20m[8880 ms][base_multirotor] - WARNING : Creating 128 multirotors. (base_multirotor.py:32)[0m
+[37m[8880 ms][env_manager] - INFO : [DONE] Creating robot manager. (env_manager.py:123)[0m
+[37m[8880 ms][env_manager] - INFO : [DONE] Creating simulation instance. (env_manager.py:125)[0m
+[37m[8880 ms][asset_loader] - INFO : Loading asset: model.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[8883 ms][asset_loader] - INFO : Loading asset: panel.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[8887 ms][asset_loader] - INFO : Loading asset: small_cube.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[8889 ms][asset_loader] - INFO : Loading asset: 1_x_1_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[8892 ms][asset_loader] - INFO : Loading asset: cuboidal_rod.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[8894 ms][asset_loader] - INFO : Loading asset: 0_5_x_0_5_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[8896 ms][asset_loader] - INFO : Loading asset: left_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[8899 ms][asset_loader] - INFO : Loading asset: right_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[8902 ms][asset_loader] - INFO : Loading asset: back_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[8904 ms][asset_loader] - INFO : Loading asset: front_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[8907 ms][asset_loader] - INFO : Loading asset: bottom_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[8909 ms][asset_loader] - INFO : Loading asset: top_wall.urdf for the first time. Next use of this asset will be via the asset buffer. (asset_loader.py:71)[0m
+[37m[9027 ms][env_manager] - INFO : Populating environment 0 (env_manager.py:179)[0m
+[33;20m[9450 ms][robot_manager] - WARNING : 
+Robot mass: 1.2400000467896461,
+Inertia: tensor([[0.0134, 0.0000, 0.0000],
+        [0.0000, 0.0144, 0.0000],
+        [0.0000, 0.0000, 0.0138]], device='cuda:0'),
+Robot COM: tensor([[0., 0., 0., 1.]], device='cuda:0') (robot_manager.py:427)[0m
+[33;20m[9450 ms][robot_manager] - WARNING : Calculated robot mass and inertia for this robot. This code assumes that your robot is the same across environments. (robot_manager.py:430)[0m
+[31;1m[9450 ms][robot_manager] - CRITICAL : If your robot differs across environments you need to perform this computation for each different robot here. (robot_manager.py:433)[0m
+[37m[9927 ms][env_manager] - INFO : [DONE] Populating environments. (env_manager.py:75)[0m
+[33;20m[9964 ms][IsaacGymEnvManager] - WARNING : Headless: True (IGE_env_manager.py:424)[0m
+[37m[9964 ms][IsaacGymEnvManager] - INFO : Headless mode. Viewer not created. (IGE_env_manager.py:434)[0m
+[33;20m[10215 ms][asset_manager] - WARNING : Number of obstacles to be kept in the environment: 9 (asset_manager.py:32)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:45: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(self.min_thrust, device=self.device, dtype=torch.float32).expand(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:48: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  torch.tensor(self.max_thrust, device=self.device, dtype=torch.float32).expand(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:55: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.motor_time_constants_decreasing = torch_rand_float_tensor(
+[33;20m[10338 ms][control_allocation] - WARNING : Control allocation does not account for actuator limits. This leads to suboptimal allocation (control_allocation.py:48)[0m
+[37m[10338 ms][WarpSensor] - INFO : Camera sensor initialized (warp_sensor.py:50)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:161: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  local_euler_rotation = torch_rand_float_tensor(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:164: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.sensor_local_orientation[env_ids] = quat_from_euler_xyz(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/sensors/warp/warp_sensor.py:184: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.sensor_orientation[:] = quat_mul(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py:216: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  starts = torch_interpolate_ratio(min=env_min, max=env_max, ratio=start_ratio)
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:290: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_vehicle_linvel[:] = quat_rotate_inverse(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:293: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_body_linvel[:] = quat_rotate_inverse(self.robot_orientation, self.robot_linvel)
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/controllers/base_lee_controller.py:132: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  RT_Rd = quat_to_rotation_matrix(RT_Rd_quat)
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/controllers/base_lee_controller.py:134: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  angvel_error = self.robot_body_angvel - quat_rotate(RT_Rd_quat, setpoint_angvel)
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:288: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_euler_angles[:] = ssa(get_euler_xyz_tensor(self.robot_orientation))
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:289: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_vehicle_orientation[:] = vehicle_frame_quat_from_quat(self.robot_orientation)
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/controllers/velocity_control.py:43: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.desired_body_angvel[:] = euler_rates_to_body_rates(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:97: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  mixing_factor = self.mixing_factor_function(self.dt, motor_time_constants)
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/motor_model.py:109: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.current_motor_thrust[:] = compute_thrust_with_rpm_time_constant_rk4(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py:513: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.pos_error_vehicle_frame[:] = quat_rotate_inverse(
+[31;1m[11384 ms][pattern_postition_task] - CRITICAL : Crash is happening too soon. (pattern_postion_task.py:278)[0m
+[31;1m[11385 ms][pattern_postition_task] - CRITICAL : Envs crashing too soon: tensor([  0,   1,   2,   3,   4,   5,   6,   7,   8,   9,  10,  11,  12,  13,
+         14,  15,  16,  17,  18,  19,  20,  21,  22,  23,  24,  25,  26,  27,
+         28,  29,  30,  31,  32,  33,  34,  35,  36,  37,  38,  39,  40,  41,
+         42,  43,  44,  45,  46,  47,  48,  49,  50,  51,  52,  53,  54,  55,
+         56,  57,  58,  59,  60,  61,  62,  63,  64,  65,  66,  67,  68,  69,
+         70,  71,  72,  73,  74,  75,  76,  77,  78,  79,  80,  81,  82,  83,
+         84,  85,  86,  87,  88,  89,  90,  91,  92,  93,  94,  95,  96,  97,
+         98,  99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111,
+        112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125,
+        126, 127], device='cuda:0') (pattern_postion_task.py:279)[0m
+[31;1m[11385 ms][pattern_postition_task] - CRITICAL : Time at crash: tensor([1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+        1, 1, 1, 1, 1, 1, 1, 1], device='cuda:0', dtype=torch.int32) (pattern_postion_task.py:280)[0m
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/asset_manager.py:59: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  sampled_asset_state_ratio = torch_rand_float_tensor(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/asset_manager.py:62: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.env_asset_state_tensor[env_ids, :, 0:3] = torch_interpolate_ratio(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/asset_manager.py:67: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.env_asset_state_tensor[env_ids, :, 3:7] = quat_from_euler_xyz_tensor(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/env_manager/warp_env_manager.py:44: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.vertex_maps_per_env_updated[:] = tf_apply(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/task/pattern_postion_task/pattern_postion_task.py:516: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  return compute_reward(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:184: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_state[env_ids, 0:3] = torch_interpolate_ratio(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/control/controllers/base_lee_controller.py:101: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.K_linvel_tensor_current[env_ids] = torch_rand_float_tensor(
+/vol/home/s4181794/DRL/workspace/src/aerial_gym_simulator/aerial_gym/robots/base_multirotor.py:196: UserWarning: FALLBACK path has been taken inside: runCudaFusionGroup. This is an indication that codegen Failed for some reason.
+To debug try disable codegen fallback path via setting the env variable `export PYTORCH_NVFUSER_DISABLE=fallback`
+ (Triggered internally at  /opt/conda/conda-bld/pytorch_1659484683044/work/torch/csrc/jit/codegen/cuda/manager.cpp:329.)
+  self.robot_state[env_ids, 3:7] = quat_from_euler_xyz_tensor(random_state[env_ids, 3:6])
+[33;20m[76388 ms][pattern_postition_task] - WARNING : Curriculum Level: 15, Curriculum progress fraction: 0.0 (pattern_postion_task.py:345)[0m
+[33;20m[76388 ms][pattern_postition_task] - WARNING : 
+Success Rate: 0.0
+Crash Rate: 1.0
+Timeout Rate: 0.0 (pattern_postion_task.py:348)[0m
+[33;20m[76388 ms][pattern_postition_task] - WARNING : 
+Successes: 0
+Crashes : 1027
+Timeouts: 0 (pattern_postion_task.py:351)[0m
+[33;20m[129031 ms][pattern_postition_task] - WARNING : Curriculum Level: 15, Curriculum progress fraction: 0.0 (pattern_postion_task.py:345)[0m
+[33;20m[129031 ms][pattern_postition_task] - WARNING : 
+Success Rate: 0.0
+Crash Rate: 1.0
+Timeout Rate: 0.0 (pattern_postion_task.py:348)[0m
+[33;20m[129031 ms][pattern_postition_task] - WARNING : 
+Successes: 0
+Crashes : 1024
+Timeouts: 0 (pattern_postion_task.py:351)[0m
+[33;20m[182150 ms][pattern_postition_task] - WARNING : Curriculum Level: 15, Curriculum progress fraction: 0.0 (pattern_postion_task.py:345)[0m
+[33;20m[182150 ms][pattern_postition_task] - WARNING : 
+Success Rate: 0.0
+Crash Rate: 1.0
+Timeout Rate: 0.0 (pattern_postion_task.py:348)[0m
+[33;20m[182150 ms][pattern_postition_task] - WARNING : 
+Successes: 0
+Crashes : 1024
+Timeouts: 0 (pattern_postion_task.py:351)[0m
+[33;20m[239798 ms][pattern_postition_task] - WARNING : Curriculum Level: 15, Curriculum progress fraction: 0.0 (pattern_postion_task.py:345)[0m
+[33;20m[239798 ms][pattern_postition_task] - WARNING : 
+Success Rate: 0.0
+Crash Rate: 1.0
+Timeout Rate: 0.0 (pattern_postion_task.py:348)[0m
+[33;20m[239798 ms][pattern_postition_task] - WARNING : 
+Successes: 0
+Crashes : 1026
+Timeouts: 0 (pattern_postion_task.py:351)[0m

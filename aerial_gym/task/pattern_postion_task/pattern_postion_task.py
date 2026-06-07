@@ -22,7 +22,7 @@ def dict_to_class(dict):
 
 class PatternPostionTask(BaseTask):
     def __init__(
-        self, task_config, seed=None, num_envs=None, headless=None, device=None, use_warp=None, pattern=None,k_scaler= None, sigma=None, pattern_amplitude=None, pattern_frequency=None, n_waypoints=None,minimum_distance=None
+        self, task_config, seed=None, num_envs=None, headless=None, device=None, use_warp=None, pattern=None,k_scaler= None, sigma=None, pattern_amplitude=None, pattern_frequency=None, n_waypoints=None,minimum_distance=None, pattern_scale=None
     ):
         # overwrite the params if user has provided them
         if seed is not None:
@@ -37,6 +37,8 @@ class PatternPostionTask(BaseTask):
             task_config.use_warp = use_warp
 
         #Add  pattern specifics
+        if pattern is not None:
+            task_config.pattern_scale = pattern_scale  # simply added to shwo cleaner patterns
         if pattern is not None:
             task_config.pattern = pattern
         if k_scaler is not None:
@@ -240,17 +242,17 @@ class PatternPostionTask(BaseTask):
         offsets = torch.zeros((self.task_config.n_waypoints), 3 ,device=self.device )# device=self.device
         t = torch.linspace(0.0, 1.0, n_wp, device=self.device)
         if pattern_name == "zigzag":
-            offsets[:, 0] = self.task_config.pattern_amplitude * torch.sin(2 * math.pi * t * 3)  # zigzag in x
+            offsets[:, 0] = self.task_config.pattern_scale * self.task_config.pattern_amplitude * torch.sin(2 * math.pi * t * 3)  # zigzag in x
         elif pattern_name == "circulair_h":  # horizontal circle
-            offsets[:, 0] = self.task_config.pattern_radius * torch.cos(2 * math.pi * t)
-            offsets[:, 1] = self.task_config.pattern_radius * torch.sin(2 * math.pi * t)
+            offsets[:, 0] = self.task_config.pattern_scale * self.task_config.pattern_radius * torch.cos(2 * math.pi * t)
+            offsets[:, 1] = self.task_config.pattern_scale * self.task_config.pattern_radius * torch.sin(2 * math.pi * t)
         elif pattern_name == "circulair_v":  # vertical circle
-            offsets[:, 1] = self.task_config.pattern_radius * torch.cos(2 * math.pi * t)
-            offsets[:, 2] = self.task_config.pattern_radius * torch.sin(2 * math.pi * t)
+            offsets[:, 1] = self.task_config.pattern_scale * self.task_config.pattern_radius * torch.cos(2 * math.pi * t)
+            offsets[:, 2] = self.task_config.pattern_scale * self.task_config.pattern_radius * torch.sin(2 * math.pi * t)
         elif pattern_name == "s_form":
-            offsets[:, 0] = self.task_config.pattern_amplitude * torch.sin(2 * math.pi * t)
+            offsets[:, 0] = self.task_config.pattern_scale * elf.task_config.pattern_amplitude * torch.sin(2 * math.pi * t)
             offsets[:, 1] = t  
-        else:
+        else: ## STraight line
             offsets[:] = 0 
         
         return offsets
@@ -390,7 +392,7 @@ class PatternPostionTask(BaseTask):
         # Adapt to the pattern rewrd 
         # compute and add pattern-following reward
         pattern_rewards = self.compute_pattern_reward(torch.arange(self.num_envs))
-        self.rewards += pattern_rewards
+        self.rewards = 0.2 * self.rewards + 3.0 * pattern_rewards  # Aplly hevaier award to the pattern as a whole 
 
                 
         # robot_position = self.obs_dict["robot_position"]
@@ -406,7 +408,10 @@ class PatternPostionTask(BaseTask):
             torch.ones_like(self.truncations),
             torch.zeros_like(self.truncations),
         )
-
+        #######  CHEVCK IF ALL CHEKPOINTS ARE RECAED ferie stoping
+        # done_pattern = self.waypoint_index >= self.task_config.n_waypoints
+        # self.truncations = torch.logical_or(self.truncations, done_pattern)
+        #######
         # successes are are the sum of the environments which are to be truncated and have reached the target within a distance threshold
         successes = self.truncations * (
             torch.norm(self.target_position - self.obs_dict["robot_position"], dim=1) < 1.0
@@ -525,11 +530,12 @@ class PatternPostionTask(BaseTask):
     def compute_pattern_reward(self, env_ids):
             robot_position = self.obs_dict["robot_position"][env_ids]
             idx = self.waypoint_index[env_ids]
-            target_position = self.waypoints[torch.arange(self.num_envs), idx]
-
+            # target_position = self.waypoints[torch.arange(self.num_envs), idx]
+            target_position = self.waypoints[env_ids, idx]
+        
             dist = torch.norm(target_position - robot_position, dim=1)
 
-        #reward fucntion
+        #reward fucntion whoop whoop
             k = self.task_config.k_scaler
             sigma =  self.task_config.sigma  
             rewards = k * torch.exp(-(dist ** 2) / sigma**2)

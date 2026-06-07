@@ -17,6 +17,7 @@ class task_config:
     ### Pattern sepcific
     pattern = "zigzag" # Add   default PAttern    
     n_waypoints = 10
+    pattern_scale= 1
     pattern_amplitude=1.0
     pattern_frequency=1.0
     pattern_radius =1.0

@@ -23,7 +23,7 @@ TASK="pattern_postition_task"
 # done
 
 # --- Patterns---
-for pattern in "circulair_v" "s_form"; do #"zigzag" "circulair_h" 
+for pattern in "zigzag" "circulair_h" "circulair_v" "s_form" "line" ; do #"zigzag" "circulair_h"  "circulair_v" "s_form"  "line"
   for seed in "${SEEDS[@]}"; do
     $BASE --task "$TASK" --pattern "$pattern" --seed "$seed" \
       --experiment_name "sur_pattern_${pattern}_s${seed}" \

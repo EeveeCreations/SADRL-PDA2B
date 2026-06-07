@@ -1,0 +1,126 @@
+
+=== Step 1015808 ===
+ratio                | mean: 1.00000e+00 | std: 3.44372e-07 | min: 9.99998e-01 | max: 1.00000e+00
+advantages           | mean: -2.32831e-09 | std: 1.00000e+00 | min: -8.28741e+00 | max: 3.06593e+00
+returns              | mean: 7.03724e+00 | std: 6.71608e+00 | min: -3.85961e+01 | max: 1.73665e+01
+values               | mean: 6.94810e+00 | std: 3.99921e+00 | min: -7.02856e+00 | max: 1.51738e+01
+logprobs             | mean: -5.72129e+00 | std: 1.42406e+00 | min: -1.88496e+01 | max: -3.72879e+00
+old_logprobs         | mean: -5.72129e+00 | std: 1.42406e+00 | min: -1.88496e+01 | max: -3.72879e+00
+entropy              | mean: 5.71952e+00 | std: 0.00000e+00 | min: 5.71952e+00 | max: 5.71952e+00
+pg_loss              | mean: 6.51926e-09 | std: nan | min: 6.51926e-09 | max: 6.51926e-09
+v_loss               | mean: 1.48210e+01 | std: nan | min: 1.48210e+01 | max: 1.48210e+01
+loss_total           | mean: 2.95849e+01 | std: nan | min: 2.95849e+01 | max: 2.95849e+01
+grad_norm            | total: 5.86154e+00
+--------------------------------------------------------------------------------
+
+=== Step 2031616 ===
+ratio                | mean: 1.00000e+00 | std: 3.70342e-07 | min: 9.99998e-01 | max: 1.00000e+00
+advantages           | mean: -1.86265e-09 | std: 1.00000e+00 | min: -7.99257e+00 | max: 3.86139e+00
+returns              | mean: 7.08222e+00 | std: 7.14443e+00 | min: -4.52115e+01 | max: 1.88015e+01
+values               | mean: 7.46855e+00 | std: 4.85072e+00 | min: -1.00572e+01 | max: 1.79626e+01
+logprobs             | mean: -5.89640e+00 | std: 1.41488e+00 | min: -1.50165e+01 | max: -3.88496e+00
+old_logprobs         | mean: -5.89640e+00 | std: 1.41488e+00 | min: -1.50165e+01 | max: -3.88496e+00
+entropy              | mean: 5.87776e+00 | std: 0.00000e+00 | min: 5.87776e+00 | max: 5.87776e+00
+pg_loss              | mean: 1.62981e-09 | std: nan | min: 1.62981e-09 | max: 1.62981e-09
+v_loss               | mean: 1.44611e+01 | std: nan | min: 1.44611e+01 | max: 1.44611e+01
+loss_total           | mean: 2.88634e+01 | std: nan | min: 2.88634e+01 | max: 2.88634e+01
+grad_norm            | total: 1.36791e+01
+--------------------------------------------------------------------------------
+
+=== Step 3047424 ===
+ratio                | mean: 1.00000e+00 | std: 3.95769e-07 | min: 9.99998e-01 | max: 1.00000e+00
+advantages           | mean: -9.31323e-10 | std: 1.00000e+00 | min: -9.81619e+00 | max: 3.10000e+00
+returns              | mean: 7.46033e+00 | std: 6.87406e+00 | min: -4.33564e+01 | max: 1.95079e+01
+values               | mean: 7.30354e+00 | std: 4.96886e+00 | min: -1.16104e+01 | max: 1.95254e+01
+logprobs             | mean: -5.98497e+00 | std: 1.40249e+00 | min: -1.55325e+01 | max: -4.01932e+00
+old_logprobs         | mean: -5.98497e+00 | std: 1.40249e+00 | min: -1.55325e+01 | max: -4.01932e+00
+entropy              | mean: 6.00803e+00 | std: 0.00000e+00 | min: 6.00803e+00 | max: 6.00803e+00
+pg_loss              | mean: 0.00000e+00 | std: nan | min: 0.00000e+00 | max: 0.00000e+00
+v_loss               | mean: 1.21793e+01 | std: nan | min: 1.21793e+01 | max: 1.21793e+01
+loss_total           | mean: 2.42985e+01 | std: nan | min: 2.42985e+01 | max: 2.42985e+01
+grad_norm            | total: 9.81877e+00
+--------------------------------------------------------------------------------
+
+=== Step 4063232 ===
+ratio                | mean: 1.00000e+00 | std: 4.37692e-07 | min: 9.99998e-01 | max: 1.00000e+00
+advantages           | mean: -2.56114e-09 | std: 1.00000e+00 | min: -9.38966e+00 | max: 3.77961e+00
+returns              | mean: 7.18299e+00 | std: 7.03477e+00 | min: -3.89606e+01 | max: 2.05839e+01
+values               | mean: 7.10330e+00 | std: 5.64468e+00 | min: -1.00148e+01 | max: 2.05050e+01
+logprobs             | mean: -6.17771e+00 | std: 1.43410e+00 | min: -1.59916e+01 | max: -4.17637e+00
+old_logprobs         | mean: -6.17771e+00 | std: 1.43410e+00 | min: -1.59916e+01 | max: -4.17637e+00
+entropy              | mean: 6.16811e+00 | std: 0.00000e+00 | min: 6.16811e+00 | max: 6.16811e+00
+pg_loss              | mean: 3.02680e-09 | std: nan | min: 3.02680e-09 | max: 3.02680e-09
+v_loss               | mean: 1.18145e+01 | std: nan | min: 1.18145e+01 | max: 1.18145e+01
+loss_total           | mean: 2.35674e+01 | std: nan | min: 2.35674e+01 | max: 2.35674e+01
+grad_norm            | total: 2.48801e+01
+--------------------------------------------------------------------------------
+
+=== Step 5079040 ===
+ratio                | mean: 1.00000e+00 | std: 4.47196e-07 | min: 9.99998e-01 | max: 1.00000e+00
+advantages           | mean: 6.51926e-09 | std: 1.00000e+00 | min: -8.88625e+00 | max: 3.62605e+00
+returns              | mean: 7.67399e+00 | std: 7.25182e+00 | min: -4.34132e+01 | max: 2.13947e+01
+values               | mean: 7.92762e+00 | std: 5.40667e+00 | min: -1.22130e+01 | max: 2.03050e+01
+logprobs             | mean: -6.35471e+00 | std: 1.39812e+00 | min: -1.66797e+01 | max: -4.36700e+00
+old_logprobs         | mean: -6.35471e+00 | std: 1.39812e+00 | min: -1.66797e+01 | max: -4.36700e+00
+entropy              | mean: 6.35297e+00 | std: 0.00000e+00 | min: 6.35297e+00 | max: 6.35297e+00
+pg_loss              | mean: -4.65661e-09 | std: nan | min: -4.65661e-09 | max: -4.65661e-09
+v_loss               | mean: 1.14798e+01 | std: nan | min: 1.14798e+01 | max: 1.14798e+01
+loss_total           | mean: 2.28961e+01 | std: nan | min: 2.28961e+01 | max: 2.28961e+01
+grad_norm            | total: 2.03276e+01
+--------------------------------------------------------------------------------
+
+=== Step 6094848 ===
+ratio                | mean: 1.00000e+00 | std: 4.64201e-07 | min: 9.99998e-01 | max: 1.00000e+00
+advantages           | mean: 9.31323e-10 | std: 1.00000e+00 | min: -1.00392e+01 | max: 5.79915e+00
+returns              | mean: 7.94472e+00 | std: 6.95681e+00 | min: -4.38709e+01 | max: 2.07075e+01
+values               | mean: 8.25652e+00 | std: 5.80806e+00 | min: -1.77983e+01 | max: 2.13967e+01
+logprobs             | mean: -6.51167e+00 | std: 1.38739e+00 | min: -1.57798e+01 | max: -4.52621e+00
+old_logprobs         | mean: -6.51167e+00 | std: 1.38739e+00 | min: -1.57798e+01 | max: -4.52621e+00
+entropy              | mean: 6.51604e+00 | std: 0.00000e+00 | min: 6.51604e+00 | max: 6.51604e+00
+pg_loss              | mean: -1.86265e-09 | std: nan | min: -1.86265e-09 | max: -1.86265e-09
+v_loss               | mean: 7.24510e+00 | std: nan | min: 7.24510e+00 | max: 7.24510e+00
+loss_total           | mean: 1.44250e+01 | std: nan | min: 1.44250e+01 | max: 1.44250e+01
+grad_norm            | total: 1.47495e+01
+--------------------------------------------------------------------------------
+
+=== Step 7110656 ===
+ratio                | mean: 1.00000e+00 | std: 4.78506e-07 | min: 9.99996e-01 | max: 1.00000e+00
+advantages           | mean: 9.31323e-10 | std: 1.00000e+00 | min: -1.01143e+01 | max: 6.27314e+00
+returns              | mean: 7.96199e+00 | std: 7.10261e+00 | min: -4.24121e+01 | max: 2.08379e+01
+values               | mean: 8.14598e+00 | std: 5.90334e+00 | min: -1.79731e+01 | max: 2.03567e+01
+logprobs             | mean: -6.67144e+00 | std: 1.42838e+00 | min: -1.92707e+01 | max: -4.67608e+00
+old_logprobs         | mean: -6.67144e+00 | std: 1.42838e+00 | min: -1.92707e+01 | max: -4.67608e+00
+entropy              | mean: 6.66479e+00 | std: 0.00000e+00 | min: 6.66479e+00 | max: 6.66479e+00
+pg_loss              | mean: 3.25963e-09 | std: nan | min: 3.25963e-09 | max: 3.25963e-09
+v_loss               | mean: 8.92118e+00 | std: nan | min: 8.92118e+00 | max: 8.92118e+00
+loss_total           | mean: 1.77757e+01 | std: nan | min: 1.77757e+01 | max: 1.77757e+01
+grad_norm            | total: 1.16968e+01
+--------------------------------------------------------------------------------
+
+=== Step 8126464 ===
+ratio                | mean: 1.00000e+00 | std: 4.89523e-07 | min: 9.99997e-01 | max: 1.00000e+00
+advantages           | mean: -3.72529e-09 | std: 1.00000e+00 | min: -1.34933e+01 | max: 6.66944e+00
+returns              | mean: 8.14143e+00 | std: 6.73569e+00 | min: -4.41659e+01 | max: 1.97675e+01
+values               | mean: 7.72750e+00 | std: 5.63862e+00 | min: -1.87153e+01 | max: 1.99818e+01
+logprobs             | mean: -6.84584e+00 | std: 1.43665e+00 | min: -1.76036e+01 | max: -4.85400e+00
+old_logprobs         | mean: -6.84584e+00 | std: 1.43665e+00 | min: -1.76036e+01 | max: -4.85400e+00
+entropy              | mean: 6.84551e+00 | std: 0.00000e+00 | min: 6.84551e+00 | max: 6.84551e+00
+pg_loss              | mean: 1.16415e-08 | std: nan | min: 1.16415e-08 | max: 1.16415e-08
+v_loss               | mean: 6.07597e+00 | std: nan | min: 6.07597e+00 | max: 6.07597e+00
+loss_total           | mean: 1.20835e+01 | std: nan | min: 1.20835e+01 | max: 1.20835e+01
+grad_norm            | total: 1.66570e+01
+--------------------------------------------------------------------------------
+
+=== Step 9142272 ===
+ratio                | mean: 1.00000e+00 | std: 5.03648e-07 | min: 9.99998e-01 | max: 1.00000e+00
+advantages           | mean: -5.58794e-09 | std: 1.00000e+00 | min: -9.18069e+00 | max: 5.37377e+00
+returns              | mean: 7.98940e+00 | std: 7.25055e+00 | min: -4.26668e+01 | max: 2.08192e+01
+values               | mean: 8.33515e+00 | std: 6.10624e+00 | min: -1.93056e+01 | max: 2.01737e+01
+logprobs             | mean: -7.01867e+00 | std: 1.40100e+00 | min: -1.50156e+01 | max: -5.02874e+00
+old_logprobs         | mean: -7.01867e+00 | std: 1.40100e+00 | min: -1.50156e+01 | max: -5.02874e+00
+entropy              | mean: 7.02514e+00 | std: 0.00000e+00 | min: 7.02514e+00 | max: 7.02514e+00
+pg_loss              | mean: 1.86265e-09 | std: nan | min: 1.86265e-09 | max: 1.86265e-09
+v_loss               | mean: 8.06729e+00 | std: nan | min: 8.06729e+00 | max: 8.06729e+00
+loss_total           | mean: 1.60643e+01 | std: nan | min: 1.60643e+01 | max: 1.60643e+01
+grad_norm            | total: 1.60022e+01
+--------------------------------------------------------------------------------

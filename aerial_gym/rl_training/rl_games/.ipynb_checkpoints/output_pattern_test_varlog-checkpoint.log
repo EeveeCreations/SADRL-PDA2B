@@ -1,0 +1,39 @@
+nohup: ignoring input
+bash: /vol/home/s4181794/miniconda3/envs/aerialgym/lib/libtinfo.so.6: no version information available (required by bash)
+run_pattern.sh: line 2: =: command not found
+run_pattern.sh: line 3: =: command not found
+run_pattern.sh: line 4: =: command not found
+Importing module 'gym_38' (/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/gym_38.so)
+Setting GYM_USD_PLUG_INFO_PATH to /vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/linux-x86_64/usd/plugInfo.json
+PyTorch version 1.12.1
+Device count 1
+/vol/home/s4181794/DRL/isaacgym/python/isaacgym/_bindings/src/gymtorch
+Using /vol/home/s4181794/.cache/torch_extensions/py38_cu116 as PyTorch extensions root...
+Emitting ninja build file /vol/home/s4181794/.cache/torch_extensions/py38_cu116/gymtorch/build.ninja...
+Building extension module gymtorch...
+Allowing ninja to set a default number of workers... (overridable by setting the environment variable MAX_JOBS=N)
+ninja: no work to do.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+usage: runner-pattern.py [-h] [--sim_device SIM_DEVICE] [--pipeline PIPELINE]
+                         [--graphics_device_id GRAPHICS_DEVICE_ID]
+                         [--flex | --physx] [--num_threads NUM_THREADS]
+                         [--subscenes SUBSCENES] [--slices SLICES]
+                         [--seed SEED] [--tf] [--train] [--play]
+                         [--checkpoint CHECKPOINT] [--file FILE]
+                         [--num_envs NUM_ENVS] [--sigma SIGMA] [--track]
+                         [--wandb-project-name WANDB_PROJECT_NAME]
+                         [--wandb-entity WANDB_ENTITY] [--task TASK]
+                         [--experiment_name EXPERIMENT_NAME]
+                         [--headless HEADLESS] [--horovod]
+                         [--rl_device RL_DEVICE] [--use_warp USE_WARP]
+runner-pattern.py: error: argument --seed: invalid int value: ''
+Loading extension module gymtorch...
+Warp 1.0.0 initialized:
+   CUDA Toolkit 11.5, Driver 13.0
+   Devices:
+     "cpu"      : "x86_64"
+     "cuda:0"   : "NVIDIA GeForce RTX 4060" (8 GiB, sm_89, mempool enabled)
+   Kernel cache:
+     /vol/home/s4181794/.cache/warp/1.0.0

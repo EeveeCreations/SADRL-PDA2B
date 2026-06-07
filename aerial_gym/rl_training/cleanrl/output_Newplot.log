@@ -1,0 +1,77 @@
+nohup: ignoring input
+bash: /vol/home/s4181794/miniconda3/envs/aerialgym/lib/libtinfo.so.6: no version information available (required by bash)
+tee: runs/logs/sur_pattern_zigzag_s30998.log: No such file or directory
+  File "ppo_continuous_action_pattern.py", line 66
+    plt.hist2d(x, y, bins=bins, cmap="hot", range=[[xmin, xmax], [ymin, ymax])
+                                                                             ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+tee: runs/logs/sur_pattern_zigzag_s21207.log: No such file or directory
+  File "ppo_continuous_action_pattern.py", line 66
+    plt.hist2d(x, y, bins=bins, cmap="hot", range=[[xmin, xmax], [ymin, ymax])
+                                                                             ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+tee: runs/logs/sur_pattern_zigzag_s25216.log: No such file or directory
+  File "ppo_continuous_action_pattern.py", line 66
+    plt.hist2d(x, y, bins=bins, cmap="hot", range=[[xmin, xmax], [ymin, ymax])
+                                                                             ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+tee: runs/logs/sur_pattern_circulair_h_s30998.log: No such file or directory
+  File "ppo_continuous_action_pattern.py", line 66
+    plt.hist2d(x, y, bins=bins, cmap="hot", range=[[xmin, xmax], [ymin, ymax])
+                                                                             ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+tee: runs/logs/sur_pattern_circulair_h_s21207.log: No such file or directory
+  File "ppo_continuous_action_pattern.py", line 66
+    plt.hist2d(x, y, bins=bins, cmap="hot", range=[[xmin, xmax], [ymin, ymax])
+                                                                             ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+tee: runs/logs/sur_pattern_circulair_h_s25216.log: No such file or directory
+  File "ppo_continuous_action_pattern.py", line 66
+    plt.hist2d(x, y, bins=bins, cmap="hot", range=[[xmin, xmax], [ymin, ymax])
+                                                                             ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+tee: runs/logs/sur_pattern_circulair_v_s30998.log: No such file or directory
+  File "ppo_continuous_action_pattern.py", line 66
+    plt.hist2d(x, y, bins=bins, cmap="hot", range=[[xmin, xmax], [ymin, ymax])
+                                                                             ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+tee: runs/logs/sur_pattern_circulair_v_s21207.log: No such file or directory
+  File "ppo_continuous_action_pattern.py", line 66
+    plt.hist2d(x, y, bins=bins, cmap="hot", range=[[xmin, xmax], [ymin, ymax])
+                                                                             ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+tee: runs/logs/sur_pattern_circulair_v_s25216.log: No such file or directory
+  File "ppo_continuous_action_pattern.py", line 66
+    plt.hist2d(x, y, bins=bins, cmap="hot", range=[[xmin, xmax], [ymin, ymax])
+                                                                             ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+tee: runs/logs/sur_pattern_s_form_s30998.log: No such file or directory
+  File "ppo_continuous_action_pattern.py", line 66
+    plt.hist2d(x, y, bins=bins, cmap="hot", range=[[xmin, xmax], [ymin, ymax])
+                                                                             ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+tee: runs/logs/sur_pattern_s_form_s21207.log: No such file or directory
+  File "ppo_continuous_action_pattern.py", line 66
+    plt.hist2d(x, y, bins=bins, cmap="hot", range=[[xmin, xmax], [ymin, ymax])
+                                                                             ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+tee: runs/logs/sur_pattern_s_form_s25216.log: No such file or directory
+  File "ppo_continuous_action_pattern.py", line 66
+    plt.hist2d(x, y, bins=bins, cmap="hot", range=[[xmin, xmax], [ymin, ymax])
+                                                                             ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+tee: runs/logs/sur_pattern_line_s30998.log: No such file or directory
+  File "ppo_continuous_action_pattern.py", line 66
+    plt.hist2d(x, y, bins=bins, cmap="hot", range=[[xmin, xmax], [ymin, ymax])
+                                                                             ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+tee: runs/logs/sur_pattern_line_s21207.log: No such file or directory
+  File "ppo_continuous_action_pattern.py", line 66
+    plt.hist2d(x, y, bins=bins, cmap="hot", range=[[xmin, xmax], [ymin, ymax])
+                                                                             ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
+tee: runs/logs/sur_pattern_line_s25216.log: No such file or directory
+  File "ppo_continuous_action_pattern.py", line 66
+    plt.hist2d(x, y, bins=bins, cmap="hot", range=[[xmin, xmax], [ymin, ymax])
+                                                                             ^
+SyntaxError: closing parenthesis ')' does not match opening parenthesis '['
